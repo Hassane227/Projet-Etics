@@ -1,0 +1,80 @@
++ JVD_RSE_2024.pdf : JVD 2024 (fr) — 31 pages, 47 passages
+
+=== JVD_RSE_2024.pdf (JVD 2024) ===
+   … identite
+     company_name                   JVD                                                          [verifie, p4]
+     siren                          930570033                                                    [invalide, p4]
+     siret                          —                                                            [absent]
+     vat_number                     FR930570033RCSREZÉ                                           [invalide, p4]
+     country                        France                                                       [verifie, p4]
+     region                         Rezé                                                         [verifie, p4]
+     industry_sector                hygiène professionnelle et d’hôtellerie                      [verifie, p4]
+   ✓ identite (209.1 s)
+   … effectifs
+     number_of_employees            —                                                            [absent]
+   ✓ effectifs (121.2 s)
+   … finances
+     turnover                       41.41 M€                                                     [verifie, p10]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (130.6 s)
+   … emissions
+     total_emissions_tCO2e          —                                                            [absent]
+     scope_1_emissions              0.21 tCO2e                                                   [verifie, p9]
+     scope_2_emissions              84.12 tCO2e                                                  [verifie, p9]
+     scope_3_emissions              2.37 tCO2e                                                   [verifie, p9]
+   ✓ emissions (141.1 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      réduire de 30% les déchets non réemployables                 [verifie, p28]
+   ✓ objectifs (140.9 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p7]
+     climate_risk_management        réduction de l’empreinte carbone, optimisation des consommat [verifie, p11]
+   ✓ politique (162.7 s)
+   … certifications
+     certifications                 EcoVadis Gold                                                [verifie, p11]
+   ✓ certifications (102.2 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== JVD_RSE_2024.pdf : 34 passages dans le périmètre RSE ===
+   pré-filtre : 29 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   7  greenwashing (moyenne)                
+     p.  19  social_washing (faible)               
+     p.   8  langage_vague (faible)                
+     p.  11  langage_vague (faible)                
+   lot traité en 272 s (68 s par passage)
+   [5-8/20]
+     p.  22  greenwashing (moyenne)                
+     p.   2  social_washing (moyenne)              
+     p.   2  langage_vague (faible)                
+     p.  12  social_washing (moyenne)              
+   lot traité en 278 s (69 s par passage)
+   [9-12/20]
+     p.  14  langage_vague (faible)                
+     p.  20  social_washing (moyenne)              
+     p.  26  social_washing (faible)                 [extrait non retrouvé]
+     p.  10  selection_donnees (moyenne)           
+   lot traité en 265 s (66 s par passage)
+   [13-16/20]
+     p.  11  greenwashing (elevee)                 
+     p.  16  langage_vague (moyenne)               
+     p.  20  social_washing (moyenne)              
+     p.   5  langage_vague (faible)                
+   lot traité en 316 s (79 s par passage)
+   [17-20/20]
+     p.  13  langage_vague (faible)                
+     p.  17  greenwashing (moyenne)                
+     p.  25  social_washing (moyenne)              
+     p.   3  langage_vague (faible)                
+   lot traité en 263 s (66 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.394 (textuel 0.52, données 0.1)
+   - 20 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 34 passages RSE).
+   - Catégories : Langage vague ou invérifiable (8), Social washing (7), Greenwashing (4), Sélection favorable des données (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 11 [Greenwashing, élevée] « JVD a obtenu la certification EcoVadis Gold en 2023 puis renouvelé cette distinction en 2024, une reconnaissance de référence qui vient saluer l’engagement de l »
+   - p. 7 [Greenwashing, moyenne] « « Notre engagement RSE n'est pas une contrainte mais une opportunité de créer plus de valeur pour toutes nos parties prenantes. » »
+   - p. 22 [Greenwashing, moyenne] « « Notre stratégie 'Made in France' n'est pas qu'un choix économique, c'est un engagement éthique. Le surcoût de 20% par rapport à la concurrence asiatique est c »

@@ -1,0 +1,80 @@
++ Altares_RSE_2023.pdf : Altares 2023 (fr) — 22 pages, 52 passages
+
+=== Altares_RSE_2023.pdf (Altares 2023) ===
+   … identite
+     company_name                   Altares                                                      [verifie, p7]
+     siren                          572014199                                                    [verifie, p22]
+     siret                          —                                                            [absent]
+     vat_number                     FR89572014199                                                [verifie, p22]
+     country                        Belgique                                                     [verifie, p22]
+     region                         Dilbeek                                                      [verifie, p22]
+     industry_sector                information sur les entreprises                              [verifie, p18]
+   ✓ identite (186.9 s)
+   … effectifs
+     number_of_employees            395 salariés                                                 [verifie, p15]
+   ✓ effectifs (96.1 s)
+   … finances
+     turnover                       88843 M€                                                     [non_verifie]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (106.2 s)
+   … emissions
+     total_emissions_tCO2e          —                                                            [absent]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              —                                                            [absent]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (121.6 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      2050                                                         [verifie, p6]
+   ✓ objectifs (98.4 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p7]
+     climate_risk_management        réponses aux enjeux climatiques adaptées à l’échelle d’Altar [verifie, p3]
+   ✓ politique (112.9 s)
+   … certifications
+     certifications                 EcoVadis, CyberVadis                                         [approche, p4]
+   ✓ certifications (82.6 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_2_emissions, scope_3_emissions, carbon_neutrality_target_year
+
+=== Altares_RSE_2023.pdf : 49 passages dans le périmètre RSE ===
+   pré-filtre : 36 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   3  langage_vague (faible)                
+     p.   3  langage_vague (moyenne)               
+     p.  10  langage_vague (faible)                
+     p.   6  langage_vague (moyenne)               
+   lot traité en 213 s (53 s par passage)
+   [5-8/20]
+     p.   7  langage_vague (faible)                
+     p.   9  non toxique                           
+     p.  11  social_washing (moyenne)              
+     p.  18  langage_vague (moyenne)               
+   lot traité en 237 s (59 s par passage)
+   [9-12/20]
+     p.  21  greenwashing (moyenne)                
+     p.   6  langage_vague (faible)                
+     p.   6  langage_vague (faible)                
+     p.  10  social_washing (moyenne)              
+   lot traité en 221 s (55 s par passage)
+   [13-16/20]
+     p.  11  langage_vague (moyenne)               
+     p.  14  non toxique                           
+     p.  18  selection_donnees (elevee)            
+     p.   2  greenwashing (elevee)                 
+   lot traité en 221 s (55 s par passage)
+   [17-20/20]
+     p.   2  non toxique                           
+     p.   5  langage_vague (moyenne)               
+     p.  12  social_washing (moyenne)              
+     p.  12  non toxique                           
+   lot traité en 208 s (52 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.366 (textuel 0.479, données 0.1)
+   - 16 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 49 passages RSE).
+   - Catégories : Langage vague ou invérifiable (10), Social washing (3), Greenwashing (2), Sélection favorable des données (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 18 [Sélection favorable des données, élevée] « « Nous avons également procédé à une évaluation de nos fournisseurs selon le score de responsabilité sociale et environnementale élaboré par Dun & Bradstreet sy »
+   - p. 2 [Greenwashing, élevée] « « Nous accordons une attention particulière à l’égalité des chances et à l’inclusion dans tous les domaines et à tous les niveaux de notre groupe. Nous mettons  »
+   - p. 21 [Greenwashing, moyenne] « « Nous avons à cœur de poursuivre, de renforcer et de mieux documenter ces démarches, en engageant plus formellement nos fournisseurs et en explorant de nouvell »

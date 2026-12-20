@@ -1,0 +1,81 @@
++ Lorca_DPEF_2023.pdf : LORCA 2023 (fr) — 48 pages, 105 passages
+
+=== Lorca_DPEF_2023.pdf (LORCA 2023) ===
+   … identite
+     company_name                   LORCA                                                        [verifie, p39]
+     siren                          9343338330016                                                [invalide]
+     siret                          9393338330016                                                [invalide]
+     vat_number                     FR9343338330016                                              [invalide]
+     country                        France                                                       [verifie, p4]
+     region                         Pas d'information dans les extraits                          [non_verifie]
+     industry_sector                Matériaux de construction, Carburants, Énergies, Jardinage,  [verifie, p4]
+   ✓ identite (159.2 s)
+   … effectifs
+     number_of_employees            721 salariés                                                 [verifie, p14]
+   ✓ effectifs (133.0 s)
+   … finances
+     turnover                       404 M€                                                       [verifie, p6]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (163.7 s)
+   … emissions
+     total_emissions_tCO2e          6035 tCO2e                                                   [verifie, p15]
+     scope_1_emissions              5253 tCO2e                                                   [verifie, p32]
+     scope_2_emissions              6706 tCO2e                                                   [verifie, p15]
+     scope_3_emissions              574000 tCO2e                                                 [verifie, p15]
+   ✓ emissions (176.4 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      Réduire la consommation d’électricité des magasins ; Diminue [approche, p15]
+   ✓ objectifs (167.0 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p2]
+     climate_risk_management        La matrice de matérialité                                    [verifie, p10]
+   ✓ politique (181.5 s)
+   … certifications
+     certifications                 HVE                                                          [verifie, p26]
+   ✓ certifications (115.3 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 6 035 » prise sur une ligne qui concerne le scope 1 (p. 15) : rejetée.
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== Lorca_DPEF_2023.pdf : 98 passages dans le périmètre RSE ===
+   pré-filtre : 74 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  16  objectif_sans_jalons (moyenne)        
+     p.  26  langage_vague (moyenne)               
+     p.  30  social_washing (moyenne)              
+     p.  17  objectif_sans_jalons (moyenne)        
+   lot traité en 264 s (66 s par passage)
+   [5-8/20]
+     p.  19  langage_vague (moyenne)               
+     p.  20  non toxique                           
+     p.  23  langage_vague (moyenne)               
+     p.  29  objectif_sans_jalons (elevee)         
+   lot traité en 254 s (64 s par passage)
+   [9-12/20]
+     p.   3  langage_vague (faible)                
+     p.   6  non toxique                           
+     p.  14  greenwashing (moyenne)                
+     p.  16  social_washing (moyenne)              
+   lot traité en 262 s (66 s par passage)
+   [13-16/20]
+     p.  16  langage_vague (moyenne)               
+     p.  19  langage_vague (moyenne)               
+     p.  21  objectif_sans_jalons (moyenne)        
+     p.  23  social_washing (moyenne)              
+   lot traité en 310 s (78 s par passage)
+   [17-20/20]
+     p.  23  langage_vague (moyenne)               
+     p.  25  langage_vague (moyenne)               
+     p.  26  social_washing (moyenne)              
+     p.  27  langage_vague (moyenne)               
+   lot traité en 254 s (63 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.423 (textuel 0.561, données 0.1)
+   - 17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 98 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (8), Objectif lointain sans jalons (4), Social washing (4), Greenwashing (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 29 [Objectif lointain sans jalons, élevée] « « L’objectif de 119 est quasiment atteint car nous en comptons actuellement 117. » »
+   - p. 16 [Objectif lointain sans jalons, moyenne] « • UNE CINQUANTAINE D’IDEES ONT ETE PROPOSEES PAR NOS COLLABORATEURS INDIVIDUELLEMENT OU EN GROUPE, 23 ONT ÉTÉ RETENUES ET SOUMISES AU VOTE DU COMITÉ RSE ET COMI »
+   - p. 26 [Langage vague ou invérifiable, moyenne] « • Aussi, cette contractualisation depuis l’éleveur jusqu’au distributeur vient sécuriser les relations commerciales avec pour objectif de favoriser une juste ré »

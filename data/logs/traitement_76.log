@@ -1,0 +1,82 @@
++ Verallia_RSE_2023.pdf : Verallia 2023 (fr) — 48 pages, 116 passages
+
+=== Verallia_RSE_2023.pdf (Verallia 2023) ===
+   … identite
+     company_name                   Verallia                                                     [verifie, p32]
+     siren                          812163913                                                    [verifie, p47]
+     siret                          —                                                            [absent]
+     vat_number                     FR64812163913                                                [verifie, p47]
+     country                        France                                                       [verifie, p35]
+     region                         Nanterre                                                     [verifie, p47]
+     industry_sector                viticole                                                     [verifie, p35]
+   ✓ identite (166.5 s)
+   … effectifs
+     number_of_employees            68 salariés                                                  [verifie, p45]
+   ✓ effectifs (153.5 s)
+   … finances
+     turnover                       3904 M€                                                      [verifie, p6]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (158.5 s)
+   … emissions
+     total_emissions_tCO2e          2625000 tCO2e                                                [verifie, p10]
+     scope_1_emissions              1669000 tCO2e                                                [verifie, p10]
+     scope_2_emissions              2625000 tCO2e                                                [verifie, p10]
+     scope_3_emissions              1765000 tCO2e                                                [verifie, p10]
+   ✓ emissions (223.7 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p22]
+     esg_goals                      réduction de 15,8 % par rapport à 2019                       [verifie, p22]
+   ✓ objectifs (143.8 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p4]
+     climate_risk_management        analyse des scénarios climatiques a été lancée avec AXA Clim [verifie, p25]
+   ✓ politique (196.6 s)
+   … certifications
+     certifications                 ISO 14001                                                    [verifie, p23]
+   ✓ certifications (112.4 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 2 625 » prise sur une ligne qui concerne le scope 1 (p. 10) : rejetée.
+     [info] extraction_mauvaise_ligne : Valeur « 2 625 » prise sur une ligne qui concerne le scope 1 (p. 10) : rejetée.
+     [grave] unite_contradictoire : La valeur « 1 765 » est publiée avec des unités incompatibles (facteur 1000) : p. 10 : « kilotonnes » ; p. 27 : « tonnes ».
+
+=== Verallia_RSE_2023.pdf : 96 passages dans le périmètre RSE ===
+   pré-filtre : 69 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  11  langage_vague (moyenne)               
+     p.  29  objectif_sans_jalons (moyenne)        
+     p.  34  objectif_sans_jalons (moyenne)        
+     p.  35  greenwashing (faible)                 
+   lot traité en 289 s (72 s par passage)
+   [5-8/20]
+     p.  21  greenwashing (elevee)                 
+     p.  22  non toxique                           
+     p.  26  non toxique                           
+     p.  33  social_washing (moyenne)              
+   lot traité en 281 s (70 s par passage)
+   [9-12/20]
+     p.  10  objectif_sans_jalons (moyenne)        
+     p.  18  greenwashing (moyenne)                
+     p.  33  social_washing (moyenne)              
+     p.  35  langage_vague (faible)                
+   lot traité en 295 s (74 s par passage)
+   [13-16/20]
+     p.  37  non toxique                           
+     p.   4  langage_vague (faible)                
+     p.  12  non toxique                           
+     p.  14  non toxique                           
+   lot traité en 296 s (74 s par passage)
+   [17-20/20]
+     p.  18  greenwashing (elevee)                 
+     p.  19  langage_vague (moyenne)               
+     p.  22  objectif_sans_jalons (moyenne)        
+     p.  26  objectif_sans_jalons (elevee)         
+   lot traité en 316 s (79 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.318 (textuel 0.348, données 0.25)
+   - 11 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 96 passages RSE) ; 4 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Greenwashing (4), Langage vague ou invérifiable (3), Objectif lointain sans jalons (2), Social washing (2).
+   - Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (unite_contradictoire).
+   - p. 21 [Greenwashing, élevée] « « Nos usines de Verallia en Amérique latine disposeront de 100 % d’électricité renouvelable certifiée à partir de 2024. » »
+   - p. 18 [Greenwashing, élevée] « « Une bouteille de vin 25 % plus légère Déployée au sein des différentes divisions du Groupe par les équipes marketing, commerciales et de recherche et développ »
+   - p. 11 [Langage vague ou invérifiable, moyenne] « « NOS ENGAGEMENTS Maximiser l’usage du calcin dans nos produits Augmenter la part des matières premières décarbonées Garantir la santé et la sécurité de tous » »

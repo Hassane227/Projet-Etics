@@ -1,0 +1,61 @@
++ OddoBHF_RSE_2023.pdf : ODDO BHF 2023 (fr) — 71 pages, 189 passages
+
+=== OddoBHF_RSE_2023.pdf (ODDO BHF 2023) ===
+   … identite
+     company_name                   ODDO BHF                                                     [verifie, p27]
+     siren                          —                                                            [absent]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        Allemagne                                                    [verifie, p30]
+     region                         —                                                            [absent]
+     industry_sector                banque                                                       [verifie, p27]
+   ✓ identite (130.3 s)
+   … effectifs
+     number_of_employees            3094 salariés                                                [verifie, p6]
+   ✓ effectifs (112.1 s)
+   … finances
+     turnover                       0 M€                                                         [verifie, p51]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (129.6 s)
+   … emissions
+     total_emissions_tCO2e          2257 tCO2e                                                   [non_verifie]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              2 tCO2e                                                      [verifie, p23]
+     scope_3_emissions              20000 tCO2e                                                  [verifie, p24]
+   ✓ emissions (147.9 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      Réduire l’empreinte carbone de nos activités                 [verifie, p2]
+   ✓ objectifs (111.3 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p7]
+     climate_risk_management        Garantir la maîtrise de l’empreinte carbone de notre fonctio [verifie, p23]
+   ✓ politique (161.3 s)
+   … certifications
+     certifications                 ISO 9001                                                     [verifie, p35]
+   ✓ certifications (110.9 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year
+
+=== OddoBHF_RSE_2023.pdf : 8 passages dans le périmètre RSE ===
+   pré-filtre : 7 passages avec indices, 7 retenus, 7 à analyser
+   [1-4/7]
+     p.   7  langage_vague (faible)                
+     p.   7  social_washing (moyenne)              
+     p.  23  omission_minimisation (elevee)        
+     p.  24  langage_vague (faible)                
+   lot traité en 266 s (67 s par passage)
+   [5-7/7]
+     p.  23  langage_vague (moyenne)               
+     p.  25  langage_vague (moyenne)               
+     p.  25  non toxique                           
+   lot traité en 195 s (65 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.394 (textuel 0.52, données 0.1)
+   - 6 passage(s) toxique(s) sur 7 analysé(s) (les plus suspects parmi 8 passages RSE).
+   - Catégories : Langage vague ou invérifiable (4), Omission ou minimisation (1), Social washing (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 23 [Omission ou minimisation, élevée] « « Cette hausse s’explique par la reprise « normale » des voyages d’affaires après les 3 années de crise liées au covid, et par l’extension du périmètre couvert  »
+   - p. 23 [Langage vague ou invérifiable, moyenne] « Nous calculons régulièrement notre empreinte carbone au niveau Groupe afin d’identifier les domaines dans lesquels nous pouvons réduire nos émissions. »
+   - p. 25 [Langage vague ou invérifiable, moyenne] « Le Service Achats intègre des critères RSE dans l’évaluation des offres qu’il reçoit dans le cadre des projets majeurs du Groupe, afin de s’appuyer sur des four »

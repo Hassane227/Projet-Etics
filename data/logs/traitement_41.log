@@ -1,0 +1,62 @@
++ Procoves_RSE_2023.pdf : Procoves 2023 (fr) — 48 pages, 54 passages
+
+=== Procoves_RSE_2023.pdf (Procoves 2023) ===
+   … identite
+     company_name                   PROCOVES                                                     [verifie, p4]
+     siren                          —                                                            [absent]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        Tunisie                                                      [verifie, p4]
+     region                         Semur en Auxois                                              [verifie, p4]
+     industry_sector                fabrication des gants et de cagoules de protection           [verifie, p4]
+   ✓ identite (124.9 s)
+   … effectifs
+     number_of_employees            28 salariés                                                  [verifie, p39]
+   ✓ effectifs (91.0 s)
+   … finances
+     turnover                       7399 M€                                                      [approche, p4]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (116.7 s)
+   … emissions
+     total_emissions_tCO2e          311 tCO2e                                                    [verifie, p19]
+     scope_1_emissions              284 tCO2e                                                    [verifie, p19]
+     scope_2_emissions              27 tCO2e                                                     [verifie, p19]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (157.0 s)
+   … objectifs
+     carbon_neutrality_target_year  2040                                                         [verifie, p5]
+     esg_goals                      réduire l’impact des activités industrielles et infrastructu [verifie, p5]
+   ✓ objectifs (107.9 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p5]
+     climate_risk_management        contribuer aux enjeux planétaires et à la neutralité carbone [verifie, p5]
+   ✓ politique (137.7 s)
+   … certifications
+     certifications                 ISO 14001                                                    [verifie, p8]
+   ✓ certifications (95.4 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_3_emissions
+
+=== Procoves_RSE_2023.pdf : 10 passages dans le périmètre RSE ===
+   pré-filtre : 8 passages avec indices, 8 retenus, 8 à analyser
+   [1-4/8]
+     p.   5  objectif_sans_jalons (moyenne)          [extrait non retrouvé]
+     p.  48  langage_vague (faible)                
+     p.   7  langage_vague (faible)                  [extrait non retrouvé]
+     p.  28  langage_vague (faible)                
+   lot traité en 233 s (58 s par passage)
+   [5-8/8]
+     p.   6  langage_vague (faible)                
+     p.  12  greenwashing (moyenne)                
+     p.  12  langage_vague (moyenne)               
+     p.  15  selection_donnees (faible)            
+   lot traité en 210 s (52 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.304 (textuel 0.392, données 0.1)
+   - 8 passage(s) toxique(s) sur 8 analysé(s) (les plus suspects parmi 10 passages RSE).
+   - Catégories : Langage vague ou invérifiable (5), Objectif lointain sans jalons (1), Greenwashing (1), Sélection favorable des données (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 12 [Greenwashing, moyenne] « « La certification ISO 14001 est l’outil de référence pour prendre en compte les enjeux environnementaux de notre organisation dans le but d’améliorer notre per »
+   - p. 12 [Langage vague ou invérifiable, moyenne] « « PROCOVES a sélectionné le label Engagé RSE car c’est un outil : •de réflexion stratégique et d’appropriation des enjeux RSE, •de mobilisation interne, •de pil »
+   - p. 5 [Objectif lointain sans jalons, moyenne] « « Elle est d’ailleurs représentée par un axe à part entière de la politique de l’entreprise : « poursuivre nos actions concrètes en faveur du développement dura »

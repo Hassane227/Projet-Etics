@@ -1,0 +1,72 @@
++ Consuel_RSE_2023.pdf : Consuel 2023 (fr) — 12 pages, 18 passages
+
+=== Consuel_RSE_2023.pdf (Consuel 2023) ===
+   … identite
+     company_name                   CONSUEL                                                      [verifie, p3]
+     siren                          930333890                                                    [invalide]
+     siret                          —                                                            [absent]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [non_verifie]
+     region                         Paris                                                        [verifie, p4]
+     industry_sector                sécurité électrique                                          [verifie, p4]
+   ✓ identite (185.3 s)
+   … effectifs
+     number_of_employees            112 salariés                                                 [approche, p6]
+   ✓ effectifs (134.6 s)
+   … finances
+     turnover                       —                                                            [absent]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (67.4 s)
+   … emissions
+     total_emissions_tCO2e          200 tCO2e                                                    [verifie, p11]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              200 tCO2e                                                    [verifie, p11]
+     scope_3_emissions              52 tCO2e                                                     [verifie, p10]
+   ✓ emissions (127.3 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      réduire de 5%                                                [verifie, p11]
+   ✓ objectifs (118.2 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p3]
+     climate_risk_management        Contribuer à la diminution durable de notre empreinte carbon [verifie, p3]
+   ✓ politique (168.8 s)
+   … certifications
+     certifications                 ISO 26000                                                    [verifie, p5]
+   ✓ certifications (110.1 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [info] extraction_colonne_annee : Le LLM a lu « 112 » (colonne 2022) ; valeur de 2023 retenue : « 262 ».
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year
+
+=== Consuel_RSE_2023.pdf : 15 passages dans le périmètre RSE ===
+   pré-filtre : 13 passages avec indices, 13 retenus, 13 à analyser
+   [1-4/13]
+     p.   3  langage_vague (moyenne)               
+     p.   5  non toxique                           
+     p.  11  greenwashing (elevee)                 
+     p.   7  social_washing (faible)               
+   lot traité en 353 s (88 s par passage)
+   [5-8/13]
+     p.   3  langage_vague (faible)                
+     p.   9  social_washing (moyenne)              
+     p.   2  non toxique                           
+     p.   8  social_washing (moyenne)              
+   lot traité en 235 s (59 s par passage)
+   [9-12/13]
+     p.   8  social_washing (moyenne)              
+     p.   9  langage_vague (faible)                
+     p.  10  greenwashing (moyenne)                
+     p.  11  langage_vague (moyenne)               
+   lot traité en 229 s (57 s par passage)
+   [13-13/13]
+     p.  12  non toxique                           
+   lot traité en 91 s (91 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.35 (textuel 0.458, données 0.1)
+   - 10 passage(s) toxique(s) sur 13 analysé(s) (les plus suspects parmi 15 passages RSE).
+   - Catégories : Langage vague ou invérifiable (4), Social washing (4), Greenwashing (2).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 11 [Greenwashing, élevée] « « Disparition des moteurs diesel, remplacement par des véhicules essence, hybrides/essence, hybrides rechargeables et électriques. Participation au financement  »
+   - p. 3 [Langage vague ou invérifiable, moyenne] « « Nous nous sommes engagés, en tant que dirigeants et avec l’appui de notre Conseil d’Administration, à ce que nos actions intègrent une démarche RSE globale, i »
+   - p. 9 [Social washing, moyenne] « "5. 8. Soutien de l’association ‘les 42’ pour sa participation au Marathon d’Athènes Soutien du Fonds d’action FASE L’objectif de FASE est de faciliter le dével »

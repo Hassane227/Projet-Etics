@@ -1,0 +1,80 @@
++ CETIH_Mission_2023.pdf : CETIH 2023 (fr) — 24 pages, 45 passages
+
+=== CETIH_Mission_2023.pdf (CETIH 2023) ===
+   … identite
+     company_name                   CETIH                                                        [verifie, p2]
+     siren                          982967339                                                    [invalide]
+     siret                          —                                                            [absent]
+     vat_number                     FR98296733901                                                [non_verifie]
+     country                        France                                                       [non_verifie]
+     region                         Paris                                                        [non_verifie]
+     industry_sector                bois                                                         [verifie, p2]
+   ✓ identite (162.0 s)
+   … effectifs
+     number_of_employees            640 salariés                                                 [verifie, p8]
+   ✓ effectifs (138.2 s)
+   … finances
+     turnover                       18.7 M€                                                      [approche, p14]
+     net_income                     25 M€                                                        [verifie, p18]
+     ebitda                         100 M€                                                       [approche, p23]
+   ✓ finances (173.6 s)
+   … emissions
+     total_emissions_tCO2e          140800 tCO2e                                                 [verifie, p12]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              132800 tCO2e                                                 [verifie, p23]
+     scope_3_emissions              7504 tCO2e                                                   [verifie, p23]
+   ✓ emissions (177.0 s)
+   … objectifs
+     carbon_neutrality_target_year  2030                                                         [verifie, p12]
+     esg_goals                      - 38 % d’ici 2030                                            [approche, p16]
+   ✓ objectifs (136.2 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p6]
+     climate_risk_management        50 %                                                         [verifie, p12]
+   ✓ politique (123.6 s)
+   … certifications
+     certifications                 —                                                            [absent]
+   ✓ certifications (87.4 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions
+
+=== CETIH_Mission_2023.pdf : 43 passages dans le périmètre RSE ===
+   pré-filtre : 35 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  12  objectif_sans_jalons (moyenne)        
+     p.   6  social_washing (moyenne)              
+     p.  16  non toxique                           
+     p.  20  greenwashing (moyenne)                
+   lot traité en 256 s (64 s par passage)
+   [5-8/20]
+     p.  12  objectif_sans_jalons (elevee)         
+     p.   8  langage_vague (moyenne)               
+     p.  11  social_washing (moyenne)              
+     p.  14  selection_donnees (moyenne)           
+   lot traité en 299 s (75 s par passage)
+   [9-12/20]
+     p.  18  langage_vague (faible)                
+     p.  19  langage_vague (faible)                
+     p.   2  objectif_sans_jalons (moyenne)        
+     p.   3  non toxique                           
+   lot traité en 246 s (61 s par passage)
+   [13-16/20]
+     p.   4  langage_vague (faible)                
+     p.   6  langage_vague (faible)                
+     p.   7  objectif_sans_jalons (moyenne)        
+     p.   7  selection_donnees (faible)            
+   lot traité en 223 s (56 s par passage)
+   [17-20/20]
+     p.  10  objectif_sans_jalons (moyenne)        
+     p.  15  langage_vague (moyenne)               
+     p.  16  greenwashing (elevee)                 
+     p.  20  social_washing (moyenne)              
+   lot traité en 268 s (67 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.354 (textuel 0.463, données 0.1)
+   - 16 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 43 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (6), Social washing (3), Objectif lointain sans jalons (3), Greenwashing (2), Sélection favorable des données (2).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 16 [Greenwashing, élevée] « « L’intégration de biomatériaux représente un des éléments de notre démarche globale et nous réfléchissons à l’impact de nos produits dès leur conception. » »
+   - p. 6 [Social washing, moyenne] « Parmi eux, 20 garants pilotent les plans d’action et sont responsables du suivi et de l’atteinte des objectifs. Notre performance est suivie et mesurée dans not »
+   - p. 20 [Greenwashing, moyenne] « Mesure de la satisfaction clients via le NPS (Net Promoter Score), indicateur international qui évalue le taux de satisfaction des clients professionnels. »

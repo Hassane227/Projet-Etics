@@ -1,0 +1,81 @@
++ Cofatech_RSE_2024.pdf : Cofatech 2024 (fr) — 22 pages, 41 passages
+
+=== Cofatech_RSE_2024.pdf (Cofatech 2024) ===
+   … identite
+     company_name                   COFATECH                                                     [verifie, p2]
+     siren                          88843                                                        [invalide, p2]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p2]
+     country                        France                                                       [verifie, p2]
+     region                         Ville                                                        [verifie, p2]
+     industry_sector                conditionnement de parfums et de cosmétiques                 [verifie, p2]
+   ✓ identite (153.5 s)
+   … effectifs
+     number_of_employees            16 salariés                                                  [verifie, p9]
+   ✓ effectifs (133.2 s)
+   … finances
+     turnover                       88843 M€                                                     [non_verifie]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (156.0 s)
+   … emissions
+     total_emissions_tCO2e          3100 tCO2e                                                   [verifie, p8]
+     scope_1_emissions              3200 tCO2e                                                   [verifie, p8]
+     scope_2_emissions              2.4 tCO2e                                                    [verifie, p8]
+     scope_3_emissions              449 tCO2e                                                    [verifie, p8]
+   ✓ emissions (171.9 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      réduction annuelle de ses émissions                          [verifie, p7]
+   ✓ objectifs (131.8 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p4]
+     climate_risk_management        —                                                            [absent]
+   ✓ politique (149.5 s)
+   … certifications
+     certifications                 ISO 22716                                                    [verifie, p20]
+   ✓ certifications (138.8 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 3 651 tCO2e, total publié = 3 100 tCO2e (écart 18%)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== Cofatech_RSE_2024.pdf : 38 passages dans le périmètre RSE ===
+   pré-filtre : 33 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  19  omission_minimisation (moyenne)       
+     p.   4  greenwashing (moyenne)                
+     p.  13  selection_donnees (faible)            
+     p.  16  langage_vague (moyenne)               
+   lot traité en 334 s (84 s par passage)
+   [5-8/20]
+     p.  18  social_washing (moyenne)              
+     p.   2  langage_vague (moyenne)               
+     p.   4  langage_vague (moyenne)               
+     p.  16  objectif_sans_jalons (faible)         
+   lot traité en 293 s (73 s par passage)
+   [9-12/20]
+     p.  17  social_washing (moyenne)              
+     p.   7  objectif_sans_jalons (moyenne)        
+     p.  10  greenwashing (moyenne)                
+     p.  11  non toxique                           
+   lot traité en 380 s (95 s par passage)
+   [13-16/20]
+     p.   3  langage_vague (faible)                
+     p.   6  langage_vague (faible)                
+     p.   9  langage_vague (faible)                
+     p.  10  objectif_sans_jalons (moyenne)        
+   lot traité en 345 s (86 s par passage)
+   [17-20/20]
+     p.  11  social_washing (moyenne)              
+     p.  14  greenwashing (moyenne)                
+     p.  14  selection_donnees (moyenne)           
+     p.  18  social_washing (moyenne)              
+   lot traité en 730 s (183 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.44 (textuel 0.479, données 0.35)
+   - 17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 38 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (5), Social washing (4), Greenwashing (3), Sélection favorable des données (2), Objectif lointain sans jalons (2), Omission ou minimisation (1).
+   - Qualité des données : 1 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes, somme_scopes).
+   - p. 19 [Omission ou minimisation, moyenne] « « COFATECH est auditée par la Direction Générale de la Concurrence, de la Consommation et de la Répression des Fraudes (DGCCRF). » »
+   - p. 4 [Greenwashing, moyenne] « « COFATECH a réalisé son premier bilan carbone sur l’exercice 2022-2023. » »
+   - p. 18 [Social washing, moyenne] « « COFATECH s’engage auprès de ses collaborateurs GRÂCE À SON IMAGE DE MARQUE, COFATECH CRÉE UN ENVIRONNEMENT DE TRAVAIL POSITIF ET ENGAGÉ. » »

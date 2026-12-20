@@ -1,0 +1,81 @@
++ PTSDufour_RSE_2024.pdf : PTS Dufour 2024 (fr) — 51 pages, 106 passages
+
+=== PTSDufour_RSE_2024.pdf (PTS Dufour 2024) ===
+   … identite
+     company_name                   PTS Dufour                                                   [verifie, p29]
+     siren                          —                                                            [absent]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p40]
+     country                        France                                                       [non_verifie]
+     region                         Ville                                                        [non_verifie]
+     industry_sector                transport et de la logistique                                [verifie, p4]
+   ✓ identite (157.0 s)
+   … effectifs
+     number_of_employees            88843 salariés                                               [non_verifie]
+   ✓ effectifs (147.0 s)
+   … finances
+     turnover                       —                                                            [absent]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (103.4 s)
+   … emissions
+     total_emissions_tCO2e          2518 tCO2e                                                   [verifie, p9]
+     scope_1_emissions              2066 tCO2e                                                   [approche, p9]
+     scope_2_emissions              4.43 tCO2e                                                   [approche, p9]
+     scope_3_emissions              1322 tCO2e                                                   [verifie, p9]
+   ✓ emissions (164.7 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      Réduire de 25% nos émissions de CO2 d’ici fin 2026           [verifie, p6]
+   ✓ objectifs (167.0 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p7]
+     climate_risk_management        Nous mettons en place des actions concrètes dans notre strat [verifie, p7]
+   ✓ politique (180.1 s)
+   … certifications
+     certifications                 ISO 14001, ISO 9001, OEA                                     [non_verifie]
+   ✓ certifications (106.0 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 3 392 tCO2e, total publié = 2 518 tCO2e (écart 35%)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== PTSDufour_RSE_2024.pdf : 97 passages dans le périmètre RSE ===
+   pré-filtre : 85 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  34  greenwashing (elevee)                 
+     p.  33  objectif_sans_jalons (elevee)         
+     p.  37  langage_vague (moyenne)               
+     p.  37  social_washing (moyenne)              
+   lot traité en 280 s (70 s par passage)
+   [5-8/20]
+     p.  50  social_washing (moyenne)              
+     p.  35  langage_vague (faible)                
+     p.  35  objectif_sans_jalons (elevee)         
+     p.  36  greenwashing (moyenne)                
+   lot traité en 273 s (68 s par passage)
+   [9-12/20]
+     p.   2  non toxique                           
+     p.   4  social_washing (moyenne)              
+     p.   5  non toxique                           
+     p.  18  greenwashing (moyenne)                
+   lot traité en 670 s (167 s par passage)
+   [13-16/20]
+     p.  33  langage_vague (moyenne)               
+     p.  36  social_washing (moyenne)              
+     p.   5  langage_vague (faible)                
+     p.  11  objectif_sans_jalons (elevee)         
+   lot traité en 244 s (61 s par passage)
+   [17-20/20]
+     p.  14  langage_vague (moyenne)               
+     p.  18  langage_vague (moyenne)               
+     p.  21  objectif_sans_jalons (moyenne)        
+     p.  26  langage_vague (moyenne)               
+   lot traité en 261 s (65 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.371 (textuel 0.38, données 0.35)
+   - 12 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 97 passages RSE) ; 6 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (5), Social washing (4), Greenwashing (3).
+   - Qualité des données : 1 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes, somme_scopes).
+   - p. 34 [Greenwashing, élevée] « « 100 % des fournisseurs et prestataires ayant signé un engagement formel de respect des droits humains. » »
+   - p. 37 [Langage vague ou invérifiable, moyenne] « « Mise en place un affichage permanent dans nos locaux, rappelant notre politique de tolérance zéro envers toute forme de discrimination/harcèlement. » »
+   - p. 37 [Social washing, moyenne] « « Nous organisons des événements thématiques pour célébrer la diversité culturelle, tels que la Semaine de la Diversité. » »

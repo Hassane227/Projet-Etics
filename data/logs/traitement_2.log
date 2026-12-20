@@ -1,0 +1,107 @@
++ AeroportStrasbourg_RSE_2023.pdf : Aéroport de Strasbourg 2023 (fr) — 13 pages, 27 passages
+
+=== AeroportStrasbourg_RSE_2023.pdf (Aéroport de Strasbourg 2023) ===
+   … identite
+   ! identite : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (2.6 GiB))
+   … effectifs
+   ! effectifs : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (2.6 GiB))
+   … finances
+   ! finances : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (2.5 GiB))
+   … emissions
+   ! emissions : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (3.6 GiB))
+   … objectifs
+   ! objectifs : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (3.6 GiB))
+   … politique
+   ! politique : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (3.5 GiB))
+   … certifications
+   ! certifications : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (3.1 GiB))
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_2_emissions, scope_3_emissions, carbon_neutrality_target_year
+
+=== AeroportStrasbourg_RSE_2023.pdf : 17 passages dans le périmètre RSE ===
+   pré-filtre : 14 passages avec indices, 14 retenus, 14 à analyser
+   [1-4/14]
+   ! lot 5879,5884,5888,5874 : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (2.9 GiB))
+   [5-8/14]
+   ! lot 5875,5881,5897,5876 : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (3.5 GiB))
+   [9-12/14]
+   ! lot 5877,5882,5883,5886 : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (2.7 GiB))
+   [13-14/14]
+   ! lot 5887,5890 : ÉCHEC (Échec après 2 essais : Ollama a renvoyé une erreur (500) : model requires more system memory (4.1 GiB) than is available (3.1 GiB))
+
+   VERDICT : NON_TOXIQUE — niveau faible, score 0.03 (textuel 0.0, données 0.1)
+   - 0 passage(s) toxique(s) sur 0 analysé(s) (les plus suspects parmi 17 passages RSE).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+= AeroportStrasbourg_RSE_2023.pdf : déjà ingéré, inchangé
+
+=== AeroportStrasbourg_RSE_2023.pdf (Aéroport de Strasbourg 2023) ===
+   … identite
+     company_name                   Aéroport de Strasbourg                                       [non_verifie]
+     siren                          005157333                                                    [invalide]
+     siret                          90515733300010                                               [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [non_verifie]
+     region                         Strasbourg                                                   [non_verifie]
+     industry_sector                Aéronautique                                                 [verifie, p6]
+   ✓ identite (267.2 s)
+   … effectifs
+     number_of_employees            95 salariés                                                  [verifie, p12]
+   ✓ effectifs (261.7 s)
+   … finances
+     turnover                       89.17 M€                                                     [verifie, p12]
+     net_income                     —                                                            [invalide, p10]
+     ebitda                         —                                                            [invalide, p10]
+   ✓ finances (229.7 s)
+   … emissions
+     total_emissions_tCO2e          1081 tCO2e                                                   [verifie, p5]
+     scope_1_emissions              910 tCO2e                                                    [non_verifie]
+     scope_2_emissions              171 tCO2e                                                    [non_verifie]
+     scope_3_emissions              —                                                            [invalide, p5]
+   ✓ emissions (240.8 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      -40% (compte tenu de la rigueur climatique) à l’horizon 2025 [verifie, p5]
+   ✓ objectifs (258.9 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p3]
+     climate_risk_management        “, afin de répondre aux attentes de ses clients, du territoi [verifie, p7]
+   ✓ politique (256.3 s)
+   … certifications
+     certifications                 Airport Carbon Accreditation (ACA) niveau 2                  [verifie, p4]
+   ✓ certifications (71.6 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 1081 » prise sur une ligne qui concerne le scope 3 (p. 5) : rejetée.
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== AeroportStrasbourg_RSE_2023.pdf : 17 passages dans le périmètre RSE ===
+   pré-filtre : 14 passages avec indices, 14 retenus, 14 à analyser
+   [1-4/14]
+     p.   5  objectif_sans_jalons (moyenne)        
+     p.   8  non toxique                           
+     p.  10  social_washing (moyenne)              
+     p.   3  langage_vague (faible)                
+   lot traité en 365 s (91 s par passage)
+   [5-8/14]
+     p.   3  greenwashing (elevee)                 
+     p.   7  non toxique                           
+     p.  13  non toxique                           
+     p.   3  langage_vague (moyenne)               
+   lot traité en 499 s (125 s par passage)
+   [9-12/14]
+     p.   4  langage_vague (moyenne)               
+     p.   7  social_washing (moyenne)              
+     p.   7  non toxique                           
+     p.   9  social_washing (moyenne)              
+   lot traité en 487 s (122 s par passage)
+   [13-14/14]
+     p.  10  social_washing (moyenne)              
+     p.  11  objectif_sans_jalons (elevee)         
+   lot traité en 262 s (131 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.294 (textuel 0.378, données 0.1)
+   - 8 passage(s) toxique(s) sur 14 analysé(s) (les plus suspects parmi 17 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Social washing (4), Langage vague ou invérifiable (3), Greenwashing (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 3 [Greenwashing, élevée] « « C’est précisément dans ce contexte que la raison d’être de la société trouve tout son sens, à savoir « donner des ailes durables à Strasbourg, capitale europé »
+   - p. 10 [Social washing, moyenne] « "La démarche QVT, débutée en 2022, témoigne de l’attachement de la Direction de l’Aéroport de Strasbourg au bien-être et à l’épanouissement de ses salariés. L’a »
+   - p. 3 [Langage vague ou invérifiable, moyenne] « « Ce n’est qu’en poursuivant une démarche d’amélioration continue de ses activités et de ses services avec une exigence accrue en termes de responsabilité socia »

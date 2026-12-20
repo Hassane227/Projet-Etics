@@ -1,0 +1,82 @@
++ Exponens_RSE_2023.pdf : Exponens 2023 (fr) — 25 pages, 50 passages
+
+=== Exponens_RSE_2023.pdf (Exponens 2023) ===
+   … identite
+     company_name                   Exponens                                                     [verifie, p5]
+     siren                          —                                                            [absent]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        —                                                            [absent]
+     region                         —                                                            [absent]
+     industry_sector                OTI                                                          [verifie, p23]
+   ✓ identite (141.8 s)
+   … effectifs
+     number_of_employees            407 salariés                                                 [verifie, p8]
+   ✓ effectifs (144.2 s)
+   … finances
+     turnover                       49 M€                                                        [verifie, p4]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (134.2 s)
+   … emissions
+     total_emissions_tCO2e          1935 tCO2e                                                   [verifie, p15]
+     scope_1_emissions              2850 tCO2e                                                   [verifie, p15]
+     scope_2_emissions              39.5 tCO2e                                                   [verifie, p15]
+     scope_3_emissions              4.75 tCO2e                                                   [verifie, p15]
+   ✓ emissions (156.2 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      1 935 tCO2e                                                  [approche, p15]
+   ✓ objectifs (141.4 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p3]
+     climate_risk_management        Aucune information                                           [non_verifie]
+   ✓ politique (158.4 s)
+   … certifications
+     certifications                 ISO 26000, ISO 20400                                         [verifie, p19]
+   ✓ certifications (107.6 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 2 894 tCO2e, total publié = 1 935 tCO2e (écart 50%)
+     [grave] ordre_grandeur_scopes : Le scope 3 vaut 0 fois les scopes 1+2 : erreur d'unité probable (×1 000)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== Exponens_RSE_2023.pdf : 45 passages dans le périmètre RSE ===
+   pré-filtre : 29 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   8  objectif_sans_jalons (moyenne)        
+     p.  22  langage_vague (faible)                
+     p.  24  objectif_sans_jalons (moyenne)        
+     p.   8  non toxique                           
+   lot traité en 277 s (69 s par passage)
+   [5-8/20]
+     p.   9  langage_vague (faible)                
+     p.  11  social_washing (moyenne)              
+     p.  16  objectif_sans_jalons (moyenne)        
+     p.  17  objectif_sans_jalons (moyenne)        
+   lot traité en 272 s (68 s par passage)
+   [9-12/20]
+     p.  17  langage_vague (faible)                
+     p.  19  objectif_sans_jalons (elevee)         
+     p.  20  non toxique                           
+     p.   6  non toxique                           
+   lot traité en 258 s (65 s par passage)
+   [13-16/20]
+     p.  10  non toxique                           
+     p.  15  langage_vague (moyenne)               
+     p.  22  langage_vague (moyenne)               
+     p.  23  non toxique                           
+   lot traité en 260 s (65 s par passage)
+   [17-20/20]
+     p.   3  langage_vague (faible)                
+     p.   7  langage_vague (faible)                
+     p.   9  non toxique                           
+     p.  10  greenwashing (moyenne)                
+   lot traité en 289 s (72 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.399 (textuel 0.314, données 0.6)
+   - 12 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 45 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (3), Social washing (1), Greenwashing (1).
+   - Qualité des données : 2 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes, ordre_grandeur_scopes, somme_scopes).
+   - p. 24 [Objectif lointain sans jalons, moyenne] « « Deux ans après l’intégration dans la stratégie du groupe d’une démarche responsable vis-à-vis de notre écosystème dans la stratégie du groupe, Exponens évolue »
+   - p. 11 [Social washing, moyenne] « Cette année, le Vexin Challenge Multisport s’est associé à La Note Rose, à qui tous les bénéfices de l’opération sont reversés. La Note Rose lutte contre le can »
+   - p. 16 [Objectif lointain sans jalons, moyenne] « À partir du 1er janvier 2024, Exponens va mettre en place une prime mobilité, plafonnée à 300 euros et cumulable avec les indemnités transport, la somme des deu »

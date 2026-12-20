@@ -1,0 +1,80 @@
++ Astera_DPEF_2023.pdf : Astera 2023 (fr) — 22 pages, 97 passages
+
+=== Astera_DPEF_2023.pdf (Astera 2023) ===
+   … identite
+     company_name                   Astera                                                       [verifie, p5]
+     siren                          —                                                            [invalide, p5]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p5]
+     country                        France                                                       [verifie, p12]
+     region                         Rouen                                                        [verifie, p14]
+     industry_sector                Répartition pharmaceutique et pôle Soins à la personne       [verifie, p5]
+   ✓ identite (159.9 s)
+   … effectifs
+     number_of_employees            718 salariés                                                 [non_verifie]
+   ✓ effectifs (144.3 s)
+   … finances
+     turnover                       2050 M€                                                      [non_verifie]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (165.7 s)
+   … emissions
+     total_emissions_tCO2e          23.9 tCO2e                                                   [verifie, p12]
+     scope_1_emissions              23.9 tCO2e                                                   [verifie, p12]
+     scope_2_emissions              199 tCO2e                                                    [verifie, p21]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (205.2 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      zéro accident                                                [verifie, p19]
+   ✓ objectifs (159.5 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p3]
+     climate_risk_management        —                                                            [absent]
+   ✓ politique (159.4 s)
+   … certifications
+     certifications                 ISO 9001                                                     [verifie, p13]
+   ✓ certifications (107.6 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_3_emissions, carbon_neutrality_target_year
+
+=== Astera_DPEF_2023.pdf : 92 passages dans le périmètre RSE ===
+   pré-filtre : 57 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   7  non toxique                           
+     p.  10  social_washing (moyenne)              
+     p.   3  langage_vague (moyenne)               
+     p.  11  objectif_sans_jalons (moyenne)        
+   lot traité en 278 s (70 s par passage)
+   [5-8/20]
+     p.   5  langage_vague (moyenne)               
+     p.   6  social_washing (moyenne)              
+     p.   7  objectif_sans_jalons (moyenne)        
+     p.   8  langage_vague (moyenne)               
+   lot traité en 239 s (60 s par passage)
+   [9-12/20]
+     p.   9  social_washing (moyenne)              
+     p.  10  langage_vague (moyenne)               
+     p.  11  greenwashing (moyenne)                
+     p.  17  langage_vague (faible)                
+   lot traité en 337 s (84 s par passage)
+   [13-16/20]
+     p.   4  omission_minimisation (moyenne)       
+     p.   5  social_washing (moyenne)              
+     p.   7  langage_vague (moyenne)               
+     p.   9  objectif_sans_jalons (faible)         
+   lot traité en 319 s (80 s par passage)
+   [17-20/20]
+     p.  10  social_washing (moyenne)              
+     p.  10  non toxique                           
+     p.  15  langage_vague (moyenne)               
+     p.  18  langage_vague (moyenne)               
+   lot traité en 264 s (66 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.4 (textuel 0.528, données 0.1)
+   - 17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 92 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Social washing (5), Objectif lointain sans jalons (3), Greenwashing (1), Omission ou minimisation (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 10 [Social washing, moyenne] « En France par exemple, depuis le début de l’année 2020, CERP Rouen réalise un suivi des accidents du travail à l’aide d’un support numérique. »
+   - p. 3 [Langage vague ou invérifiable, moyenne] « Astera est un groupe coopératif qui est parvenu à rassembler près de 6 600 sociétaires en 100 ans d’existence. »
+   - p. 11 [Objectif lointain sans jalons, moyenne] « Ces démarches illustrent l’engagement constant d’Astera envers des pratiques éco-responsables, sa volonté de promouvoir un environnement de travail durable et e »

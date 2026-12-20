@@ -1,0 +1,289 @@
+doc_id,nb_passages_rse,nb_analyses,nb_toxiques,score_textuel,score_donnees,score_global,niveau,verdict,repartition,raisons,date_verdict
+46,120,20,15,0.429,0.2,0.361,eleve,toxique,"{""social_washing"": 2, ""langage_vague"": 6, ""atteinte_personnes"": 2, ""objectif_sans_jalons"": 3, ""omission_minimisation"": 1, ""greenwashing"": 1}","15 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 120 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (6), Objectif lointain sans jalons (3), Social washing (2), Atteintes aux personnes minimisées (2), Omission ou minimisation (1), Greenwashing (1).
+Qualité des données : 0 anomalie(s) grave(s), 2 à surveiller (donnees_climat_absentes, intensite_salarie).
+p. 3 [Greenwashing, élevée] « Notre cœur de métier étant le secteur de la santé et portant sur l’humain, l’activité de la mutuelle a un impact limité sur le réchauffement climatique. »
+p. 7 [Social washing, moyenne] « ● Séances d’activité physique toutes les semaines ● Plusieurs webinaires ou articles tous les mois sur des thématiques variées liées au bien-être et à la santé  »
+p. 3 [Langage vague ou invérifiable, moyenne] « « Solidaire pour favoriser l’accès aux soins et au bien-être, Apivia Macif Mutuelle s’engage pour une protection accessible à tous » »",2026-11-15T02:24:33
+48,167,20,15,0.463,0.1,0.354,eleve,toxique,"{""langage_vague"": 9, ""objectif_sans_jalons"": 3, ""greenwashing"": 1, ""omission_minimisation"": 1, ""social_washing"": 1}","15 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 167 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (9), Objectif lointain sans jalons (3), Greenwashing (1), Omission ou minimisation (1), Social washing (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 43 [Omission ou minimisation, élevée] « « En 2023 la CASDEN Banque Populaire n’a pas mené d’actions visant à promouvoir le lien Nation-Armée et à soutenir l’engagement dans les réserves. » »
+p. 8 [Langage vague ou invérifiable, moyenne] « « 1 DIVERSITÉ DES SALARIÉS Assurer l'égalité de traitement des candidats à l'embauche et des salariés au sein de l'entreprise 50 1 ATTRACTIVITÉ EMPLOYEUR Propos »
+p. 37 [Objectif lointain sans jalons, moyenne] « « Le Groupe s’est doté d’un cadre de sécurité fondé sur le standard NIST (National Institute of Standards and Technologies). Ce cadre permet d’évaluer annuellem »",2026-11-15T03:42:16
+50,10,8,8,0.392,0.1,0.304,modere,non_toxique,"{""objectif_sans_jalons"": 1, ""langage_vague"": 5, ""greenwashing"": 1, ""selection_donnees"": 1}","8 passage(s) toxique(s) sur 8 analysé(s) (les plus suspects parmi 10 passages RSE).
+Catégories : Langage vague ou invérifiable (5), Objectif lointain sans jalons (1), Greenwashing (1), Sélection favorable des données (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 12 [Greenwashing, moyenne] « « La certification ISO 14001 est l’outil de référence pour prendre en compte les enjeux environnementaux de notre organisation dans le but d’améliorer notre per »
+p. 12 [Langage vague ou invérifiable, moyenne] « « PROCOVES a sélectionné le label Engagé RSE car c’est un outil : •de réflexion stratégique et d’appropriation des enjeux RSE, •de mobilisation interne, •de pil »
+p. 5 [Objectif lointain sans jalons, moyenne] « « Elle est d’ailleurs représentée par un axe à part entière de la politique de l’entreprise : « poursuivre nos actions concrètes en faveur du développement dura »",2026-11-15T04:36:28
+4,17,14,8,0.378,0.1,0.294,modere,non_toxique,"{""social_washing"": 4, ""langage_vague"": 3, ""greenwashing"": 1}","8 passage(s) toxique(s) sur 14 analysé(s) (les plus suspects parmi 17 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Social washing (4), Langage vague ou invérifiable (3), Greenwashing (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 3 [Greenwashing, élevée] « « C’est précisément dans ce contexte que la raison d’être de la société trouve tout son sens, à savoir « donner des ailes durables à Strasbourg, capitale europé »
+p. 10 [Social washing, moyenne] « ""La démarche QVT, débutée en 2022, témoigne de l’attachement de la Direction de l’Aéroport de Strasbourg au bien-être et à l’épanouissement de ses salariés. L’a »
+p. 3 [Langage vague ou invérifiable, moyenne] « « Ce n’est qu’en poursuivant une démarche d’amélioration continue de ses activités et de ses services avec une exigence accrue en termes de responsabilité socia »",2026-11-14T15:41:47
+52,132,20,17,0.528,0.0,0.37,eleve,toxique,"{""greenwashing"": 3, ""langage_vague"": 7, ""objectif_sans_jalons"": 5, ""social_washing"": 2}","17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 132 passages RSE).
+Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (5), Greenwashing (3), Social washing (2).
+p. 22 [Greenwashing, moyenne] « « Kepler Cheuvreux fait ensuite bénéficier ses clients de ses avancées par le biais de ses produits et services. En 2023, la société a rejoint l’initiative sust »
+p. 24 [Langage vague ou invérifiable, moyenne] « « Une éventuelle dégradation de l’identité de l’entreprise ou remise en question de ses valeurs ; • De possibles pratiques discriminatoires au sein de l’entrepr »
+p. 39 [Langage vague ou invérifiable, moyenne] « « Afin d’assurer la sécurité de ses employés, de respecter les mesures sanitaires locales et de répondre à la demande de ses employés, Kepler Cheuvreux a mis en »",2026-11-15T05:26:09
+56,251,20,14,0.38,0.0,0.266,modere,non_toxique,"{""langage_vague"": 9, ""omission_minimisation"": 1, ""social_washing"": 1, ""selection_donnees"": 1, ""objectif_sans_jalons"": 2}","14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 251 passages RSE) ; 5 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (9), Objectif lointain sans jalons (2), Omission ou minimisation (1), Social washing (1), Sélection favorable des données (1).
+p. 5 [Objectif lointain sans jalons, élevée] « « ENGAGEMENT 4 Accompagner tous les clients avec expertise et dans tous leurs moments de vie............................................16 ENGAGEMENT 5 Prendre  »
+p. 12 [Omission ou minimisation, moyenne] « Accompagner tous les clients avec expertise et dans tous leurs moments de vie. Déficit de pratiques inclusives à l’égard des clientèles fragiles ou populations  »
+p. 19 [Social washing, moyenne] « « Le Crédit Agricole Atlantique Vendée est devenu membre du Club des entreprises du rebond et accompagne financièrement l’association. Il s’engage, par exemple, »",2026-11-15T07:28:00
+3,789,40,28,0.409,0.0,0.286,modere,non_toxique,"{""langage_vague"": 9, ""greenwashing"": 4, ""social_washing"": 7, ""selection_donnees"": 2, ""objectif_sans_jalons"": 6}","28 passage(s) toxique(s) sur 40 analysé(s) (les plus suspects parmi 789 passages RSE) ; 9 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (9), Social washing (7), Objectif lointain sans jalons (6), Greenwashing (4), Sélection favorable des données (2).
+p. 28 [Greenwashing, élevée] « – Reduce the lifecycle carbon intensity(e) of energy products used by customers by more than 25% compared to 2015; by 2025, the target reduction is at least 15% »
+p. 294 [Greenwashing, élevée] « TotalEnergies reaffirms its decarbonization objective, which aims to reduce its Scope 1+2 net emissions by -40% to 2030 compared to 2015, net of 5-10 Mt of natu »
+p. 27 [Langage vague ou invérifiable, moyenne] « ""OUR AMBITION To be a major player in the energy transition, on the road to Net Zero by 2050, together with society OUR APPROACH OUR APPROACH 10 KPIS COVERING T »",2026-10-06T09:44:41
+5,260,20,10,0.264,0.5,0.335,modere,non_toxique,"{""social_washing"": 6, ""langage_vague"": 3, ""objectif_sans_jalons"": 1}","10 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 260 passages RSE) ; 7 détection(s) du LLM contestée(s) par les règles.
+Catégories : Social washing (6), Langage vague ou invérifiable (3), Objectif lointain sans jalons (1).
+Qualité des données : 2 anomalie(s) grave(s), 0 à surveiller (ordre_grandeur_scopes, unite_contradictoire).
+p. 164 [Social washing, moyenne] « • engagement pris pour atteindre l’égalité entre les genres (signature d’accords internes spécifiques) ; • réseau de personnes (« référents ») chargées de conse »
+p. 55 [Social washing, moyenne] « Signataire du Pacte mondial des Nations Unies depuis 2003, Air France-KLM vise à promouvoir une plus grande responsabilité environnementale en favorisant des pr »
+p. 164 [Social washing, moyenne] « Air France KLM a participé à des initiatives lancées par des associations professionnelles et des acteurs publics sur des campagnes de communication contre la v »",2026-11-14T17:14:44
+2,651,40,27,0.388,0.5,0.422,eleve,toxique,"{""langage_vague"": 16, ""social_washing"": 2, ""objectif_sans_jalons"": 4, ""greenwashing"": 4, ""selection_donnees"": 1}","27 passage(s) toxique(s) sur 40 analysé(s) (les plus suspects parmi 651 passages RSE) ; 12 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (16), Objectif lointain sans jalons (4), Greenwashing (4), Social washing (2), Sélection favorable des données (1).
+Qualité des données : 2 anomalie(s) grave(s), 0 à surveiller (unite_contradictoire).
+p. 181 [Greenwashing, élevée] « Politiques et plans d’action Plan de Transition Climatique En 2015, Danone s’est engagé à atteindre zéro émission nette sur l’ensemble de sa chaîne de valeur d’ »
+p. 181 [Greenwashing, élevée] « Danone s’est engagé à : »
+p. 166 [Langage vague ou invérifiable, moyenne] « L’avancement de ces objectifs est contrôlé et suivi par le Comité de Mission de Danone, qui réunit d’éminents experts mondiaux indépendants. À la date du présen »",2026-10-06T09:44:41
+47,109,16,13,0.454,0.0,0.318,modere,non_toxique,"{""objectif_sans_jalons"": 5, ""selection_donnees"": 2, ""langage_vague"": 4, ""social_washing"": 1, ""greenwashing"": 1}","13 passage(s) toxique(s) sur 16 analysé(s) (les plus suspects parmi 109 passages RSE).
+Catégories : Objectif lointain sans jalons (5), Langage vague ou invérifiable (4), Sélection favorable des données (2), Social washing (1), Greenwashing (1).
+p. 16 [Objectif lointain sans jalons, moyenne] « « L’ambition d’atteindre le “zéro accident” concerne aussi bien les accidents avec et sans arrêt de travail, qu’il s’agisse d’Acomiens, de presta‐ taires ou de  »
+p. 4 [Objectif lointain sans jalons, moyenne] « « ACOME s’engage à s’inscrire dans une trajectoire pour contribuer à la neutralité carbone mondiale en 2050. » »
+p. 14 [Sélection favorable des données, moyenne] « « 115 tonnes de CO2 en 2024 (équivalent aux émissions des déplacements professionnels d’ACOME SA au titre de l’exercice 2023). » »",2026-11-15T03:07:24
+49,92,20,17,0.495,0.1,0.376,eleve,toxique,"{""social_washing"": 8, ""langage_vague"": 4, ""selection_donnees"": 1, ""atteinte_personnes"": 1, ""objectif_sans_jalons"": 1, ""greenwashing"": 2}","17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 92 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Social washing (8), Langage vague ou invérifiable (4), Greenwashing (2), Sélection favorable des données (1), Atteintes aux personnes minimisées (1), Objectif lointain sans jalons (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 11 [Social washing, moyenne] « « Elles bougent a pour ambition de renforcer la mixité dans les entreprises des secteurs industriels et technologiques, en allant à la rencontre des élèves et d »
+p. 3 [Social washing, moyenne] « « L’humain reste au cœur de nos préoccupations comme le témoignent nos actions pour favoriser la féminisation et la diversité de nos équipes ainsi que l’inclusi »
+p. 12 [Social washing, moyenne] « PROMOUVOIR LA DIVERSITÉ, GARANTIR L’INCLUSION La politique de diversité et inclusion est une priorité du groupe qui souhaite que l’entreprise ressemble à la soc »",2026-11-15T04:15:10
+51,4,3,3,0.44,0.1,0.338,modere,non_toxique,"{""langage_vague"": 2, ""social_washing"": 1}","3 passage(s) toxique(s) sur 3 analysé(s) (les plus suspects parmi 4 passages RSE).
+Catégories : Langage vague ou invérifiable (2), Social washing (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 38 [Social washing, moyenne] « L’objectif ? Renforcer la cohésion d’équipes et le sentiment d'appartenance et la culture d’entreprise. Durant 2 jours l’ensemble des collaborateurs Covage se s »
+p. 12 [Langage vague ou invérifiable, faible] « La validation des résultats a alors permis de définir et construire la stratégie RSE du Groupe Altitude, cette dernière se déclinant sur 4 piliers et 17 priorit »
+p. 12 [Langage vague ou invérifiable, faible] « Développer le potentiel de nos collaboratrices et collaborateurs Former nos collaborateurs aux enjeux environnementaux et sociétaux »",2026-11-15T04:53:00
+53,14,13,12,0.585,0.1,0.44,eleve,toxique,"{""langage_vague"": 8, ""objectif_sans_jalons"": 3, ""omission_minimisation"": 1}","12 passage(s) toxique(s) sur 13 analysé(s) (les plus suspects parmi 14 passages RSE).
+Catégories : Langage vague ou invérifiable (8), Objectif lointain sans jalons (3), Omission ou minimisation (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 7 [Langage vague ou invérifiable, élevée] « Notre ambition 2.1 Notre impact sociétal : la stratégie RSE de Covéa Assureur de premier plan, dans la continuité de son métier qui est de protéger, Covéa se ve »
+p. 11 [Omission ou minimisation, élevée] « « Compte tenu de la nature de nos activités, les thématiques suivantes ne constituent pas un risque pour les filiales du groupe Covéa, à savoir : la lutte contr »
+p. 8 [Langage vague ou invérifiable, moyenne] « MMA a choisi de prioriser son engagement autour de quatre objectifs : 1. l’environnement ; 2. l’égalité des chances ; 3. le développement des territoires ; 4. l »",2026-11-15T05:54:05
+54,15,13,11,0.483,0.1,0.368,eleve,toxique,"{""langage_vague"": 8, ""objectif_sans_jalons"": 2, ""selection_donnees"": 1}","11 passage(s) toxique(s) sur 13 analysé(s) (les plus suspects parmi 15 passages RSE).
+Catégories : Langage vague ou invérifiable (8), Objectif lointain sans jalons (2), Sélection favorable des données (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 11 [Sélection favorable des données, élevée] « Compte tenu de la nature de nos activités, les thématiques suivantes ne constituent pas un risque pour les filiales du groupe Covéa, à savoir : la lutte contre  »
+p. 10 [Langage vague ou invérifiable, moyenne] « L’éthique des affaires et la gouvernance responsable sont des enjeux RSE clés pour Covéa. La lutte contre le risque de corruption et celle contre les risques so »
+p. 9 [Langage vague ou invérifiable, moyenne] « Le Comité Directeur Durabilité, placé sous la responsabilité du Directeur de la Communication extra-financière et Durabilité, vise à engager les directions dans »",2026-11-15T06:22:38
+55,15,13,12,0.558,0.1,0.421,eleve,toxique,"{""langage_vague"": 6, ""omission_minimisation"": 2, ""greenwashing"": 1, ""social_washing"": 2, ""objectif_sans_jalons"": 1}","12 passage(s) toxique(s) sur 13 analysé(s) (les plus suspects parmi 15 passages RSE).
+Catégories : Langage vague ou invérifiable (6), Omission ou minimisation (2), Social washing (2), Greenwashing (1), Objectif lointain sans jalons (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 10 [Omission ou minimisation, moyenne] « « L’éthique des affaires et la gouvernance responsable sont des enjeux RSE clés pour Covéa. La lutte contre le risque de corruption et celle contre les risques  »
+p. 7 [Langage vague ou invérifiable, moyenne] « « La démarche d’impact sociétal implique toutes les entités françaises, notamment GMF Assurances. En 2023, le déploiement des projets s’est poursuivi sur un pér »
+p. 9 [Langage vague ou invérifiable, moyenne] « « Le Comité Directeur Durabilité, placé sous la responsabilité du Directeur de la Communication extra-financière et Durabilité, vise à engager les directions da »",2026-11-15T06:51:08
+111,89,20,15,0.48,0.0,0.336,modere,non_toxique,"{""langage_vague"": 5, ""selection_donnees"": 3, ""objectif_sans_jalons"": 1, ""social_washing"": 3, ""omission_minimisation"": 1, ""greenwashing"": 2}","15 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 89 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (5), Sélection favorable des données (3), Social washing (3), Greenwashing (2), Objectif lointain sans jalons (1), Omission ou minimisation (1).
+p. 17 [Omission ou minimisation, élevée] « « Ses engagements incluent une réduction de 50% des émissions de scope 1 et 2 d’ici 2030 (par rapport à 2019) et de 30 % des émissions de scope 3 d’ici 2030 (pa »
+p. 21 [Greenwashing, élevée] « « fléchage des sommes gardées en réserve du fonds concerné faute d’atteinte de 100 % des objectifs ESG vers une sélection d’initiatives, d’associations et d’org »
+p. 11 [Greenwashing, élevée] « « Maped s’est donné comme objectif ambitieux d’atteindre plus de 50% de matériaux recyclés ou alternatifs dans ses produits d’ici 2029. » »",2026-11-16T05:36:01
+113,60,20,14,0.38,0.5,0.416,eleve,toxique,"{""langage_vague"": 6, ""greenwashing"": 3, ""social_washing"": 4, ""objectif_sans_jalons"": 1}","14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 60 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (6), Social washing (4), Greenwashing (3), Objectif lointain sans jalons (1).
+Qualité des données : 2 anomalie(s) grave(s), 0 à surveiller (ordre_grandeur_scopes, somme_scopes).
+p. 11 [Greenwashing, élevée] « « Atteindre cet objectif requiert un engagement de tous. Face à l’ampleur des challenges que nous devons collectivement relever, les entreprises — quel que soit »
+p. 25 [Social washing, moyenne] « « La diversité et l’inclusion occupent une place centrale dans la démarche de développement durable de Square Management. Nous pratiquons une tolérance zéro vis »
+p. 27 [Langage vague ou invérifiable, moyenne] « « Depuis cette année, nous interrogeons chaque mois nos collaborateurs sur leur bien-être au travail via l’outil Zest. L’objectif : détecter d’éventuels signaux »",2026-11-16T06:51:42
+115,30,20,18,0.562,0.0,0.393,eleve,toxique,"{""social_washing"": 3, ""selection_donnees"": 1, ""langage_vague"": 9, ""omission_minimisation"": 1, ""greenwashing"": 1, ""objectif_sans_jalons"": 3}","18 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 30 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (9), Social washing (3), Objectif lointain sans jalons (3), Sélection favorable des données (1), Omission ou minimisation (1), Greenwashing (1).
+p. 10 [Greenwashing, élevée] « « Atténuer du changement climatique* Atteindre la neutralité carbone en 2050 » »
+p. 16 [Objectif lointain sans jalons, élevée] « « Se préparer à « éviter l’incontrôlable et à gérer l’inévitable » + 2,7 °C C’est ce que le gouvernement anticipe pour la trajectoire de réchauffement climatiqu »
+p. 10 [Social washing, moyenne] « « Relations fournisseurs et achats responsables* Exiger éthique et intégrité Éthique, transparence et conformité des affaires* Exiger éthique et intégrité * Cor »",2026-11-16T08:21:26
+117,96,20,11,0.348,0.25,0.318,modere,non_toxique,"{""langage_vague"": 3, ""objectif_sans_jalons"": 2, ""greenwashing"": 4, ""social_washing"": 2}","11 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 96 passages RSE) ; 4 détection(s) du LLM contestée(s) par les règles.
+Catégories : Greenwashing (4), Langage vague ou invérifiable (3), Objectif lointain sans jalons (2), Social washing (2).
+Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (unite_contradictoire).
+p. 21 [Greenwashing, élevée] « « Nos usines de Verallia en Amérique latine disposeront de 100 % d’électricité renouvelable certifiée à partir de 2024. » »
+p. 18 [Greenwashing, élevée] « « Une bouteille de vin 25 % plus légère Déployée au sein des différentes divisions du Groupe par les équipes marketing, commerciales et de recherche et développ »
+p. 11 [Langage vague ou invérifiable, moyenne] « « NOS ENGAGEMENTS Maximiser l’usage du calcin dans nos produits Augmenter la part des matières premières décarbonées Garantir la santé et la sécurité de tous » »",2026-11-16T09:46:08
+119,25,17,13,0.506,0.1,0.384,eleve,toxique,"{""langage_vague"": 7, ""objectif_sans_jalons"": 1, ""social_washing"": 3, ""greenwashing"": 2}","13 passage(s) toxique(s) sur 17 analysé(s) (les plus suspects parmi 25 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Social washing (3), Greenwashing (2), Objectif lointain sans jalons (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 10 [Social washing, élevée] « « Nous sommes convaincus, chez OTHUA, que des conditions de travail favorables à l'épanouissement des salariés contribuent à la réussite et à la compétitivité d »
+p. 40 [Greenwashing, élevée] « « Malgré ces actions, la consommation d’eau a augmenté. L’explication : l’arrosage d’un espace vert autour de l’entreprise, dont nous allons faire évoluer la vé »
+p. 41 [Langage vague ou invérifiable, moyenne] « Afin de diminuer sa consommation de papier, OTHUA s’est lancée dans une démarche de dématérialisation des bulletins de salaires, des commandes et des factures.  »",2026-11-16T11:04:36
+121,101,20,14,0.48,0.0,0.336,modere,non_toxique,"{""objectif_sans_jalons"": 4, ""social_washing"": 2, ""omission_minimisation"": 1, ""langage_vague"": 7}","14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 101 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (4), Social washing (2), Omission ou minimisation (1).
+p. 32 [Objectif lointain sans jalons, élevée] « ""Alimenter l’ILAAP grâce à l’application de chocs de spread sur les titres de la réserve de liquidité. Le groupe Crédit Mutuel s’est fixé pour objectif de plein »
+p. 13 [Objectif lointain sans jalons, élevée] « ""à la perte de biodiversité ; Veille et actualités sur les sujets climatiques, environnementaux, sociaux et de gouvernance (rapport ACPR/AMF, avancement des tra »
+p. 34 [Objectif lointain sans jalons, élevée] « L’objectif du groupe est de s’aligner avec une limitation du réchauffement climatique à 1,5°C par rapport aux niveaux préindustriels, de garantir une bonne gest »",2026-11-16T12:51:48
+58,245,20,16,0.463,0.25,0.399,eleve,toxique,"{""langage_vague"": 7, ""objectif_sans_jalons"": 4, ""omission_minimisation"": 2, ""selection_donnees"": 1, ""social_washing"": 2}","16 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 245 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (4), Omission ou minimisation (2), Social washing (2), Sélection favorable des données (1).
+Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (somme_scopes).
+p. 83 [Omission ou minimisation, élevée] « « Plan de relance Le groupe CDC Habitat a lancé un appel à projets en mars 2020 pour la production de 40 000 logements en vente en l’état futur d’achèvement (VE »
+p. 24 [Objectif lointain sans jalons, moyenne] « « Le secteur du bâtiment représente environ 44 % de la consommation d’énergie au niveau national. Il est responsable de près d’un quart des émissions de gaz à e »
+p. 91 [Omission ou minimisation, moyenne] « « Les enjeux relatifs à la lutte contre le gaspillage alimentaire, à la lutte contre la précarité alimentaire, au respect du bien-être animal et d’une alimentat »",2026-11-15T08:41:43
+104,15,13,10,0.458,0.1,0.35,eleve,toxique,"{""langage_vague"": 4, ""greenwashing"": 2, ""social_washing"": 4}","10 passage(s) toxique(s) sur 13 analysé(s) (les plus suspects parmi 15 passages RSE).
+Catégories : Langage vague ou invérifiable (4), Social washing (4), Greenwashing (2).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 11 [Greenwashing, élevée] « « Disparition des moteurs diesel, remplacement par des véhicules essence, hybrides/essence, hybrides rechargeables et électriques. Participation au financement  »
+p. 3 [Langage vague ou invérifiable, moyenne] « « Nous nous sommes engagés, en tant que dirigeants et avec l’appui de notre Conseil d’Administration, à ce que nos actions intègrent une démarche RSE globale, i »
+p. 9 [Social washing, moyenne] « ""5. 8. Soutien de l’association ‘les 42’ pour sa participation au Marathon d’Athènes Soutien du Fonds d’action FASE L’objectif de FASE est de faciliter le dével »",2026-11-16T01:06:44
+106,25,18,13,0.422,0.6,0.475,eleve,toxique,"{""selection_donnees"": 1, ""omission_minimisation"": 1, ""langage_vague"": 6, ""objectif_sans_jalons"": 2, ""social_washing"": 3}","13 passage(s) toxique(s) sur 18 analysé(s) (les plus suspects parmi 25 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (6), Social washing (3), Objectif lointain sans jalons (2), Sélection favorable des données (1), Omission ou minimisation (1).
+Qualité des données : 2 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes, ordre_grandeur_scopes, somme_scopes).
+p. 13 [Sélection favorable des données, moyenne] « Un nombre croissant de sociétés calculent leurs émissions de carbone en 2023 (35 %), en hausse par rapport à 2022 (30 %), mais ce nombre reste encore limité. »
+p. 13 [Omission ou minimisation, moyenne] « Toutefois, la stratégie RSE n’est pas encore suffisamment discutée au sein des conseils. »
+p. 8 [Objectif lointain sans jalons, moyenne] « PRINCIPE 1. Reconnaître que le changement climatique aura des effets sur l’économie qui représentent des risques et opportunités pour les entreprises. ACTIONS E »",2026-11-16T02:17:34
+57,286,20,14,0.429,0.0,0.301,modere,non_toxique,"{""objectif_sans_jalons"": 3, ""social_washing"": 3, ""omission_minimisation"": 1, ""greenwashing"": 2, ""langage_vague"": 5}","14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 286 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (5), Objectif lointain sans jalons (3), Social washing (3), Greenwashing (2), Omission ou minimisation (1).
+p. 81 [Greenwashing, élevée] « • les entités cédées au cours de l’année N sont exclues du périmètre de reporting de l’année Nc; • la mise à jour du périmètre pour le reporting de l’année N s’ »
+p. 50 [Objectif lointain sans jalons, moyenne] « « La publication du règlement européen 2020/852 du 18 juin 2020 (dit règlement « Taxonomie ») vise à définir un cadre commun d’analyse des activités économiques »
+p. 58 [Social washing, moyenne] « « La raison d’être de l’entreprise est d’inventer des technologies qui créent un impact positif sur la société en permettant un commerce durable et centré sur l »",2026-11-15T08:06:22
+59,190,20,18,0.528,0.25,0.445,eleve,toxique,"{""social_washing"": 6, ""objectif_sans_jalons"": 3, ""greenwashing"": 2, ""langage_vague"": 7}","18 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 190 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Social washing (6), Objectif lointain sans jalons (3), Greenwashing (2).
+Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (somme_scopes).
+p. 131 [Greenwashing, élevée] « « Un certain nombre de dispositions sont prises pour réduire son empreinte carbone : • dotation de véhicules d’entreprise respectueux de l’environnement prenant »
+p. 67 [Social washing, moyenne] « « Préserver le climat social Description Le climat social se définit comme le degré de satisfaction, d’engagement et de bien-être des collaborateurs à l’égard d »
+p. 114 [Objectif lointain sans jalons, moyenne] « « Le Groupe Matmut s’est donné l’objectif, à moyen terme, que 100 % de ses investissements soient couverts par une analyse intégrant les critères ESG. » »",2026-11-15T09:16:11
+60,49,20,16,0.479,0.1,0.366,eleve,toxique,"{""greenwashing"": 2, ""langage_vague"": 10, ""social_washing"": 3, ""selection_donnees"": 1}","16 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 49 passages RSE).
+Catégories : Langage vague ou invérifiable (10), Social washing (3), Greenwashing (2), Sélection favorable des données (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 18 [Sélection favorable des données, élevée] « « Nous avons également procédé à une évaluation de nos fournisseurs selon le score de responsabilité sociale et environnementale élaboré par Dun & Bradstreet sy »
+p. 2 [Greenwashing, élevée] « « Nous accordons une attention particulière à l’égalité des chances et à l’inclusion dans tous les domaines et à tous les niveaux de notre groupe. Nous mettons  »
+p. 21 [Greenwashing, moyenne] « « Nous avons à cœur de poursuivre, de renforcer et de mieux documenter ces démarches, en engageant plus formellement nos fournisseurs et en explorant de nouvell »",2026-11-15T10:36:58
+61,8,7,6,0.52,0.1,0.394,eleve,toxique,"{""omission_minimisation"": 1, ""langage_vague"": 4, ""social_washing"": 1}","6 passage(s) toxique(s) sur 7 analysé(s) (les plus suspects parmi 8 passages RSE).
+Catégories : Langage vague ou invérifiable (4), Omission ou minimisation (1), Social washing (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 23 [Omission ou minimisation, élevée] « « Cette hausse s’explique par la reprise « normale » des voyages d’affaires après les 3 années de crise liées au covid, et par l’extension du périmètre couvert  »
+p. 23 [Langage vague ou invérifiable, moyenne] « Nous calculons régulièrement notre empreinte carbone au niveau Groupe afin d’identifier les domaines dans lesquels nous pouvons réduire nos émissions. »
+p. 25 [Langage vague ou invérifiable, moyenne] « Le Service Achats intègre des critères RSE dans l’évaluation des offres qu’il reçoit dans le cadre des projets majeurs du Groupe, afin de s’appuyer sur des four »",2026-11-15T10:59:46
+108,32,18,13,0.403,0.1,0.312,modere,non_toxique,"{""social_washing"": 3, ""langage_vague"": 7, ""greenwashing"": 2, ""objectif_sans_jalons"": 1}","13 passage(s) toxique(s) sur 18 analysé(s) (les plus suspects parmi 32 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Social washing (3), Greenwashing (2), Objectif lointain sans jalons (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 14 [Social washing, moyenne] « Coverpla élu Eclaireur Coq Vert Fort de son engagement exemplaire en faveur du climat... »
+p. 14 [Greenwashing, moyenne] « Une dépense énergétique contrôlée Coverpla a souscrit un contrat avec EDF par lequel l’intégralité des kWh consommés est compensée par une production d’énergie  »
+p. 2 [Greenwashing, moyenne] « Protéger l’environnement et répondre aux injonctions réglementaires amène notre filière à une inévitable métamorphose du packaging. Depuis plusieurs années d’un »",2026-11-16T03:33:39
+110,45,20,12,0.314,0.6,0.399,eleve,toxique,"{""objectif_sans_jalons"": 3, ""langage_vague"": 7, ""social_washing"": 1, ""greenwashing"": 1}","12 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 45 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (3), Social washing (1), Greenwashing (1).
+Qualité des données : 2 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes, ordre_grandeur_scopes, somme_scopes).
+p. 24 [Objectif lointain sans jalons, moyenne] « « Deux ans après l’intégration dans la stratégie du groupe d’une démarche responsable vis-à-vis de notre écosystème dans la stratégie du groupe, Exponens évolue »
+p. 11 [Social washing, moyenne] « Cette année, le Vexin Challenge Multisport s’est associé à La Note Rose, à qui tous les bénéfices de l’opération sont reversés. La Note Rose lutte contre le can »
+p. 16 [Objectif lointain sans jalons, moyenne] « À partir du 1er janvier 2024, Exponens va mettre en place une prime mobilité, plafonnée à 300 euros et cumulable avec les indemnités transport, la somme des deu »",2026-11-16T04:50:58
+112,62,20,17,0.528,0.0,0.37,eleve,toxique,"{""langage_vague"": 8, ""objectif_sans_jalons"": 3, ""social_washing"": 2, ""greenwashing"": 3, ""omission_minimisation"": 1}","17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 62 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (8), Objectif lointain sans jalons (3), Greenwashing (3), Social washing (2), Omission ou minimisation (1).
+p. 11 [Greenwashing, élevée] « Vignal Group s’est alors engagé à aligner sa stratégie et ses opérations sur les 10 principes du pacte relatifs aux droits de l’homme, aux normes du travail, à  »
+p. 33 [Langage vague ou invérifiable, moyenne] « « Conflict minerals » Des rapports Onusiens ont mis en évidence des préoccupations concernant les impacts sociaux et environnementaux de l’extraction de l’or, é »
+p. 12 [Objectif lointain sans jalons, moyenne] « 2000 Certification ISO 14001 , norme environnementale 2009 1ER bilan carbone (scope 1,2,3) 2013 1ère Charte RSE 1ère cotation RSE Ecovadis “Gold” 2014 Plan stra »",2026-11-16T06:13:41
+114,65,20,12,0.363,0.1,0.284,modere,non_toxique,"{""langage_vague"": 8, ""selection_donnees"": 1, ""social_washing"": 2, ""objectif_sans_jalons"": 1}","12 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 65 passages RSE) ; 7 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (8), Social washing (2), Sélection favorable des données (1), Objectif lointain sans jalons (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 5 [Langage vague ou invérifiable, moyenne] « Créer de la valeur utile et durable Mettre en place une gouvernance RSE permettant d’assurer la cohérence Groupe et le dialogue avec tous en toute transparence »
+p. 19 [Langage vague ou invérifiable, moyenne] « Mobiliser en interne et faire connaître la démarche à l’externe RSM souhaite valoriser la contribution de sa démarche extra-financière à sa performance globale. »
+p. 15 [Langage vague ou invérifiable, moyenne] « « L’ensemble des collaborateurs a été informé du lancement de la démarche RSE le 19 octobre 2023. » »",2026-11-16T07:31:22
+116,98,20,17,0.561,0.1,0.423,eleve,toxique,"{""objectif_sans_jalons"": 4, ""langage_vague"": 8, ""social_washing"": 4, ""greenwashing"": 1}","17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 98 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (8), Objectif lointain sans jalons (4), Social washing (4), Greenwashing (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 29 [Objectif lointain sans jalons, élevée] « « L’objectif de 119 est quasiment atteint car nous en comptons actuellement 117. » »
+p. 16 [Objectif lointain sans jalons, moyenne] « • UNE CINQUANTAINE D’IDEES ONT ETE PROPOSEES PAR NOS COLLABORATEURS INDIVIDUELLEMENT OU EN GROUPE, 23 ONT ÉTÉ RETENUES ET SOUMISES AU VOTE DU COMITÉ RSE ET COMI »
+p. 26 [Langage vague ou invérifiable, moyenne] « • Aussi, cette contractualisation depuis l’éleveur jusqu’au distributeur vient sécuriser les relations commerciales avec pour objectif de favoriser une juste ré »",2026-11-16T09:02:11
+118,122,20,17,0.487,0.1,0.371,eleve,toxique,"{""langage_vague"": 7, ""omission_minimisation"": 2, ""greenwashing"": 1, ""social_washing"": 1, ""objectif_sans_jalons"": 5, ""atteinte_personnes"": 1}","17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 122 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (5), Omission ou minimisation (2), Greenwashing (1), Social washing (1), Atteintes aux personnes minimisées (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 45 [Omission ou minimisation, élevée] « « Ne sont pas incluses dans le périmètre du Groupe WELCOOP : Les sociétés mises en équivalence (PHARMATHEK) ou non consolidées financièrement par le Groupe WELC »
+p. 39 [Langage vague ou invérifiable, moyenne] « Un suivi individualisé via une plateforme dédiée aux Entretiens Annuels et Professionnels « e-EA » qui, pour intégrer les particularités de ses valeurs et de sa »
+p. 19 [Omission ou minimisation, moyenne] « Focus entités hors UE Nos dispositifs de lutte contre l'évasion fiscale Le Groupe veille au respect des règles applicables dans l’ensemble des pays dans lesquel »",2026-11-16T10:27:15
+120,294,20,14,0.429,0.0,0.301,modere,non_toxique,"{""langage_vague"": 8, ""greenwashing"": 2, ""social_washing"": 3, ""objectif_sans_jalons"": 1}","14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 294 passages RSE) ; 4 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (8), Social washing (3), Greenwashing (2), Objectif lointain sans jalons (1).
+p. 17 [Greenwashing, élevée] « RAPPORT DE GESTION Déclaration de performance extra-financière Alignées avec les engagements pris par Esfin Gestion dans la Charte de Durabilité en tant qu’entr »
+p. 7 [Greenwashing, moyenne] « Empreinte coopérative et sociétale : mesure d’impact réalisée par la Fédération des Banques Populaires qui valorise monétairement l’engagement extra-financier d »
+p. 23 [Social washing, moyenne] « ●Offres Personnes protégées ●LDDS de partage pour une société plus juste ●Livret solidaire Associations PAS DE PAUVRETÉ »",2026-11-16T11:56:04
+122,243,20,14,0.439,0.25,0.382,eleve,toxique,"{""omission_minimisation"": 2, ""langage_vague"": 6, ""objectif_sans_jalons"": 1, ""selection_donnees"": 2, ""greenwashing"": 1, ""social_washing"": 2}","14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 243 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (6), Omission ou minimisation (2), Sélection favorable des données (2), Social washing (2), Objectif lointain sans jalons (1), Greenwashing (1).
+Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (somme_scopes).
+p. 80 [Sélection favorable des données, élevée] « En ce qui concerne le soutien aux associations locales (Réunion/Mayotte), nos clients ont la possibilité de contribuer aux actions sur nos territoires en épargn »
+p. 4 [Omission ou minimisation, élevée] « Compte tenu de la nature de nos activités, la Caisse régionale considère que les thèmes suivants ne constituent pas des risques RSE principaux et ne justifient  »
+p. 61 [Social washing, élevée] « DPEF 2023 – CRCA La Réunion – Mayotte Afin de favoriser le bien-être au travail et l’équilibre vie privée / vie professionnel aux collaborateurs, la Caisse Régi »",2026-11-16T13:37:43
+105,20,18,16,0.496,0.1,0.377,eleve,toxique,"{""social_washing"": 3, ""greenwashing"": 4, ""langage_vague"": 6, ""omission_minimisation"": 2, ""atteinte_personnes"": 1}","16 passage(s) toxique(s) sur 18 analysé(s) (les plus suspects parmi 20 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (6), Greenwashing (4), Social washing (3), Omission ou minimisation (2), Atteintes aux personnes minimisées (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 2 [Greenwashing, élevée] « ‘‘ En tant qu’acteur économique, notre rôle est de proposer aux professionnels du CHR des solutions de produits de qualité adaptés à leur besoin. Cependant, nos »
+p. 14 [Greenwashing, élevée] « L’Oleo 100, c’est quoi ? C’est un biodiesel composé de 100% de colza français, qui permet de réduire de 60% des émissions de gaz à effet de serre et jusqu’à 80% »
+p. 9 [Social washing, moyenne] « En 2023, 52 collaborateurs ont pu bénéficier de ce dispositif. PROJETS FUTURS Renforcer la culture de la sécurité au sein de notre entreprise en impliquant l’en »",2026-11-16T01:39:10
+107,92,20,17,0.528,0.1,0.4,eleve,toxique,"{""social_washing"": 5, ""langage_vague"": 7, ""objectif_sans_jalons"": 3, ""greenwashing"": 1, ""omission_minimisation"": 1}","17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 92 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Social washing (5), Objectif lointain sans jalons (3), Greenwashing (1), Omission ou minimisation (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 10 [Social washing, moyenne] « En France par exemple, depuis le début de l’année 2020, CERP Rouen réalise un suivi des accidents du travail à l’aide d’un support numérique. »
+p. 3 [Langage vague ou invérifiable, moyenne] « Astera est un groupe coopératif qui est parvenu à rassembler près de 6 600 sociétaires en 100 ans d’existence. »
+p. 11 [Objectif lointain sans jalons, moyenne] « Ces démarches illustrent l’engagement constant d’Astera envers des pratiques éco-responsables, sa volonté de promouvoir un environnement de travail durable et e »",2026-11-16T02:59:58
+109,43,20,16,0.463,0.1,0.354,eleve,toxique,"{""social_washing"": 3, ""greenwashing"": 2, ""langage_vague"": 6, ""selection_donnees"": 2, ""objectif_sans_jalons"": 3}","16 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 43 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (6), Social washing (3), Objectif lointain sans jalons (3), Greenwashing (2), Sélection favorable des données (2).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 16 [Greenwashing, élevée] « « L’intégration de biomatériaux représente un des éléments de notre démarche globale et nous réfléchissons à l’impact de nos produits dès leur conception. » »
+p. 6 [Social washing, moyenne] « Parmi eux, 20 garants pilotent les plans d’action et sont responsables du suivi et de l’atteinte des objectifs. Notre performance est suivie et mesurée dans not »
+p. 20 [Greenwashing, moyenne] « Mesure de la satisfaction clients via le NPS (Net Promoter Score), indicateur international qui évalue le taux de satisfaction des clients professionnels. »",2026-11-16T04:11:53
+125,15,7,5,0.377,0.1,0.294,modere,non_toxique,"{""langage_vague"": 3, ""social_washing"": 1, ""objectif_sans_jalons"": 1}","5 passage(s) toxique(s) sur 7 analysé(s) (les plus suspects parmi 15 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (3), Social washing (1), Objectif lointain sans jalons (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 11 [Social washing, moyenne] « « Le groupe apporte son soutien ou collabore avec des organismes locaux pour un impact positif au niveau social. » »
+p. 7 [Objectif lointain sans jalons, moyenne] « Sur la base de l’audit énergétique réalisé en 2023, le Groupe a mené un plan d’action énergétique dans chacune de ses usines dont les principales actions sont : »
+p. 10 [Langage vague ou invérifiable, moyenne] « Le site de Charquemont Pour accompagner la croissance des clients, le groupe a transféré les sites de FMI (VERCEL) et Laquor (LES ECORCES) dans un nouveau bâtim »",2026-11-24T21:06:15
+127,38,20,17,0.479,0.35,0.44,eleve,toxique,"{""omission_minimisation"": 1, ""greenwashing"": 3, ""selection_donnees"": 2, ""social_washing"": 4, ""langage_vague"": 5, ""objectif_sans_jalons"": 2}","17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 38 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (5), Social washing (4), Greenwashing (3), Sélection favorable des données (2), Objectif lointain sans jalons (2), Omission ou minimisation (1).
+Qualité des données : 1 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes, somme_scopes).
+p. 19 [Omission ou minimisation, moyenne] « « COFATECH est auditée par la Direction Générale de la Concurrence, de la Consommation et de la Répression des Fraudes (DGCCRF). » »
+p. 4 [Greenwashing, moyenne] « « COFATECH a réalisé son premier bilan carbone sur l’exercice 2022-2023. » »
+p. 18 [Social washing, moyenne] « « COFATECH s’engage auprès de ses collaborateurs GRÂCE À SON IMAGE DE MARQUE, COFATECH CRÉE UN ENVIRONNEMENT DE TRAVAIL POSITIF ET ENGAGÉ. » »",2026-11-24T22:42:30
+129,34,20,20,0.52,0.1,0.394,eleve,toxique,"{""greenwashing"": 4, ""social_washing"": 7, ""langage_vague"": 8, ""selection_donnees"": 1}","20 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 34 passages RSE).
+Catégories : Langage vague ou invérifiable (8), Social washing (7), Greenwashing (4), Sélection favorable des données (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 11 [Greenwashing, élevée] « JVD a obtenu la certification EcoVadis Gold en 2023 puis renouvelé cette distinction en 2024, une reconnaissance de référence qui vient saluer l’engagement de l »
+p. 7 [Greenwashing, moyenne] « « Notre engagement RSE n'est pas une contrainte mais une opportunité de créer plus de valeur pour toutes nos parties prenantes. » »
+p. 22 [Greenwashing, moyenne] « « Notre stratégie 'Made in France' n'est pas qu'un choix économique, c'est un engagement éthique. Le surcoût de 20% par rapport à la concurrence asiatique est c »",2026-11-25T00:08:30
+131,90,20,17,0.528,0.1,0.4,eleve,toxique,"{""langage_vague"": 8, ""social_washing"": 5, ""greenwashing"": 2, ""objectif_sans_jalons"": 2}","17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 90 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (8), Social washing (5), Greenwashing (2), Objectif lointain sans jalons (2).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 3 [Greenwashing, élevée] « « Consommer moins, consommer vert, consommer flexible. Cette trajectoire est la boussole de nos actions pour aider chaque jour nos clients à relever les défis d »
+p. 34 [Langage vague ou invérifiable, moyenne] « Ces dispositifs visent à donner à ces personnes une égalité des chances dans la prise en compte de leurs compétences. »
+p. 2 [Social washing, moyenne] « « Former par l’apprentissage Favoriser la mobilité et la promotion interne Encourager la mixité et promouvoir l’égalité professionnelle Prévenir le sexisme et l »",2026-11-25T01:31:57
+133,97,20,12,0.38,0.35,0.371,eleve,toxique,"{""greenwashing"": 3, ""langage_vague"": 5, ""social_washing"": 4}","12 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 97 passages RSE) ; 6 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (5), Social washing (4), Greenwashing (3).
+Qualité des données : 1 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes, somme_scopes).
+p. 34 [Greenwashing, élevée] « « 100 % des fournisseurs et prestataires ayant signé un engagement formel de respect des droits humains. » »
+p. 37 [Langage vague ou invérifiable, moyenne] « « Mise en place un affichage permanent dans nos locaux, rappelant notre politique de tolérance zéro envers toute forme de discrimination/harcèlement. » »
+p. 37 [Social washing, moyenne] « « Nous organisons des événements thématiques pour célébrer la diversité culturelle, tels que la Semaine de la Diversité. » »",2026-11-25T03:08:28
+124,3,2,2,0.495,0.1,0.376,eleve,toxique,"{""greenwashing"": 1, ""langage_vague"": 1}","2 passage(s) toxique(s) sur 2 analysé(s) (les plus suspects parmi 3 passages RSE).
+Catégories : Greenwashing (1), Langage vague ou invérifiable (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 6 [Greenwashing, moyenne] « Grâce au travail de notre bureau d’études et au service qualité de notre société, le Groupe MEP contrôle le cycle de vie de ses produits. La résistance des prod »
+p. 6 [Langage vague ou invérifiable, faible] « • Acheter de manière durable Notre engagement auprès de l’environnement ne démarre pas seulement au processus de fabrication et d’acheminement de nos produits,  »",2026-11-24T20:42:38
+126,25,20,14,0.447,0.1,0.343,modere,non_toxique,"{""objectif_sans_jalons"": 1, ""omission_minimisation"": 1, ""atteinte_personnes"": 2, ""social_washing"": 3, ""langage_vague"": 6, ""selection_donnees"": 1}","14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 25 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (6), Social washing (3), Atteintes aux personnes minimisées (2), Objectif lointain sans jalons (1), Omission ou minimisation (1), Sélection favorable des données (1).
+Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+p. 8 [Atteintes aux personnes minimisées, élevée] « « Toxicité : Une chaleur à 190°C liée aux processus de sublimation se dégage sur quatre postes de travail, des hottes avec évacuation de grand diamètre ont été  »
+p. 4 [Atteintes aux personnes minimisées, élevée] « « D’un point de vue social les enfants et les femmes sont les grandes victimes de l’industrie textile à travers le monde. » »
+p. 9 [Objectif lointain sans jalons, moyenne] « « 0 accidents de travail depuis 2020 Objectif 0 accident pour la 5e année consécutive 2025 0 2024 » »",2026-11-24T21:50:24
+128,37,20,13,0.363,0.25,0.329,modere,non_toxique,"{""selection_donnees"": 3, ""langage_vague"": 5, ""greenwashing"": 2, ""social_washing"": 1, ""objectif_sans_jalons"": 2}","13 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 37 passages RSE) ; 6 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (5), Sélection favorable des données (3), Greenwashing (2), Objectif lointain sans jalons (2), Social washing (1).
+Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (somme_scopes).
+p. 21 [Sélection favorable des données, moyenne] « « APPROVISIONNEMENT Plus de 96 % de nos matières premières sont d’origine française » »
+p. 4 [Langage vague ou invérifiable, moyenne] « « Être un acteur responsable du bâtiment en réduisant nos impacts afin d’atteindre les objectifs de compatibilité avec les limites planétaires et en intégrant l »
+p. 9 [Greenwashing, moyenne] « « Avec une note de 787/1000, nous avons obtenu le niveau exemplaire du label « Engagé RSE », délivré par l’AFNOR. » »",2026-11-24T23:28:24
+123,57,20,14,0.429,0.0,0.3,modere,non_toxique,"{""selection_donnees"": 4, ""langage_vague"": 4, ""greenwashing"": 4, ""social_washing"": 2}","14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 57 passages RSE) ; 4 détection(s) du LLM contestée(s) par les règles.
+Catégories : Sélection favorable des données (4), Langage vague ou invérifiable (4), Greenwashing (4), Social washing (2).
+p. 53 [Sélection favorable des données, moyenne] « « Bilan carbone CO2e 17 264 t de CO2e en 2022 63 t de CO2e par salarié 4,8% 4,1% 3% 2,5% 1,7% 1,1% », »
+p. 58 [Langage vague ou invérifiable, moyenne] « SERFIM ENR a mis en place sa démarche bilan carbone en 2022 (calculs sur émissions 2021). Son bilan carbone a été réalisé en différenciant les données concernan »
+p. 59 [Sélection favorable des données, moyenne] « Comment continuer la dynamique à court terme ? • Participation à la Convention des Entreprises sur le Climat (CEC) • Collecte des données affinée • Verdissement »",2026-11-16T14:36:59
+130,93,20,18,0.579,0.2,0.465,eleve,toxique,"{""objectif_sans_jalons"": 4, ""langage_vague"": 7, ""greenwashing"": 6, ""social_washing"": 1}","18 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 93 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+Catégories : Langage vague ou invérifiable (7), Greenwashing (6), Objectif lointain sans jalons (4), Social washing (1).
+Qualité des données : 0 anomalie(s) grave(s), 2 à surveiller (donnees_climat_absentes, intensite_salarie).
+p. 7 [Objectif lointain sans jalons, élevée] « « Nous nous engageons à collaborer avec nos fournisseurs et nos clients en amont et en aval de la chaîne de valeur afin de créer ce changement et d’atteindre le »
+p. 31 [Greenwashing, élevée] « « En effet, une bannière proposait à chaque visiteur d’acheter un arbre pour toute commande passée sur notre site internet. Au total, 59 arbres ont été achetés  »
+p. 8 [Objectif lointain sans jalons, moyenne] « « Le groupe s’est engagé à atteindre l’objectif zéro émission nette de gaz à effet de serre d’ici 2030 dans l’ensemble de ses activités mondiales et d’ici 2050  »",2026-11-25T00:50:50
+132,51,16,15,0.557,0.45,0.525,eleve,toxique,"{""selection_donnees"": 2, ""langage_vague"": 7, ""objectif_sans_jalons"": 4, ""social_washing"": 1, ""omission_minimisation"": 1}","15 passage(s) toxique(s) sur 16 analysé(s) (les plus suspects parmi 51 passages RSE).
+Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (4), Sélection favorable des données (2), Social washing (1), Omission ou minimisation (1).
+Qualité des données : 1 anomalie(s) grave(s), 2 à surveiller (donnees_climat_absentes, intensite_salarie, somme_scopes).
+p. 35 [Omission ou minimisation, élevée] « « Bien que notre activité ne dépende pas directement de la biodiversité et génère des impacts non significatifs… » »
+p. 11 [Langage vague ou invérifiable, moyenne] « « Exigence d’efficacité : atteindre nos objectifs. Exigence de crédibilité : développer continuellement nos compétences. Exigence de transparence : mettre en pl »
+p. 46 [Objectif lointain sans jalons, moyenne] « « Ces indicateurs ont été créés en 2022 et seront déployés en 2023/2024. » »",2026-11-25T02:22:31

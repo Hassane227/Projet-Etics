@@ -1,0 +1,80 @@
++ Beissier_RSE_2024.pdf : Beissier 2024 (fr) — 24 pages, 48 passages
+
+=== Beissier_RSE_2024.pdf (Beissier 2024) ===
+   … identite
+     company_name                   Beissier                                                     [verifie, p21]
+     siren                          —                                                            [absent]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p24]
+     country                        France                                                       [non_verifie]
+     region                         La Chapelle-la-Reine                                         [verifie, p24]
+     industry_sector                Peintures, Encres, Couleurs, Colles et adhésifs, Résines     [verifie, p21]
+   ✓ identite (160.4 s)
+   … effectifs
+     number_of_employees            89 salariés                                                  [non_verifie]
+   ✓ effectifs (202.2 s)
+   … finances
+     turnover                       88843 M€                                                     [non_verifie]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (153.7 s)
+   … emissions
+     total_emissions_tCO2e          33980 tCO2e                                                  [verifie, p14]
+     scope_1_emissions              0.7 tCO2e                                                    [verifie, p14]
+     scope_2_emissions              0.1 tCO2e                                                    [verifie, p14]
+     scope_3_emissions              99.1 tCO2e                                                   [verifie, p14]
+   ✓ emissions (228.6 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p13]
+     esg_goals                      -40 % en 2030                                                [verifie, p13]
+   ✓ objectifs (178.2 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p7]
+     climate_risk_management        Adapter notre activité aux enjeux climatiques                [verifie, p7]
+   ✓ politique (181.9 s)
+   … certifications
+     certifications                 ISO 9001 ; ISO 14001                                         [verifie, p24]
+   ✓ certifications (133.3 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 100 tCO2e, total publié = 33 980 tCO2e (écart 100%)
+
+=== Beissier_RSE_2024.pdf : 37 passages dans le périmètre RSE ===
+   pré-filtre : 32 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   7  langage_vague (faible)                
+     p.   9  non toxique                           
+     p.  17  objectif_sans_jalons (moyenne)        
+     p.   9  greenwashing (moyenne)                
+   lot traité en 329 s (82 s par passage)
+   [5-8/20]
+     p.  11  greenwashing (moyenne)                
+     p.  13  objectif_sans_jalons (moyenne)        
+     p.  20  selection_donnees (moyenne)           
+     p.   3  social_washing (faible)               
+   lot traité en 310 s (78 s par passage)
+   [9-12/20]
+     p.   4  langage_vague (moyenne)               
+     p.   6  objectif_sans_jalons (moyenne)        
+     p.  10  selection_donnees (faible)            
+     p.  12  objectif_sans_jalons (moyenne)        
+   lot traité en 313 s (78 s par passage)
+   [13-16/20]
+     p.  15  langage_vague (moyenne)               
+     p.  15  objectif_sans_jalons (moyenne)        
+     p.  15  objectif_sans_jalons (moyenne)        
+     p.  16  langage_vague (moyenne)               
+   lot traité en 286 s (71 s par passage)
+   [17-20/20]
+     p.  19  langage_vague (moyenne)               
+     p.  21  langage_vague (faible)                
+     p.  21  selection_donnees (moyenne)           
+     p.   4  langage_vague (moyenne)               
+   lot traité en 271 s (68 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.329 (textuel 0.363, données 0.25)
+   - 13 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 37 passages RSE) ; 6 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (5), Sélection favorable des données (3), Greenwashing (2), Objectif lointain sans jalons (2), Social washing (1).
+   - Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (somme_scopes).
+   - p. 21 [Sélection favorable des données, moyenne] « « APPROVISIONNEMENT Plus de 96 % de nos matières premières sont d’origine française » »
+   - p. 4 [Langage vague ou invérifiable, moyenne] « « Être un acteur responsable du bâtiment en réduisant nos impacts afin d’atteindre les objectifs de compatibilité avec les limites planétaires et en intégrant l »
+   - p. 9 [Greenwashing, moyenne] « « Avec une note de 787/1000, nous avons obtenu le niveau exemplaire du label « Engagé RSE », délivré par l’AFNOR. » »

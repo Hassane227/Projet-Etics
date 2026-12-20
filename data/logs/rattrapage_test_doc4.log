@@ -1,0 +1,29 @@
+
+=== Agent de rattrapage : AeroportStrasbourg_RSE_2023.pdf — 13 champ(s) à rattraper ===
+     company_name                   non_verifie  -> citation_exacte  : citation introuvable
+     company_name                   non_verifie  -> synonymes        : verifie
+     siren                          invalide     -> regle_violee     : aucun passage
+     siren                          invalide     -> synonymes        : aucun passage
+     siret                          invalide     -> regle_violee     : aucun passage
+     siret                          invalide     -> synonymes        : aucun passage
+     vat_number                     non_verifie  -> citation_exacte  : rien trouvé
+     vat_number                     non_verifie  -> synonymes        : rien trouvé
+     country                        non_verifie  -> citation_exacte  : citation introuvable
+     country                        non_verifie  -> synonymes        : citation introuvable
+     region                         non_verifie  -> citation_exacte  : citation introuvable
+     region                         non_verifie  -> synonymes        : rien trouvé
+     net_income                     invalide     -> regle_violee     : aucun passage
+     net_income                     invalide     -> synonymes        : aucun passage
+     ebitda                         invalide     -> regle_violee     : rien trouvé
+     ebitda                         invalide     -> synonymes        : aucun passage
+     total_emissions_tCO2e          invalide     -> regle_violee     : rien trouvé
+     total_emissions_tCO2e          invalide     -> synonymes        : invalide (ND ktonnes)
+     scope_1_emissions              non_verifie  -> citation_exacte  : approche
+     scope_2_emissions              non_verifie  -> citation_exacte  : verifie
+     scope_3_emissions              invalide     -> regle_violee     : rien trouvé
+     scope_3_emissions              invalide     -> synonymes        : rien trouvé
+     carbon_neutrality_target_year  absent       -> synonymes        : rien trouvé
+     carbon_neutrality_target_year  absent       -> citation_exacte  : rien trouvé
+   3 champ(s) rattrapé(s) sur 13 ; contrôles de cohérence : 2 anomalie(s)
+
+Dataset reconstruit : 50 rapport(s)

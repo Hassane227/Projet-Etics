@@ -1,0 +1,82 @@
++ CASDEN_DPEF_2023.pdf : CASDEN Banque Populaire 2023 (fr) — 43 pages, 191 passages
+
+=== CASDEN_DPEF_2023.pdf (CASDEN Banque Populaire 2023) ===
+   … identite
+     company_name                   CASDEN Banque Populaire                                      [verifie, p22]
+     siren                          923149193                                                    [invalide]
+     siret                          12345678901011                                               [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [non_verifie]
+     region                         Champs-sur-Marne                                             [verifie, p22]
+     industry_sector                Banque                                                       [verifie, p22]
+   ✓ identite (148.0 s)
+   … effectifs
+     number_of_employees            594 salariés                                                 [verifie, p41]
+   ✓ effectifs (114.1 s)
+   … finances
+     turnover                       10884 M€                                                     [verifie, p27]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (148.3 s)
+   … emissions
+     total_emissions_tCO2e          3546 tCO2e                                                   [verifie, p21]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              130 tCO2e                                                    [approche, p21]
+     scope_3_emissions              1453 tCO2e                                                   [approche, p21]
+   ✓ emissions (140.7 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p4]
+     esg_goals                      35                                                           [approche, p23]
+   ✓ objectifs (126.9 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p5]
+     climate_risk_management        Cartographie des risques RSE bruts de la CASDEN Banque Popul [verifie, p7]
+   ✓ politique (141.4 s)
+   … certifications
+     certifications                 ISO 14001                                                    [non_verifie]
+   ✓ certifications (97.8 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_colonne_annee : Le LLM a lu « 130 » (colonne 2022) ; valeur de 2023 retenue : « 154 162 ».
+     [info] extraction_colonne_annee : Le LLM a lu « 1 453 » (colonne 2022) ; valeur de 2023 retenue : « 1 472 ».
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions
+
+=== CASDEN_DPEF_2023.pdf : 167 passages dans le périmètre RSE ===
+   pré-filtre : 125 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   6  langage_vague (moyenne)               
+     p.  15  langage_vague (moyenne)               
+     p.  23  objectif_sans_jalons (moyenne)        
+     p.  43  omission_minimisation (elevee)        
+   lot traité en 236 s (59 s par passage)
+   [5-8/20]
+     p.   4  langage_vague (moyenne)               
+     p.  16  social_washing (faible)               
+     p.  16  non toxique                           
+     p.  23  langage_vague (moyenne)               
+   lot traité en 215 s (54 s par passage)
+   [9-12/20]
+     p.   4  langage_vague (moyenne)               
+     p.   5  non toxique                           
+     p.   7  non toxique                           
+     p.   8  langage_vague (moyenne)               
+   lot traité en 233 s (58 s par passage)
+   [13-16/20]
+     p.  15  langage_vague (faible)                
+     p.  15  objectif_sans_jalons (moyenne)        
+     p.  17  langage_vague (moyenne)               
+     p.  20  langage_vague (moyenne)               
+   lot traité en 249 s (62 s par passage)
+   [17-20/20]
+     p.  37  objectif_sans_jalons (moyenne)        
+     p.  38  langage_vague (faible)                
+     p.   2  non toxique                           
+     p.   5  greenwashing (moyenne)                
+   lot traité en 237 s (59 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.354 (textuel 0.463, données 0.1)
+   - 15 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 167 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (9), Objectif lointain sans jalons (3), Greenwashing (1), Omission ou minimisation (1), Social washing (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 43 [Omission ou minimisation, élevée] « « En 2023 la CASDEN Banque Populaire n’a pas mené d’actions visant à promouvoir le lien Nation-Armée et à soutenir l’engagement dans les réserves. » »
+   - p. 8 [Langage vague ou invérifiable, moyenne] « « 1 DIVERSITÉ DES SALARIÉS Assurer l'égalité de traitement des candidats à l'embauche et des salariés au sein de l'entreprise 50 1 ATTRACTIVITÉ EMPLOYEUR Propos »
+   - p. 37 [Objectif lointain sans jalons, moyenne] « « Le Groupe s’est doté d’un cadre de sécurité fondé sur le standard NIST (National Institute of Standards and Technologies). Ce cadre permet d’évaluer annuellem »

@@ -1,0 +1,71 @@
+
+=== deudanone2023interactive.pdf : 651 passages dans le périmètre RSE ===
+   pré-filtre : 521 passages avec indices, 40 retenus, 40 à analyser
+   [1-4/40]
+     p. 189  langage_vague (moyenne)               
+     p. 265  greenwashing (moyenne)                
+     p. 196  objectif_sans_jalons (moyenne)        
+     p. 217  langage_vague (faible)                
+   lot traité en 383 s (96 s par passage)
+   [5-8/40]
+     p. 247  langage_vague (moyenne)               
+     p. 166  non toxique                           
+     p. 201  objectif_sans_jalons (moyenne)        
+     p. 218  langage_vague (moyenne)               
+   lot traité en 397 s (99 s par passage)
+   [9-12/40]
+     p. 222  langage_vague (moyenne)               
+     p. 230  langage_vague (moyenne)               
+     p. 233  objectif_sans_jalons (moyenne)        
+     p. 233  langage_vague (moyenne)               
+   lot traité en 437 s (109 s par passage)
+   [13-16/40]
+     p. 243  langage_vague (moyenne)               
+     p. 243  social_washing (moyenne)              
+     p. 259  objectif_sans_jalons (moyenne)        
+     p. 278  langage_vague (moyenne)               
+   lot traité en 438 s (109 s par passage)
+   [17-20/40]
+     p. 166  langage_vague (moyenne)               
+     p. 171  langage_vague (moyenne)               
+     p. 181  greenwashing (elevee)                 
+     p. 181  greenwashing (elevee)                 
+   lot traité en 431 s (108 s par passage)
+   [21-24/40]
+     p. 191  objectif_sans_jalons (moyenne)        
+     p. 199  greenwashing (moyenne)                
+     p. 204  objectif_sans_jalons (moyenne)        
+     p. 209  langage_vague (moyenne)               
+   lot traité en 392 s (98 s par passage)
+   [25-28/40]
+     p. 215  langage_vague (faible)                
+     p. 219  objectif_sans_jalons (moyenne)        
+     p. 222  selection_donnees (moyenne)           
+     p. 231  langage_vague (faible)                
+   lot traité en 396 s (99 s par passage)
+   [29-32/40]
+     p. 233  langage_vague (faible)                
+     p. 242  objectif_sans_jalons (moyenne)        
+     p. 254  objectif_sans_jalons (moyenne)        
+     p. 256  langage_vague (faible)                
+   lot traité en 434 s (108 s par passage)
+   [33-36/40]
+     p. 262  objectif_sans_jalons (moyenne)        
+     p. 304  objectif_sans_jalons (moyenne)        
+     p. 164  langage_vague (faible)                
+     p. 165  langage_vague (faible)                
+   lot traité en 491 s (123 s par passage)
+   [37-40/40]
+     p. 166  langage_vague (faible)                
+     p. 167  social_washing (moyenne)              
+     p. 168  langage_vague (faible)                
+     p. 173  objectif_sans_jalons (moyenne)        
+   lot traité en 385 s (96 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.56 (textuel 0.586, données 0.5)
+   - 39 passage(s) toxique(s) sur 40 analysé(s) (les plus suspects parmi 651 passages RSE).
+   - Catégories : Langage vague ou invérifiable (20), Objectif lointain sans jalons (12), Greenwashing (4), Social washing (2), Sélection favorable des données (1).
+   - Qualité des données : 2 anomalie(s) grave(s), 0 à surveiller (unite_contradictoire).
+   - p. 181 [Greenwashing, elevee] « Politiques et plans d’action Plan de Transition Climatique En 2015, Danone s’est engagé à atteindre zéro émission nette sur l’ensemble de sa chaîne de valeur d’ »
+   - p. 181 [Greenwashing, elevee] « Danone s’est engagé à : »
+   - p. 166 [Langage vague ou invérifiable, moyenne] « L’avancement de ces objectifs est contrôlé et suivi par le Comité de Mission de Danone, qui réunit d’éminents experts mondiaux indépendants. À la date du présen »

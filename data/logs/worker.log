@@ -1,0 +1,126 @@
+[2026-10-06T00:33:55] processus de travail démarré (pid 25372)
+[2026-10-06T00:33:55] traitement 1 : TotalEnergies_2023_URD.pdf
+[2026-10-06T08:31:44] processus de travail démarré (pid 21364)
+[2026-10-06T08:31:44] traitement 1 : TotalEnergies_2023_URD.pdf
+[2026-10-06T08:56:38] traitement 1 terminé
+[2026-10-06T08:56:38] file vide, arrêt
+[2026-11-14T14:37:20] processus de travail démarré (pid 26872)
+[2026-11-14T14:37:20] traitement 2 : AeroportStrasbourg_RSE_2023.pdf
+[2026-11-14T14:39:59] traitement 2 terminé
+[2026-11-14T14:39:59] file vide, arrêt
+[2026-11-14T14:48:15] processus de travail démarré (pid 15352)
+[2026-11-14T14:48:15] traitement 2 : AeroportStrasbourg_RSE_2023.pdf
+[2026-11-14T15:41:48] traitement 2 terminé
+[2026-11-14T15:41:48] file vide, arrêt
+[2026-11-14T15:56:55] processus de travail démarré (pid 28736)
+[2026-11-14T15:56:55] traitement 3 : AirFranceKLM_Durabilite_2024.pdf
+[2026-11-14T17:14:44] traitement 3 terminé
+[2026-11-14T17:14:44] file vide, arrêt
+[2026-11-15T01:46:53] processus de travail démarré (pid 17692)
+[2026-11-15T01:46:53] traitement 29 : KeplerCheuvreux_DPEF_[2026-11-15T01:47:04] traitement 24 en erreur : ORA-00001: violation de contrainte unique (ETICS.SYS_C009484) sur la table ETICS.DOCUMENTS colonnes (FICHIER)
+ORA-03301: (Détails ORA-00001) la ligne avec les valeurs de colonne (FICHIER:'ACOME_DPEF_2023.pdf') existe déjà
+Help: https://docs.oracle.com/error-help/db/ora-00001/
+[2026-11-15T01:47:04] traitement 36 : Matmut_DPEF_2023.pdf
+df
+
+023.pdf
+[2026-11-15T01:48:41] processus de travail démarré (pid 18440)
+[2026-11-15T01:48:41] traitement 37 : Apivia_DPEF_2023.pdf
+[2026-11-15T02:24:33] traitement 37 terminé
+[2026-11-15T02:24:33] traitement 38 : ACOME_DPEF_2023.pdf
+[2026-11-15T03:07:24] traitement 38 terminé
+[2026-11-15T03:07:24] traitement 39 : CASDEN_DPEF_2023.pdf
+[2026-11-15T03:42:16] traitement 39 terminé
+[2026-11-15T03:42:16] traitement 40 : NavalGroup_RSE_2023.pdf
+[2026-11-15T04:15:10] traitement 40 terminé
+[2026-11-15T04:15:10] traitement 41 : Procoves_RSE_2023.pdf
+[2026-11-15T04:36:28] traitement 41 terminé
+[2026-11-15T04:36:28] traitement 42 : Covage_RSE_2023.pdf
+[2026-11-15T04:53:00] traitement 42 terminé
+[2026-11-15T04:53:00] traitement 43 : KeplerCheuvreux_DPEF_2023.pdf
+[2026-11-15T05:26:09] traitement 43 terminé
+[2026-11-15T05:26:09] traitement 44 : MMA_DPEF_2023.pdf
+[2026-11-15T05:54:05] traitement 44 terminé
+[2026-11-15T05:54:05] traitement 45 : MAAF_DPEF_2023.pdf
+[2026-11-15T06:22:38] traitement 45 terminé
+[2026-11-15T06:22:38] traitement 46 : GMF_DPEF_2023.pdf
+[2026-11-15T06:51:08] traitement 46 terminé
+[2026-11-15T06:51:08] traitement 47 : CA_AtlantiqueVendee_DPEF_2023.pdf
+[2026-11-15T07:28:00] traitement 47 terminé
+[2026-11-15T07:28:00] traitement 48 : VusionGroup_ESG_2023.pdf
+[2026-11-15T08:06:22] traitement 48 terminé
+[2026-11-15T08:06:22] traitement 49 : CDCHabitat_DPEF_2023.pdf
+[2026-11-15T08:41:43] traitement 49 terminé
+[2026-11-15T08:41:43] traitement 50 : Matmut_DPEF_2023.pdf
+[2026-11-15T09:16:11] traitement 50 terminé
+[2026-11-15T09:16:11] file vide, arrêt
+[2026-11-15T10:05:02] processus de travail démarré (pid 8220)
+[2026-11-15T10:05:02] traitement 51 : Altares_RSE_2023.pdf
+[2026-11-15T10:36:58] traitement 51 terminé
+[2026-11-15T10:36:58] traitement 52 : OddoBHF_RSE_2023.pdf
+[2026-11-15T10:59:46] traitement 52 terminé
+[2026-11-15T10:59:46] file vide, arrêt
+[2026-11-16T00:36:08] processus de travail démarré (pid 13872)
+[2026-11-16T00:36:08] traitement 63 : Consuel_RSE_2023.pdf
+[2026-11-16T01:06:44] traitement 63 terminé
+[2026-11-16T01:06:44] traitement 64 : Rouquette_RSE_2023.pdf
+[2026-11-16T01:39:10] traitement 64 terminé
+[2026-11-16T01:39:10] traitement 65 : IsatisCapital_ESG_2023.pdf
+[2026-11-16T02:17:34] traitement 65 terminé
+[2026-11-16T02:17:34] traitement 66 : Astera_DPEF_2023.pdf
+[2026-11-16T02:59:58] traitement 66 terminé
+[2026-11-16T02:59:58] traitement 67 : Coverpla_RSE_2023.pdf
+[2026-11-16T03:33:39] traitement 67 terminé
+[2026-11-16T03:33:39] traitement 68 : CETIH_Mission_2023.pdf
+[2026-11-16T04:11:53] traitement 68 terminé
+[2026-11-16T04:11:53] traitement 69 : Exponens_RSE_2023.pdf
+[2026-11-16T04:50:58] traitement 69 terminé
+[2026-11-16T04:50:58] traitement 70 : Siparex_ESG_2023.pdf
+[2026-11-16T05:36:01] traitement 70 terminé
+[2026-11-16T05:36:01] traitement 71 : Vignal_ExtraFinancier_2023.pdf
+[2026-11-16T06:13:41] traitement 71 terminé
+[2026-11-16T06:13:41] traitement 72 : SquareManagement_RSE_2023.pdf
+[2026-11-16T06:51:42] traitement 72 terminé
+[2026-11-16T06:51:42] traitement 73 : RSM_RSE_2023.pdf
+[2026-11-16T07:31:22] traitement 73 terminé
+[2026-11-16T07:31:22] traitement 74 : Enedis_RSE_2023.pdf
+[2026-11-16T08:21:26] traitement 74 terminé
+[2026-11-16T08:21:26] traitement 75 : Lorca_DPEF_2023.pdf
+[2026-11-16T09:02:11] traitement 75 terminé
+[2026-11-16T09:02:11] traitement 76 : Verallia_RSE_2023.pdf
+[2026-11-16T09:46:08] traitement 76 terminé
+[2026-11-16T09:46:08] traitement 77 : Welcoop_DPEF_2023.pdf
+[2026-11-16T10:27:15] traitement 77 terminé
+[2026-11-16T10:27:15] traitement 78 : Othua_RSE_2023.pdf
+[2026-11-16T11:04:36] traitement 78 terminé
+[2026-11-16T11:04:36] traitement 79 : CreditCooperatif_DPEF_2023.pdf
+[2026-11-16T11:56:04] traitement 79 terminé
+[2026-11-16T11:56:04] traitement 80 : CreditMutuel_DPEF_2023.pdf
+[2026-11-16T12:51:48] traitement 80 terminé
+[2026-11-16T12:51:48] traitement 81 : CA_ReunionMayotte_DPEF_2023.pdf
+[2026-11-16T13:37:43] traitement 81 terminé
+[2026-11-16T13:37:43] traitement 82 : Serfim_RSE_2023.pdf
+[2026-11-16T14:37:00] traitement 82 terminé
+[2026-11-16T14:37:00] file vide, arrêt
+[2026-11-24T20:19:25] processus de travail démarré (pid 11096)
+[2026-11-24T20:19:25] traitement 83 : GroupeMEP_RSE_2023.pdf
+[2026-11-24T20:42:38] traitement 83 terminé
+[2026-11-24T20:42:38] traitement 84 : SFMI_RSE_2024.pdf
+[2026-11-24T21:06:15] traitement 84 terminé
+[2026-11-24T21:06:15] traitement 85 : Interstiss_RSE_2024.pdf
+[2026-11-24T21:50:24] traitement 85 terminé
+[2026-11-24T21:50:24] traitement 86 : Cofatech_RSE_2024.pdf
+[2026-11-24T22:42:30] traitement 86 terminé
+[2026-11-24T22:42:30] traitement 87 : Beissier_RSE_2024.pdf
+[2026-11-24T23:28:24] traitement 87 terminé
+[2026-11-24T23:28:24] traitement 88 : JVD_RSE_2024.pdf
+[2026-11-25T00:08:30] traitement 88 terminé
+[2026-11-25T00:08:30] traitement 89 : RSFrance_RSE_2023.pdf
+[2026-11-25T00:50:50] traitement 89 terminé
+[2026-11-25T00:50:50] traitement 90 : Equans_RSE_2023.pdf
+[2026-11-25T01:31:57] traitement 90 terminé
+[2026-11-25T01:31:57] traitement 91 : Bacqueyrisses_RSE_2023.pdf
+[2026-11-25T02:22:31] traitement 91 terminé
+[2026-11-25T02:22:31] traitement 92 : PTSDufour_RSE_2024.pdf
+[2026-11-25T03:08:28] traitement 92 terminé
+[2026-11-25T03:08:28] file vide, arrêt

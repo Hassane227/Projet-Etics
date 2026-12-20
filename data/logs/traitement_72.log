@@ -1,0 +1,81 @@
++ SquareManagement_RSE_2023.pdf : Square Management 2023 (fr) — 39 pages, 80 passages
+
+=== SquareManagement_RSE_2023.pdf (Square Management 2023) ===
+   … identite
+     company_name                   Square Management                                            [verifie, p3]
+     siren                          —                                                            [invalide, p3]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p3]
+     country                        France                                                       [verifie, p5]
+     region                         Ville                                                        [verifie, p5]
+     industry_sector                conseil pour les affaires                                    [verifie, p8]
+   ✓ identite (139.8 s)
+   … effectifs
+     number_of_employees            —                                                            [invalide, p27]
+   ✓ effectifs (126.9 s)
+   … finances
+     turnover                       140 M€                                                       [verifie, p4]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (114.4 s)
+   … emissions
+     total_emissions_tCO2e          821000 tCO2e                                                 [non_verifie]
+     scope_1_emissions              23 tCO2e                                                     [verifie, p37]
+     scope_2_emissions              19 tCO2e                                                     [verifie, p37]
+     scope_3_emissions              635000 tCO2e                                                 [verifie, p37]
+   ✓ emissions (174.5 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p22]
+     esg_goals                      Limiter les impacts des opérations                           [verifie, p22]
+   ✓ objectifs (135.8 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p8]
+     climate_risk_management        Nous avons notamment mis en place le domaine d’excellence Su [verifie, p20]
+   ✓ politique (121.7 s)
+   … certifications
+     certifications                 B Corp                                                       [verifie, p9]
+   ✓ certifications (97.5 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 635 042 tCO2e, total publié = 821 000 tCO2e (écart 23%)
+     [grave] ordre_grandeur_scopes : Le scope 3 vaut 15 119 fois les scopes 1+2 : erreur d'unité probable (×1 000)
+
+=== SquareManagement_RSE_2023.pdf : 60 passages dans le périmètre RSE ===
+   pré-filtre : 52 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  25  langage_vague (faible)                
+     p.  26  objectif_sans_jalons (moyenne)        
+     p.  11  greenwashing (elevee)                 
+     p.  17  greenwashing (faible)                 
+   lot traité en 267 s (67 s par passage)
+   [5-8/20]
+     p.  25  social_washing (moyenne)              
+     p.  27  langage_vague (moyenne)               
+     p.   8  objectif_sans_jalons (moyenne)        
+     p.   8  langage_vague (faible)                
+   lot traité en 273 s (68 s par passage)
+   [9-12/20]
+     p.  22  objectif_sans_jalons (moyenne)        
+     p.  26  social_washing (moyenne)              
+     p.   7  social_washing (moyenne)              
+     p.   9  langage_vague (faible)                
+   lot traité en 287 s (72 s par passage)
+   [13-16/20]
+     p.  15  objectif_sans_jalons (moyenne)        
+     p.  16  greenwashing (faible)                 
+     p.  20  langage_vague (moyenne)               
+     p.  28  social_washing (faible)               
+   lot traité en 278 s (70 s par passage)
+   [17-20/20]
+     p.   9  langage_vague (moyenne)               
+     p.  13  non toxique                           
+     p.  15  non toxique                           
+     p.  18  non toxique                           
+   lot traité en 260 s (65 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.416 (textuel 0.38, données 0.5)
+   - 14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 60 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (6), Social washing (4), Greenwashing (3), Objectif lointain sans jalons (1).
+   - Qualité des données : 2 anomalie(s) grave(s), 0 à surveiller (ordre_grandeur_scopes, somme_scopes).
+   - p. 11 [Greenwashing, élevée] « « Atteindre cet objectif requiert un engagement de tous. Face à l’ampleur des challenges que nous devons collectivement relever, les entreprises — quel que soit »
+   - p. 25 [Social washing, moyenne] « « La diversité et l’inclusion occupent une place centrale dans la démarche de développement durable de Square Management. Nous pratiquons une tolérance zéro vis »
+   - p. 27 [Langage vague ou invérifiable, moyenne] « « Depuis cette année, nous interrogeons chaque mois nos collaborateurs sur leur bien-être au travail via l’outil Zest. L’objectif : détecter d’éventuels signaux »

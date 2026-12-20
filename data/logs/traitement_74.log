@@ -1,0 +1,78 @@
++ Enedis_RSE_2023.pdf : Enedis 2023 (fr) — 45 pages, 173 passages
+
+=== Enedis_RSE_2023.pdf (Enedis 2023) ===
+   … identite
+     company_name                   Enedis                                                       [verifie, p2]
+     siren                          —                                                            [absent]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p27]
+     country                        France                                                       [verifie, p27]
+     region                         Pays de la Loire                                             [verifie, p18]
+     industry_sector                énergie                                                      [verifie, p2]
+   ✓ identite (140.5 s)
+   … effectifs
+     number_of_employees            2383 salariés                                                [verifie, p35]
+   ✓ effectifs (185.8 s)
+   … finances
+     turnover                       495 M€                                                       [verifie, p40]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (146.5 s)
+   … emissions
+     total_emissions_tCO2e          2960000 tCO2e                                                [verifie, p13]
+     scope_1_emissions              87000 tCO2e                                                  [verifie, p13]
+     scope_2_emissions              802000 tCO2e                                                 [verifie, p44]
+     scope_3_emissions              2071000 tCO2e                                                [verifie, p44]
+   ✓ emissions (190.1 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p5]
+     esg_goals                      réduire ses émissions de scopes 1 et 2 de 30 % à l’horizon 2 [verifie, p14]
+   ✓ objectifs (156.3 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p5]
+     climate_risk_management        Pour faire face aux aléas du changement climatique, Enedis e [verifie, p16]
+   ✓ politique (167.2 s)
+   … certifications
+     certifications                 Numérique responsable                                        [verifie, p15]
+   ✓ certifications (135.0 s)
+   Contrôles de cohérence : 0 anomalie(s)
+
+=== Enedis_RSE_2023.pdf : 30 passages dans le périmètre RSE ===
+   pré-filtre : 24 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   5  objectif_sans_jalons (moyenne)        
+     p.  10  social_washing (moyenne)              
+     p.   5  langage_vague (faible)                
+     p.  10  greenwashing (elevee)                 
+   lot traité en 748 s (187 s par passage)
+   [5-8/20]
+     p.   6  langage_vague (moyenne)               
+     p.  10  langage_vague (faible)                
+     p.  16  objectif_sans_jalons (elevee)         
+     p.   9  langage_vague (moyenne)               
+   lot traité en 340 s (85 s par passage)
+   [9-12/20]
+     p.  16  objectif_sans_jalons (moyenne)        
+     p.  16  langage_vague (moyenne)               
+     p.   5  social_washing (moyenne)              
+     p.   5  langage_vague (moyenne)               
+   lot traité en 308 s (77 s par passage)
+   [13-16/20]
+     p.   6  objectif_sans_jalons (moyenne)        
+     p.   9  langage_vague (faible)                
+     p.  10  social_washing (moyenne)              
+     p.  16  selection_donnees (moyenne)           
+   lot traité en 262 s (66 s par passage)
+   [17-20/20]
+     p.   5  langage_vague (faible)                
+     p.   6  non toxique                           
+     p.   6  omission_minimisation (moyenne)       
+     p.   8  langage_vague (moyenne)               
+   lot traité en 220 s (55 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.393 (textuel 0.562, données 0.0)
+   - 18 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 30 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (9), Social washing (3), Objectif lointain sans jalons (3), Sélection favorable des données (1), Omission ou minimisation (1), Greenwashing (1).
+   - p. 10 [Greenwashing, élevée] « « Atténuer du changement climatique* Atteindre la neutralité carbone en 2050 » »
+   - p. 16 [Objectif lointain sans jalons, élevée] « « Se préparer à « éviter l’incontrôlable et à gérer l’inévitable » + 2,7 °C C’est ce que le gouvernement anticipe pour la trajectoire de réchauffement climatiqu »
+   - p. 10 [Social washing, moyenne] « « Relations fournisseurs et achats responsables* Exiger éthique et intégrité Éthique, transparence et conformité des affaires* Exiger éthique et intégrité * Cor »

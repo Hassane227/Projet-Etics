@@ -1,0 +1,82 @@
+id,doc_id,regle,gravite,champs,detail
+87,46,extraction_mauvaise_ligne,info,scope_2_emissions,"Valeur « 14 058,99 » prise sur une ligne qui concerne le scope 1 (p. 20) : rejetée."
+88,46,intensite_salarie,attention,"total_emissions_tCO2e, number_of_employees",458 843 226 tCO2e par salarié : valeur invraisemblable (unité à vérifier)
+89,46,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+91,48,extraction_colonne_annee,info,scope_2_emissions,Le LLM a lu « 130 » (colonne 2022) ; valeur de 2023 retenue : « 154 162 ».
+92,48,extraction_colonne_annee,info,scope_3_emissions,Le LLM a lu « 1 453 » (colonne 2022) ; valeur de 2023 retenue : « 1 472 ».
+93,48,donnees_climat_absentes,attention,scope_1_emissions,Informations climatiques non trouvées dans le rapport : scope_1_emissions
+95,50,donnees_climat_absentes,attention,scope_3_emissions,Informations climatiques non trouvées dans le rapport : scope_3_emissions
+100,54,donnees_climat_absentes,attention,"scope_1_emissions, scope_3_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions, carbon_neutrality_target_year"
+102,56,extraction_colonne_annee,info,scope_2_emissions,Le LLM a lu « 991 » (colonne 2022) ; valeur de 2023 retenue : « 789 ».
+103,58,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 46 tCO2e, total publié = 21 tCO2e (écart 121%)"
+127,104,extraction_colonne_annee,info,number_of_employees,Le LLM a lu « 112 » (colonne 2022) ; valeur de 2023 retenue : « 262 ».
+128,104,donnees_climat_absentes,attention,"scope_1_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year"
+130,106,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 44 503 478 tCO2e, total publié = 44 741 tCO2e (écart 99369%)"
+131,106,ordre_grandeur_scopes,grave,scope_3_emissions,Le scope 3 vaut 93 103 fois les scopes 1+2 : erreur d'unité probable (×1 000)
+132,106,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+134,108,donnees_climat_absentes,attention,"scope_1_emissions, scope_3_emissions","Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions"
+136,110,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 2 894 tCO2e, total publié = 1 935 tCO2e (écart 50%)"
+137,110,ordre_grandeur_scopes,grave,scope_3_emissions,Le scope 3 vaut 0 fois les scopes 1+2 : erreur d'unité probable (×1 000)
+138,110,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+141,114,donnees_climat_absentes,attention,"scope_1_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year"
+142,116,extraction_mauvaise_ligne,info,total_emissions_tCO2e,Valeur « 6 035 » prise sur une ligne qui concerne le scope 1 (p. 15) : rejetée.
+143,116,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+147,118,extraction_mauvaise_ligne,info,total_emissions_tCO2e,Valeur « 106 338 » prise sur une ligne qui concerne le scope 3 (p. 31) : rejetée.
+148,118,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+150,120,extraction_colonne_annee,info,total_emissions_tCO2e,Le LLM a lu « 9 821 » (colonne 2022) ; valeur de 2023 retenue : « 9 871 ».
+151,120,extraction_colonne_annee,info,scope_2_emissions,Le LLM a lu « 269 » (colonne 2022) ; valeur de 2023 retenue : « 274 ».
+152,120,extraction_colonne_annee,info,scope_3_emissions,Le LLM a lu « 9 553 » (colonne 2022) ; valeur de 2023 retenue : « 9 597 ».
+67,4,extraction_mauvaise_ligne,info,total_emissions_tCO2e,Valeur « 1081 » prise sur une ligne qui concerne le scope 3 (p. 5) : rejetée.
+68,4,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+154,122,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 100 000 tCO2e, total publié = 797 tCO2e (écart 12447%)"
+167,124,donnees_climat_absentes,attention,"scope_1_emissions, scope_2_emissions, scope_3_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_2_emissions, scope_3_emissions, carbon_neutrality_target_year"
+168,125,donnees_climat_absentes,attention,"scope_1_emissions, scope_3_emissions","Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions"
+169,126,donnees_climat_absentes,attention,"scope_1_emissions, scope_3_emissions","Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions"
+170,127,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 3 651 tCO2e, total publié = 3 100 tCO2e (écart 18%)"
+171,127,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+172,128,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 100 tCO2e, total publié = 33 980 tCO2e (écart 100%)"
+173,129,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+174,130,extraction_mauvaise_ligne,info,scope_2_emissions,Valeur « 756 » prise sur une ligne qui concerne le scope 1 (p. 47) : rejetée.
+175,130,intensite_salarie,attention,"total_emissions_tCO2e, number_of_employees",619 873 tCO2e par salarié : valeur invraisemblable (unité à vérifier)
+176,130,donnees_climat_absentes,attention,scope_3_emissions,Informations climatiques non trouvées dans le rapport : scope_3_emissions
+177,131,extraction_mauvaise_ligne,info,scope_2_emissions,Valeur « 52 » prise sur une ligne qui concerne le scope 3 (p. 14) : rejetée.
+178,131,extraction_mauvaise_ligne,info,total_emissions_tCO2e,Valeur « 2 200 » prise sur une ligne qui concerne le scope 1 (p. 14) : rejetée.
+179,131,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+180,132,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 329 tCO2e, total publié = 366 900 tCO2e (écart 100%)"
+181,132,intensite_salarie,attention,"total_emissions_tCO2e, number_of_employees",28 223 tCO2e par salarié : valeur invraisemblable (unité à vérifier)
+182,132,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+183,133,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 3 392 tCO2e, total publié = 2 518 tCO2e (écart 35%)"
+184,133,donnees_climat_absentes,attention,carbon_neutrality_target_year,Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+60,2,extraction_colonne_annee,info,net_income,Le LLM a lu « 959 » (colonne 2022) ; valeur de 2023 retenue : « 881 ».
+61,2,unite_contradictoire,grave,total_emissions_tCO2e,La valeur « 21 659 » est publiée avec des unités incompatibles (facteur 1000) : p. 185 : « ktco2eq » ; p. 262 : « millions de tonnes » ; p. 263 : « ktonnes ».
+62,2,unite_contradictoire,grave,scope_3_emissions,La valeur « 20 614 » est publiée avec des unités incompatibles (facteur 1000) : p. 185 : « ktco2eq » ; p. 185 : « ktonnes » ; p. 262 : « millions de tonnes » ; p. 263 : « ktonnes ».
+64,3,extraction_devise,info,net_income,"Le LLM a indiqué « millions d'euros » mais le passage source (p. 48) est en dollars : converti au taux BCE 2023, soit 19 776 M€."
+65,3,extraction_mauvaise_ligne,info,scope_2_emissions,Valeur « 355 » prise sur une ligne qui concerne le scope 3 (p. 620) : rejetée.
+66,3,extraction_mauvaise_ligne,info,total_emissions_tCO2e,Valeur « 355 » prise sur une ligne qui concerne le scope 3 (p. 620) : rejetée.
+69,5,unite_contradictoire,grave,turnover,La valeur « 31 459 » est publiée avec des unités incompatibles (facteur 1000) : p. 43 : « millions d'euros » ; p. 64 : « milliards d’euros » ; p. 64 : « millions d’euros » ; p. 65 : « millions d’euros ».
+70,5,ordre_grandeur_scopes,grave,scope_3_emissions,Le scope 3 vaut 0 fois les scopes 1+2 : erreur d'unité probable (×1 000)
+90,47,extraction_mauvaise_ligne,info,total_emissions_tCO2e,Valeur « 24 285 » prise sur une ligne qui concerne le scope 3 (p. None) : rejetée.
+94,49,donnees_climat_absentes,attention,scope_1_emissions,Informations climatiques non trouvées dans le rapport : scope_1_emissions
+96,51,extraction_mauvaise_ligne,info,scope_2_emissions,Valeur « 10% » prise sur une ligne qui concerne le scope 3 (p. 13) : rejetée.
+97,51,extraction_mauvaise_ligne,info,scope_3_emissions,Valeur « 15% » prise sur une ligne qui concerne le scope 1 (p. 13) : rejetée.
+98,51,donnees_climat_absentes,attention,scope_1_emissions,Informations climatiques non trouvées dans le rapport : scope_1_emissions
+99,53,donnees_climat_absentes,attention,"scope_1_emissions, scope_3_emissions","Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions"
+101,55,donnees_climat_absentes,attention,"scope_1_emissions, scope_3_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions, carbon_neutrality_target_year"
+104,59,extraction_colonne_annee,info,number_of_employees,Le LLM a lu « 6 573 » (colonne 2022) ; valeur de 2023 retenue : « 6 529 ».
+105,59,extraction_colonne_annee,info,total_emissions_tCO2e,Le LLM a lu « 750 » (colonne 2022) ; valeur de 2023 retenue : « 631 ».
+106,59,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 750 631 tCO2e, total publié = 631 tCO2e (écart 118859%)"
+107,60,donnees_climat_absentes,attention,"scope_1_emissions, scope_2_emissions, scope_3_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_2_emissions, scope_3_emissions, carbon_neutrality_target_year"
+129,105,donnees_climat_absentes,attention,"scope_1_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year"
+133,107,donnees_climat_absentes,attention,"scope_3_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_3_emissions, carbon_neutrality_target_year"
+135,109,donnees_climat_absentes,attention,scope_1_emissions,Informations climatiques non trouvées dans le rapport : scope_1_emissions
+139,113,somme_scopes,grave,"scope_1_emissions, scope_2_emissions, scope_3_emissions, total_emissions_tCO2e","Scopes 1+2+3 = 635 042 tCO2e, total publié = 821 000 tCO2e (écart 23%)"
+140,113,ordre_grandeur_scopes,grave,scope_3_emissions,Le scope 3 vaut 15 119 fois les scopes 1+2 : erreur d'unité probable (×1 000)
+144,117,extraction_mauvaise_ligne,info,scope_2_emissions,Valeur « 2 625 » prise sur une ligne qui concerne le scope 1 (p. 10) : rejetée.
+145,117,extraction_mauvaise_ligne,info,total_emissions_tCO2e,Valeur « 2 625 » prise sur une ligne qui concerne le scope 1 (p. 10) : rejetée.
+146,117,unite_contradictoire,grave,scope_3_emissions,La valeur « 1 765 » est publiée avec des unités incompatibles (facteur 1000) : p. 10 : « kilotonnes » ; p. 27 : « tonnes ».
+149,119,donnees_climat_absentes,attention,"scope_1_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year"
+153,121,extraction_mauvaise_ligne,info,scope_2_emissions,Valeur « 435 757 » prise sur une ligne qui concerne le scope 3 (p. 41) : rejetée.
+108,61,donnees_climat_absentes,attention,"scope_1_emissions, carbon_neutrality_target_year","Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year"
+155,123,extraction_mauvaise_ligne,info,scope_1_emissions,Valeur « 16 » prise sur une ligne qui concerne le scope 3 (p. 60) : rejetée.
+156,123,extraction_mauvaise_ligne,info,scope_2_emissions,"Valeur « 1720 » prise sur une ligne qui concerne le scope 1, 3 (p. 62) : rejetée."
+157,123,extraction_mauvaise_ligne,info,total_emissions_tCO2e,Valeur « 11 900 » prise sur une ligne qui concerne le scope 1 (p. 62) : rejetée.

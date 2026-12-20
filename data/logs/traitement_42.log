@@ -1,0 +1,57 @@
++ Covage_RSE_2023.pdf : Covage 2023 (fr) — 52 pages, 73 passages
+
+=== Covage_RSE_2023.pdf (Covage 2023) ===
+   … identite
+     company_name                   Covage                                                       [verifie, p20]
+     siren                          926373895                                                    [verifie, p20]
+     siret                          —                                                            [absent]
+     vat_number                     FR92637389578                                                [non_verifie]
+     country                        France                                                       [verifie, p20]
+     region                         La Défense                                                   [verifie, p26]
+     industry_sector                télécommunications                                           [verifie, p20]
+   ✓ identite (143.9 s)
+   … effectifs
+     number_of_employees            46 salariés                                                  [verifie, p33]
+   ✓ effectifs (94.2 s)
+   … finances
+     turnover                       5000 M€                                                      [verifie, p8]
+     net_income                     —                                                            [absent]
+     ebitda                         750 M€                                                       [verifie, p8]
+   ✓ finances (100.7 s)
+   … emissions
+     total_emissions_tCO2e          46773 tCO2e                                                  [verifie, p24]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              10 tCO2e                                                     [verifie, p13]
+     scope_3_emissions              15 tCO2e                                                     [verifie, p13]
+   ✓ emissions (137.9 s)
+   … objectifs
+     carbon_neutrality_target_year  2030                                                         [verifie, p13]
+     esg_goals                      Sensibiliser 75% de nos collaborateurs aux enjeux RSE, aux a [verifie, p13]
+   ✓ objectifs (124.6 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p13]
+     climate_risk_management        100%                                                         [verifie, p13]
+   ✓ politique (115.5 s)
+   … certifications
+     certifications                 HQE Exceptionnel ; BREEAM                                    [verifie, p26]
+   ✓ certifications (92.2 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 10% » prise sur une ligne qui concerne le scope 3 (p. 13) : rejetée.
+     [info] extraction_mauvaise_ligne : Valeur « 15% » prise sur une ligne qui concerne le scope 1 (p. 13) : rejetée.
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions
+
+=== Covage_RSE_2023.pdf : 4 passages dans le périmètre RSE ===
+   pré-filtre : 3 passages avec indices, 3 retenus, 3 à analyser
+   [1-3/3]
+     p.  12  langage_vague (faible)                
+     p.  12  langage_vague (faible)                
+     p.  38  social_washing (moyenne)              
+   lot traité en 179 s (60 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.338 (textuel 0.44, données 0.1)
+   - 3 passage(s) toxique(s) sur 3 analysé(s) (les plus suspects parmi 4 passages RSE).
+   - Catégories : Langage vague ou invérifiable (2), Social washing (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 38 [Social washing, moyenne] « L’objectif ? Renforcer la cohésion d’équipes et le sentiment d'appartenance et la culture d’entreprise. Durant 2 jours l’ensemble des collaborateurs Covage se s »
+   - p. 12 [Langage vague ou invérifiable, faible] « La validation des résultats a alors permis de définir et construire la stratégie RSE du Groupe Altitude, cette dernière se déclinant sur 4 piliers et 17 priorit »
+   - p. 12 [Langage vague ou invérifiable, faible] « Développer le potentiel de nos collaboratrices et collaborateurs Former nos collaborateurs aux enjeux environnementaux et sociétaux »

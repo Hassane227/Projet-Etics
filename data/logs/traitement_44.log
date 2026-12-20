@@ -1,0 +1,71 @@
++ MMA_DPEF_2023.pdf : MMA 2023 (fr) — 70 pages, 219 passages
+
+=== MMA_DPEF_2023.pdf (MMA 2023) ===
+   … identite
+     company_name                   MMA IARD                                                     [verifie, p4]
+     siren                          807231639                                                    [invalide]
+     siret                          1234567890123                                                [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p23]
+     region                         national                                                     [verifie, p26]
+     industry_sector                assurance                                                    [verifie, p4]
+   ✓ identite (130.6 s)
+   … effectifs
+     number_of_employees            89 salariés                                                  [verifie, p23]
+   ✓ effectifs (107.1 s)
+   … finances
+     turnover                       4.4 M€                                                       [verifie, p58]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (115.9 s)
+   … emissions
+     total_emissions_tCO2e          16010 tCO2e                                                  [verifie, p49]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              14680 tCO2e                                                  [verifie, p49]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (142.6 s)
+   … objectifs
+     carbon_neutrality_target_year  2024                                                         [verifie, p15]
+     esg_goals                      réduction de 3 %                                             [verifie, p15]
+   ✓ objectifs (125.5 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p7]
+     climate_risk_management        Nous œuvrons pour l’environnement, en diminuant nos émission [verifie, p8]
+   ✓ politique (145.2 s)
+   … certifications
+     certifications                 BREEAM In-Use, H&E                                           [verifie, p50]
+   ✓ certifications (95.0 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions
+
+=== MMA_DPEF_2023.pdf : 14 passages dans le périmètre RSE ===
+   pré-filtre : 13 passages avec indices, 13 retenus, 13 à analyser
+   [1-4/13]
+     p.   7  langage_vague (moyenne)               
+     p.  12  non toxique                           
+     p.   7  langage_vague (elevee)                
+     p.   8  langage_vague (moyenne)               
+   lot traité en 261 s (65 s par passage)
+   [5-8/13]
+     p.  10  objectif_sans_jalons (moyenne)        
+     p.   7  langage_vague (faible)                
+     p.   9  langage_vague (faible)                
+     p.  12  objectif_sans_jalons (moyenne)        
+   lot traité en 223 s (56 s par passage)
+   [9-12/13]
+     p.   9  langage_vague (moyenne)               
+     p.  11  omission_minimisation (elevee)        
+     p.  10  langage_vague (faible)                
+     p.   9  objectif_sans_jalons (moyenne)        
+   lot traité en 224 s (56 s par passage)
+   [13-13/13]
+     p.  11  langage_vague (moyenne)               
+   lot traité en 102 s (102 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.44 (textuel 0.585, données 0.1)
+   - 12 passage(s) toxique(s) sur 13 analysé(s) (les plus suspects parmi 14 passages RSE).
+   - Catégories : Langage vague ou invérifiable (8), Objectif lointain sans jalons (3), Omission ou minimisation (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 7 [Langage vague ou invérifiable, élevée] « Notre ambition 2.1 Notre impact sociétal : la stratégie RSE de Covéa Assureur de premier plan, dans la continuité de son métier qui est de protéger, Covéa se ve »
+   - p. 11 [Omission ou minimisation, élevée] « « Compte tenu de la nature de nos activités, les thématiques suivantes ne constituent pas un risque pour les filiales du groupe Covéa, à savoir : la lutte contr »
+   - p. 8 [Langage vague ou invérifiable, moyenne] « MMA a choisi de prioriser son engagement autour de quatre objectifs : 1. l’environnement ; 2. l’égalité des chances ; 3. le développement des territoires ; 4. l »

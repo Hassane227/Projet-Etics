@@ -1,0 +1,35 @@
+= TotalEnergies_2023_URD.pdf : déjà ingéré, inchangé
+
+=== TotalEnergies_2023_URD.pdf (TotalEnergies 2023) ===
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_devise : Le LLM a indiqué « millions d'euros » mais le passage source (p. 48) est en dollars : converti au taux BCE 2023, soit 19 776 M€.
+     [info] extraction_colonne_annee : Le LLM a lu « 42 » (colonne 2022) ; valeur de 2023 retenue : « 49 ».
+     [grave] somme_scopes : Scopes 1+2+3 = 804 000 000 tCO2e, total publié = 355 000 000 tCO2e (écart 126%)
+
+=== TotalEnergies_2023_URD.pdf : 789 passages dans le périmètre RSE ===
+   pré-filtre : 648 passages avec indices, 40 retenus, 12 à analyser
+   [1-4/12]
+     p. 365  non toxique                           
+     p. 621  social_washing (moyenne)              
+     p.  28  greenwashing (elevee)                 
+     p.  30  selection_donnees (faible)            
+   lot traité en 823 s (206 s par passage)
+   [5-8/12]
+     p. 180  objectif_sans_jalons (moyenne)        
+     p. 181  social_washing (moyenne)              
+     p. 181  selection_donnees (moyenne)           
+     p. 182  greenwashing (moyenne)                
+   lot traité en 341 s (85 s par passage)
+   [9-12/12]
+     p. 186  non toxique                           
+     p. 188  social_washing (moyenne)              
+     p. 276  langage_vague (moyenne)               
+     p. 288  objectif_sans_jalons (moyenne)        
+   lot traité en 322 s (80 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.286 (textuel 0.409, données 0.0)
+   - 28 passage(s) toxique(s) sur 40 analysé(s) (les plus suspects parmi 789 passages RSE) ; 9 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (9), Social washing (7), Objectif lointain sans jalons (6), Greenwashing (4), Sélection favorable des données (2).
+   - p. 28 [Greenwashing, élevée] « – Reduce the lifecycle carbon intensity(e) of energy products used by customers by more than 25% compared to 2015; by 2025, the target reduction is at least 15% »
+   - p. 294 [Greenwashing, élevée] « TotalEnergies reaffirms its decarbonization objective, which aims to reduce its Scope 1+2 net emissions by -40% to 2030 compared to 2015, net of 5-10 Mt of natu »
+   - p. 27 [Langage vague ou invérifiable, moyenne] « "OUR AMBITION To be a major player in the energy transition, on the road to Net Zero by 2050, together with society OUR APPROACH OUR APPROACH 10 KPIS COVERING T »

@@ -1,0 +1,52 @@
+[client]
+# Masque les options de développement (dont le bouton « Deploy ») sans retirer le menu de l'application
+toolbarMode = "minimal"
+
+# Thème repris de SmartContractor (variables shadcn/ui de son index.css) : bleu #3657C3, fonds gris
+# très clairs, cartes blanches, bordures fines, rayon 0,5 rem, police système, titres compacts et gras.
+[theme]
+font = "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+headingFont = "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+headingFontSizes = ["1.75rem", "1.375rem", "1.125rem", "1rem", "0.875rem", "0.75rem"]
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+metricValueFontWeight = 700
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#3657C3"                # --blue-600
+backgroundColor = "#F9F9FB"             # --neutral-50 (fond des pages)
+secondaryBackgroundColor = "#EFF0F3"    # --neutral-100 (champs, zones atténuées)
+textColor = "#16181B"                   # --gray-800
+borderColor = "#E0E1E6"                 # --neutral-200
+linkColor = "#3657C3"
+blueColor = "#3657C3"
+redColor = "#EF4343"                    # --destructive
+greenColor = "#1DAF52"                  # --success
+orangeColor = "#FF8C00"                 # --warning
+dataframeHeaderBackgroundColor = "#EFF0F3"
+
+[theme.light.sidebar]
+backgroundColor = "#F9F9FB"             # --sidebar
+secondaryBackgroundColor = "#EFF0F3"
+textColor = "#1E1F24"                   # --sidebar-foreground
+
+# Mode sombre : mêmes rôles, construit sur l'échelle de gris de SmartContractor
+[theme.dark]
+primaryColor = "#6B8AE6"
+backgroundColor = "#0F1012"             # --gray-900
+secondaryBackgroundColor = "#1E2024"    # --gray-700
+textColor = "#D3D4D5"                   # --gray-200
+borderColor = "#25282D"                 # --gray-600
+linkColor = "#87A5EF"                   # --blue-500
+blueColor = "#6B8AE6"
+dataframeHeaderBackgroundColor = "#1E2024"
+
+[theme.dark.sidebar]
+backgroundColor = "#0F1012"
+secondaryBackgroundColor = "#1E2024"
+
+[browser]
+gatherUsageStats = false

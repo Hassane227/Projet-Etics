@@ -1,0 +1,78 @@
++ Vignal_ExtraFinancier_2023.pdf : Vignal Group 2023 (fr) — 38 pages, 67 passages
+
+=== Vignal_ExtraFinancier_2023.pdf (Vignal Group 2023) ===
+   … identite
+     company_name                   Vignal Group                                                 [verifie, p4]
+     siren                          903000730                                                    [invalide, p4]
+     siret                          —                                                            [absent]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p38]
+     region                         Corbas                                                       [verifie, p38]
+     industry_sector                agroalimentaire                                              [verifie, p20]
+   ✓ identite (134.4 s)
+   … effectifs
+     number_of_employees            10 salariés                                                  [non_verifie]
+   ✓ effectifs (103.3 s)
+   … finances
+     turnover                       170 M€                                                       [verifie, p3]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (113.9 s)
+   … emissions
+     total_emissions_tCO2e          —                                                            [absent]
+     scope_1_emissions              16700 tCO2e                                                  [verifie, p35]
+     scope_2_emissions              37800 tCO2e                                                  [approche, p35]
+     scope_3_emissions              97000 tCO2e                                                  [verifie, p28]
+   ✓ emissions (153.9 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p28]
+     esg_goals                      baisse de 15%                                                [verifie, p24]
+   ✓ objectifs (114.2 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p2]
+     climate_risk_management        Prendre d’urgence des mesures pour lutter contre les changem [verifie, p19]
+   ✓ politique (160.1 s)
+   … certifications
+     certifications                 ISO 14001                                                    [verifie, p12]
+   ✓ certifications (90.3 s)
+   Contrôles de cohérence : 0 anomalie(s)
+
+=== Vignal_ExtraFinancier_2023.pdf : 62 passages dans le périmètre RSE ===
+   pré-filtre : 45 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  33  langage_vague (moyenne)               
+     p.  37  langage_vague (faible)                
+     p.  12  objectif_sans_jalons (moyenne)        
+     p.  15  social_washing (moyenne)              
+   lot traité en 323 s (81 s par passage)
+   [5-8/20]
+     p.  19  langage_vague (moyenne)               
+     p.   2  langage_vague (moyenne)               
+     p.  10  langage_vague (moyenne)               
+     p.  11  greenwashing (elevee)                 
+   lot traité en 308 s (77 s par passage)
+   [9-12/20]
+     p.  19  langage_vague (faible)                
+     p.  26  objectif_sans_jalons (moyenne)        
+     p.  27  greenwashing (moyenne)                
+     p.  28  omission_minimisation (moyenne)       
+   lot traité en 248 s (62 s par passage)
+   [13-16/20]
+     p.  34  objectif_sans_jalons (moyenne)        
+     p.   6  non toxique                           
+     p.  14  objectif_sans_jalons (moyenne)        
+     p.  17  langage_vague (faible)                
+   lot traité en 252 s (63 s par passage)
+   [17-20/20]
+     p.  18  non toxique                           
+     p.  27  greenwashing (moyenne)                
+     p.  33  social_washing (moyenne)              
+     p.  34  langage_vague (moyenne)               
+   lot traité en 254 s (64 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.37 (textuel 0.528, données 0.0)
+   - 17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 62 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (8), Objectif lointain sans jalons (3), Greenwashing (3), Social washing (2), Omission ou minimisation (1).
+   - p. 11 [Greenwashing, élevée] « Vignal Group s’est alors engagé à aligner sa stratégie et ses opérations sur les 10 principes du pacte relatifs aux droits de l’homme, aux normes du travail, à  »
+   - p. 33 [Langage vague ou invérifiable, moyenne] « « Conflict minerals » Des rapports Onusiens ont mis en évidence des préoccupations concernant les impacts sociaux et environnementaux de l’extraction de l’or, é »
+   - p. 12 [Objectif lointain sans jalons, moyenne] « 2000 Certification ISO 14001 , norme environnementale 2009 1ER bilan carbone (scope 1,2,3) 2013 1ère Charte RSE 1ère cotation RSE Ecovadis “Gold” 2014 Plan stra »

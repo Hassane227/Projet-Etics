@@ -1,0 +1,80 @@
++ RSM_RSE_2023.pdf : RSM France 2023 (fr) — 42 pages, 71 passages
+
+=== RSM_RSE_2023.pdf (RSM France 2023) ===
+   … identite
+     company_name                   RSM                                                          [verifie, p6]
+     siren                          333000000000000                                              [invalide, p6]
+     siret                          —                                                            [absent]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        United Kingdom                                               [verifie, p42]
+     region                         Paris                                                        [verifie, p42]
+     industry_sector                Audit, d’Expertise et de Conseil                             [verifie, p42]
+   ✓ identite (142.5 s)
+   … effectifs
+     number_of_employees            88843 salariés                                               [non_verifie]
+   ✓ effectifs (135.9 s)
+   … finances
+     turnover                       50 M€                                                        [verifie, p15]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (150.2 s)
+   … emissions
+     total_emissions_tCO2e          —                                                            [absent]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              1017 tCO2e                                                   [verifie, p34]
+     scope_3_emissions              227 tCO2e                                                    [verifie, p34]
+   ✓ emissions (145.5 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      Réduire nos émissions de gaz à effet de serre sur le scope 1 [verifie, p15]
+   ✓ objectifs (137.8 s)
+   … politique
+     has_sustainability_policy      oui                                                          [approche, p5]
+     climate_risk_management        plan d’actions lié à chaque enjeu va contribuer à réduire la [verifie, p13]
+   ✓ politique (162.2 s)
+   … certifications
+     certifications                 ISAE 3402                                                    [verifie, p22]
+   ✓ certifications (121.6 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year
+
+=== RSM_RSE_2023.pdf : 65 passages dans le périmètre RSE ===
+   pré-filtre : 41 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  31  objectif_sans_jalons (moyenne)        
+     p.   5  langage_vague (moyenne)               
+     p.  15  objectif_sans_jalons (moyenne)        
+     p.  19  langage_vague (moyenne)               
+   lot traité en 270 s (67 s par passage)
+   [5-8/20]
+     p.  15  langage_vague (moyenne)               
+     p.  15  selection_donnees (moyenne)           
+     p.  16  non toxique                           
+     p.  18  social_washing (moyenne)              
+   lot traité en 248 s (62 s par passage)
+   [9-12/20]
+     p.  20  langage_vague (faible)                
+     p.  24  objectif_sans_jalons (moyenne)        
+     p.  25  objectif_sans_jalons (moyenne)        
+     p.  25  langage_vague (faible)                
+   lot traité en 283 s (71 s par passage)
+   [13-16/20]
+     p.  26  langage_vague (moyenne)               
+     p.  30  objectif_sans_jalons (moyenne)        
+     p.  34  langage_vague (moyenne)               
+     p.  36  langage_vague (moyenne)               
+   lot traité en 267 s (67 s par passage)
+   [17-20/20]
+     p.  36  social_washing (moyenne)              
+     p.  40  langage_vague (faible)                
+     p.  40  langage_vague (moyenne)               
+     p.   7  objectif_sans_jalons (moyenne)        
+   lot traité en 312 s (78 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.284 (textuel 0.363, données 0.1)
+   - 12 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 65 passages RSE) ; 7 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (8), Social washing (2), Sélection favorable des données (1), Objectif lointain sans jalons (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 5 [Langage vague ou invérifiable, moyenne] « Créer de la valeur utile et durable Mettre en place une gouvernance RSE permettant d’assurer la cohérence Groupe et le dialogue avec tous en toute transparence »
+   - p. 19 [Langage vague ou invérifiable, moyenne] « Mobiliser en interne et faire connaître la démarche à l’externe RSM souhaite valoriser la contribution de sa démarche extra-financière à sa performance globale. »
+   - p. 15 [Langage vague ou invérifiable, moyenne] « « L’ensemble des collaborateurs a été informé du lancement de la démarche RSE le 19 octobre 2023. » »

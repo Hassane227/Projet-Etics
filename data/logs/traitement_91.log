@@ -1,0 +1,78 @@
++ Bacqueyrisses_RSE_2023.pdf : Bacqueyrisses 2023 (fr) — 51 pages, 54 passages
+
+=== Bacqueyrisses_RSE_2023.pdf (Bacqueyrisses 2023) ===
+   … identite
+     company_name                   Bacqueyrisses                                                [verifie, p5]
+     siren                          9333173390016                                                [invalide]
+     siret                          49831000700030                                               [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [non_verifie]
+     region                         Bordeaux                                                     [verifie, p33]
+     industry_sector                autocars et autobus                                          [verifie, p5]
+   ✓ identite (184.5 s)
+   … effectifs
+     number_of_employees            13 salariés                                                  [verifie, p33]
+   ✓ effectifs (129.3 s)
+   … finances
+     turnover                       39.4 M€                                                      [verifie, p9]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (108.3 s)
+   … emissions
+     total_emissions_tCO2e          366900 tCO2e                                                 [verifie, p36]
+     scope_1_emissions              170 tCO2e                                                    [verifie, p36]
+     scope_2_emissions              5 tCO2e                                                      [verifie, p36]
+     scope_3_emissions              154 tCO2e                                                    [verifie, p36]
+   ✓ emissions (173.7 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      1 véhicule                                                   [verifie, p29]
+   ✓ objectifs (132.3 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p5]
+     climate_risk_management        risques liés aux transitions climatiques (tempêtes, grêle, i [verifie, p35]
+   ✓ politique (174.0 s)
+   … certifications
+     certifications                 ISO 9001                                                     [verifie, p13]
+   ✓ certifications (123.3 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 329 tCO2e, total publié = 366 900 tCO2e (écart 100%)
+     [attention] intensite_salarie : 28 223 tCO2e par salarié : valeur invraisemblable (unité à vérifier)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== Bacqueyrisses_RSE_2023.pdf : 51 passages dans le périmètre RSE ===
+   pré-filtre : 35 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   5  selection_donnees (moyenne)             [extrait non retrouvé]
+     p.  11  langage_vague (moyenne)               
+     p.  46  objectif_sans_jalons (moyenne)        
+     p.   6  objectif_sans_jalons (moyenne)        
+   lot traité en 312 s (78 s par passage)
+   [5-8/20]
+   ! lot 22292,22293,22297,22315 : ÉCHEC (Échec après 2 essais : Unterminated string starting at: line 30 column 14 (char 5637))
+   [9-12/20]
+     p.  50  langage_vague (moyenne)               
+     p.   3  non toxique                           
+     p.   7  langage_vague (moyenne)               
+     p.  10  selection_donnees (moyenne)           
+   lot traité en 261 s (65 s par passage)
+   [13-16/20]
+     p.  19  langage_vague (faible)                
+     p.  31  social_washing (moyenne)              
+     p.  33  objectif_sans_jalons (moyenne)        
+     p.  35  omission_minimisation (elevee)        
+   lot traité en 255 s (64 s par passage)
+   [17-20/20]
+     p.  39  objectif_sans_jalons (moyenne)        
+     p.  49  langage_vague (faible)                
+     p.  50  langage_vague (faible)                
+     p.   7  langage_vague (moyenne)               
+   lot traité en 258 s (64 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.525 (textuel 0.557, données 0.45)
+   - 15 passage(s) toxique(s) sur 16 analysé(s) (les plus suspects parmi 51 passages RSE).
+   - Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (4), Sélection favorable des données (2), Social washing (1), Omission ou minimisation (1).
+   - Qualité des données : 1 anomalie(s) grave(s), 2 à surveiller (donnees_climat_absentes, intensite_salarie, somme_scopes).
+   - p. 35 [Omission ou minimisation, élevée] « « Bien que notre activité ne dépende pas directement de la biodiversité et génère des impacts non significatifs… » »
+   - p. 11 [Langage vague ou invérifiable, moyenne] « « Exigence d’efficacité : atteindre nos objectifs. Exigence de crédibilité : développer continuellement nos compétences. Exigence de transparence : mettre en pl »
+   - p. 46 [Objectif lointain sans jalons, moyenne] « « Ces indicateurs ont été créés en 2022 et seront déployés en 2023/2024. » »

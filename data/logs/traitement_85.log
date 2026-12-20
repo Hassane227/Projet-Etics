@@ -1,0 +1,80 @@
++ Interstiss_RSE_2024.pdf : Interstiss 2024 (fr) — 17 pages, 26 passages
+
+=== Interstiss_RSE_2024.pdf (Interstiss 2024) ===
+   … identite
+     company_name                   Interstiss                                                   [verifie, p2]
+     siren                          9343175300017                                                [invalide]
+     siret                          38017000100001                                               [non_verifie]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p4]
+     region                         Paris                                                        [non_verifie]
+     industry_sector                textile                                                      [verifie, p4]
+   ✓ identite (150.4 s)
+   … effectifs
+     number_of_employees            88843 salariés                                               [non_verifie]
+   ✓ effectifs (133.2 s)
+   … finances
+     turnover                       8.33 M€                                                      [verifie, p7]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (109.1 s)
+   … emissions
+     total_emissions_tCO2e          88843000 tCO2e                                               [non_verifie]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              -22000 tCO2e                                                 [verifie, p7]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (174.1 s)
+   … objectifs
+     carbon_neutrality_target_year  2025                                                         [approche, p4]
+     esg_goals                      0                                                            [approche, p9]
+   ✓ objectifs (146.7 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p12]
+     climate_risk_management        Limiter nos externalités négatives Préservation de la ressou [verifie, p4]
+   ✓ politique (181.8 s)
+   … certifications
+     certifications                 —                                                            [absent]
+   ✓ certifications (36.0 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions
+
+=== Interstiss_RSE_2024.pdf : 25 passages dans le périmètre RSE ===
+   pré-filtre : 20 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  11  langage_vague (moyenne)               
+     p.  12  objectif_sans_jalons (moyenne)        
+     p.   4  atteinte_personnes (elevee)           
+     p.   4  langage_vague (moyenne)               
+   lot traité en 366 s (92 s par passage)
+   [5-8/20]
+     p.   6  langage_vague (moyenne)               
+     p.   9  objectif_sans_jalons (moyenne)        
+     p.  16  omission_minimisation (moyenne)       
+     p.   8  atteinte_personnes (elevee)           
+   lot traité en 334 s (84 s par passage)
+   [9-12/20]
+     p.   8  social_washing (moyenne)              
+     p.   9  langage_vague (moyenne)               
+     p.  11  objectif_sans_jalons (moyenne)        
+     p.   2  non toxique                           
+   lot traité en 322 s (80 s par passage)
+   [13-16/20]
+     p.   5  langage_vague (faible)                
+     p.  10  social_washing (moyenne)              
+     p.  10  non toxique                           
+     p.  13  non toxique                           
+   lot traité en 404 s (101 s par passage)
+   [17-20/20]
+     p.  13  objectif_sans_jalons (moyenne)        
+     p.  15  langage_vague (faible)                
+     p.  15  social_washing (faible)               
+     p.  16  selection_donnees (moyenne)           
+   lot traité en 283 s (71 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.343 (textuel 0.447, données 0.1)
+   - 14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 25 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (6), Social washing (3), Atteintes aux personnes minimisées (2), Objectif lointain sans jalons (1), Omission ou minimisation (1), Sélection favorable des données (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 8 [Atteintes aux personnes minimisées, élevée] « « Toxicité : Une chaleur à 190°C liée aux processus de sublimation se dégage sur quatre postes de travail, des hottes avec évacuation de grand diamètre ont été  »
+   - p. 4 [Atteintes aux personnes minimisées, élevée] « « D’un point de vue social les enfants et les femmes sont les grandes victimes de l’industrie textile à travers le monde. » »
+   - p. 9 [Objectif lointain sans jalons, moyenne] « « 0 accidents de travail depuis 2020 Objectif 0 accident pour la 5e année consécutive 2025 0 2024 » »

@@ -1,0 +1,1001 @@
+doc_id,champ,groupe,valeur,valeur_brute,unite,passage_id,page,citation,statut,modele,date_extraction
+3,climate_risk_management,politique,"Analyze the risks and opportunities related to climate change according to different timescales: short term (two years), medium term (until 2030) and long term (beyond 2030). The identification and the impact of climate-related risks form an integral part of TotalEnergies’s global risk management processes. In particular, they cover the risks related to transition including those due to regulatory changes, such as the introduction of carbon taxes, as well as the physical risks due to the effects of climate change.","Analyze the risks and opportunities related to climate change according to different timescales: short term (two years), medium term (until 2030) and long term (beyond 2030). The identification and the impact of climate-related risks form an integral part of TotalEnergies’s global risk management processes. In particular, they cover the risks related to transition including those due to regulatory changes, such as the introduction of carbon taxes, as well as the physical risks due to the effects of climate change.",,4391.0,289.0,"The identification and the impact of climate-related risks form an integral part of TotalEnergies’s global risk management processes. In particular, they cover the risks related to transition including those due to regulatory changes, such as the introduction of carbon taxes, as well as the physical risks due to the effects of climate change.",verifie,gemma3:4b,2026-10-06T00:58:42
+3,certifications,certifications,"ISO 14001:2015, ISO 45001:2018, ISO 50001","ISO 14001:2015, ISO 45001:2018, ISO 50001",,4337.0,281.0,"The audit protocol is based on the One MAESTRO framework, and includes inter alia the requirements of ISO 14001:2015 and ISO 45001:2018.",approche,gemma3:4b,2026-10-06T01:01:01
+4,climate_risk_management,politique,"“, afin de répondre aux attentes de ses clients, du territoire et des enjeux de décarbonation. C’est précisément dans ce contexte que la raison d’être de la société trouve tout son sens, à savoir « donner des ailes durables à Strasbourg, capitale européenne » en : - Renforçant l’accessibilité aérienne de la Capitale Européenne ; - Assurant, avec nos collaborateurs, des services de qualité à nos clients et en exploitant la plate forme aéroportuaire de manière performante et responsable ; - Développant l’Aéroport durable de demain, conciliant les enjeux de mobilité durable et de multi modalité, de réduction de l’empreinte environnementale et de changement climatique, de déve loppement économique du territoire, de développement humain et de cohésion sociale.”","“, afin de répondre aux attentes de ses clients, du territoire et des enjeux de décarbonation. C’est précisément dans ce contexte que la raison d’être de la société trouve tout son sens, à savoir « donner des ailes durables à Strasbourg, capitale européenne » en : - Renforçant l’accessibilité aérienne de la Capitale Européenne ; - Assurant, avec nos collaborateurs, des services de qualité à nos clients et en exploitant la plate forme aéroportuaire de manière performante et responsable ; - Développant l’Aéroport durable de demain, conciliant les enjeux de mobilité durable et de multi modalité, de réduction de l’empreinte environnementale et de changement climatique, de déve loppement économique du territoire, de développement humain et de cohésion sociale.”",,5881.0,7.0,"développement durable de l’Aéroport, au service de l’économie régionale, dans le respect de la santé et de la qualité de vie des riverains.",verifie,gemma3:4b,2026-11-14T15:13:34
+4,company_name,identite,Aéroport de Strasbourg,Aéroport de Strasbourg,,,,,non_verifie,gemma3:4b,2026-11-14T14:52:46
+4,siren,identite,005157333,FR005157333,,,,,invalide,gemma3:4b,2026-11-14T14:52:46
+4,siret,identite,90515733300010,FR90515733300010,,,,,invalide,gemma3:4b,2026-11-14T14:52:46
+4,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-14T14:52:46
+4,country,identite,France,France,,,,,non_verifie,gemma3:4b,2026-11-14T14:52:46
+4,region,identite,Strasbourg,Strasbourg,,,,,non_verifie,gemma3:4b,2026-11-14T14:52:46
+4,industry_sector,identite,Aéronautique,Aéronautique,,5880.0,6.0,,verifie,gemma3:4b,2026-11-14T14:52:46
+4,number_of_employees,effectifs,95,95,Nombre,5894.0,12.0,Nombre 95,verifie,gemma3:4b,2026-11-14T14:57:08
+4,turnover,finances,89.17,"89,17",millions d'euros,5894.0,12.0,95,verifie,gemma3:4b,2026-11-14T15:00:57
+4,net_income,finances,,ND,,5888.0,10.0,ND,invalide,gemma3:4b,2026-11-14T15:00:57
+4,ebitda,finances,,ND,,5888.0,10.0,ND,invalide,gemma3:4b,2026-11-14T15:00:57
+4,total_emissions_tCO2e,emissions,1081,1081,TCO2 équivalent,5879.0,5.0,"Pour 2023, les émissions de GES de l’Aéroport de Strasbourg s’élèvent à 1081 TCo2 équivalent, hors scope 3 (contre 1613 TCO2 équivalent en 2019)",invalide,gemma3:4b,2026-11-14T15:04:58
+4,scope_1_emissions,emissions,910,910,T CO2 Équivalent,,,"Le scope 1 correspond aux émissions directes de l’Aéroport (chauffage des bâtiments, climatisation...). Source : données Aéroport de Strasbourg",non_verifie,gemma3:4b,2026-11-14T15:04:58
+4,scope_2_emissions,emissions,171,171,TCO2 Equivalent,,,Le scope 2 correspond aux émissions indirectes liées à la consommation d’énergie électrique.,non_verifie,gemma3:4b,2026-11-14T15:04:58
+4,scope_3_emissions,emissions,,ND,,5879.0,5.0,"Le scope 3 correspond aux émissions indirectes, qui ne sont pas sous le contrôle de l’Aéroport (partenaires, occupants du site...).",invalide,gemma3:4b,2026-11-14T15:04:58
+4,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-14T15:09:17
+4,esg_goals,objectifs,-40% (compte tenu de la rigueur climatique) à l’horizon 2025 par rapport à l’année de référence 2019,-40% (compte tenu de la rigueur climatique) à l’horizon 2025 par rapport à l’année de référence 2019,%,5879.0,5.0,objectif de -40%,verifie,gemma3:4b,2026-11-14T15:09:17
+4,has_sustainability_policy,politique,oui,oui,,5874.0,3.0,L’Aéroport de Strasbourg s’inscrit pleinement dans cette démarche.,verifie,gemma3:4b,2026-11-14T15:13:34
+2,company_name,identite,Danone,Danone,,1537.0,8.0,"""Danone"" (ci-après la « Société »)",verifie,gemma3:4b,2026-10-05T21:03:16
+2,siren,identite,552032534,552032534,,1537.0,8.0,numéro 552 032 534,verifie,gemma3:4b,2026-10-05T21:03:16
+2,siret,identite,,,,,,,absent,gemma3:4b,2026-10-05T21:03:16
+2,vat_number,identite,FR,FR,,1537.0,8.0,FR,invalide,gemma3:4b,2026-10-05T21:03:16
+2,country,identite,France,France,,1537.0,8.0,France,verifie,gemma3:4b,2026-10-05T21:03:16
+2,region,identite,Paris,Paris,,1530.0,3.0,Paris,verifie,gemma3:4b,2026-10-05T21:03:16
+2,industry_sector,identite,agroalimentaire,agroalimentaire,,1537.0,8.0,activité des sièges sociaux,verifie,gemma3:4b,2026-10-05T21:03:16
+2,number_of_employees,effectifs,88843,88 843,nombre de salariés,1824.0,100.0,Effectifs au 31 décembre 2022 2023 NOMBRE TOTAL DE SALARIÉS 96 166 88 843,approche,gemma3:4b,2026-10-05T21:07:28
+2,turnover,finances,27619,27 619,millions d'euros,1533.0,5.0,Chiffre d’affaires 27 619,approche,gemma3:4b,2026-10-05T21:12:26
+2,net_income,finances,881,959,millions d'euros,1533.0,5.0,Résultat net – Part du Groupe 959,corrige,gemma3:4b,2026-10-05T21:12:26
+2,ebitda,finances,,,,,,,absent,gemma3:4b,2026-10-05T21:12:26
+2,total_emissions_tCO2e,emissions,21659000,21 659,millions de tonnes d’équivalent CO2,2491.0,262.0,"En 2023, ses émissions totales sur l’ensemble de sa chaîne de valeur s’élèvent à 21 659 millions de tonnes d’équivalent CO2 (contre 27 179 millions de tonnes d’équivalent CO2 en 2019)",corrige,gemma3:4b,2026-10-05T21:17:56
+2,scope_1_emissions,emissions,789000,789,ktonnes de CO2eq,2116.0,185.0,Scope 1 y compris FLAG 831 758 789,verifie,gemma3:4b,2026-10-05T21:17:56
+2,scope_2_emissions,emissions,256000,256,ktonnes de CO2eq,2116.0,185.0,Scope 2 (b) 276 258 256,verifie,gemma3:4b,2026-10-05T21:17:56
+2,scope_3_emissions,emissions,20614000,20 614,millions de tonnes d’équivalent CO2,2491.0,262.0,soit 20 614 millions de tonnes d’équivalent CO2,corrige,gemma3:4b,2026-10-05T21:17:56
+2,carbon_neutrality_target_year,objectifs,2050,2050,,2107.0,182.0,Ces objectifs visent la neutralisation des émissions résiduelles d’ici à 2050.,verifie,gemma3:4b,2026-10-05T21:22:33
+2,esg_goals,objectifs,"réduire les émissions absolues de gaz à effet de serre de scope 1 et 2 de 47,2 % d’ici 2030 par rapport à l’année de référence 2020","réduire les émissions absolues de gaz à effet de serre de scope 1 et 2 de 47,2 % d’ici 2030 par rapport à l’année de référence 2020",%,2473.0,258.0,"réduire les émissions absolues de gaz à effet de serre de scope 1 et 2 de 47,2 % d’ici 2030 par rapport à l’année de référence 2020",verifie,gemma3:4b,2026-10-05T21:22:33
+2,certifications,certifications,ISO 14001,ISO 14001,,2084.0,178.0,"les Catégories et les filiales, qui déclinent les plans d’action opérationnels, de prévention et de maîtrise des risques, et comptent près de cent collaborateurs. Risques environnementaux et systèmes de gestion de l’environnement Systèmes et outils de gestion de l’environnement Danone a construit son système de gestion de l’environnement selon la norme internationale ISO 14001.",verifie,gemma3:4b,2026-10-05T21:30:05
+2,has_sustainability_policy,politique,oui,oui,,2021.0,164.0,"Comité des Risques • Le Comité des Risques assiste la Direction du Planning Stratégique dans l’élaboration d’un processus intégré de cartographie des risques stratégiques au niveau du Groupe, comprenant (i) une évaluation des risques stratégiques, opérationnels et structurels (y compris les risques en matière de développement durable), et (ii) des plans d’atténuation.",verifie,gemma3:4b,2026-10-05T21:36:36
+2,climate_risk_management,politique,"Danone a évalué les conséquences du changement climatique et identifié les risques à moyen terme suivants : • disponibilité des ingrédients (lait, fruits, etc.) dans les géographies exposées aux sécheresses et intempéries ; • événements climatiques exceptionnels susceptibles de toucher des sites industriels à proximité des côtes ; • disponibilité de la ressource en eau et dégradation des bassins versants et des nappes phréatiques, avec une incidence possible sur ses activités, ainsi que sur les relations des filiales avec les parties prenantes locales ; • volatilité du prix des matériaux d’emballages de ses produits et impact sur ses activités ; • financement de la transition vers des pratiques agricoles plus durables.","Danone a évalué les conséquences du changement climatique et identifié les risques à moyen terme suivants : • disponibilité des ingrédients (lait, fruits, etc.) dans les géographies exposées aux sécheresses et intempéries ; • événements climatiques exceptionnels susceptibles de toucher des sites industriels à proximité des côtes ; • disponibilité de la ressource en eau et dégradation des bassins versants et des nappes phréatiques, avec une incidence possible sur ses activités, ainsi que sur les relations des filiales avec les parties prenantes locales ; • volatilité du prix des matériaux d’emballages de ses produits et impact sur ses activités ; • financement de la transition vers des pratiques agricoles plus durables.",,2090.0,180.0,"Danone a évalué les conséquences du changement climatique et identifié les risques à moyen terme suivants : • disponibilité des ingrédients (lait, fruits, etc.) dans les géographies exposées aux sécheresses et intempéries ; • événements climatiques exceptionnels susceptibles de toucher des sites industriels à proximité des côtes ; • disponibilité de la ressource en eau et dégradation des bassins versants et des nappes phréatiques, avec une incidence possible sur ses activités, ainsi que sur les relations des filiales avec les parties prenantes locales ; • volatilité du prix des matériaux d’emballages de ses produits et impact sur ses activités ; • financement de la transition vers des pratiques agricoles plus durables.",verifie,gemma3:4b,2026-10-05T21:36:36
+3,company_name,identite,TotalEnergies SE,TotalEnergies SE,,3222.0,44.0,The Company’s operations are conducted through subsidiaries that are directly or indirectly owned by TotalEnergies SE…,verifie,gemma3:4b,2026-10-06T00:39:10
+3,siren,identite,542051180,542051180,,3222.0,44.0,RCS 542 051 180,verifie,gemma3:4b,2026-10-06T00:39:10
+3,siret,identite,,,,,,,absent,gemma3:4b,2026-10-06T00:39:10
+3,vat_number,identite,FR59542051180,FR 59 542 051 180,,3222.0,44.0,FR 59 542 051 180,verifie,gemma3:4b,2026-10-06T00:39:10
+3,country,identite,France,France,,3222.0,44.0,"Headquarters: 2, place Jean Millier, La Défense 6, 92400 Courbevoie, France",verifie,gemma3:4b,2026-10-06T00:39:10
+3,region,identite,Courbevoie,Courbevoie,,3222.0,44.0,"Headquarters: 2, place Jean Millier, La Défense 6, 92400 Courbevoie, France",verifie,gemma3:4b,2026-10-06T00:39:10
+3,number_of_employees,effectifs,102579,"102,579",employees,4606.0,334.0,"Headcount as of December 31 2023 102,579",approche,gemma3:4b,2026-10-06T00:43:03
+3,turnover,finances,202483,"218,945",millions de dollars,3263.0,55.0,"Revenues from sales 218,945 263,206 184,678",verifie,gemma3:4b,2026-10-06T00:47:03
+3,net_income,finances,19776,"21,384",millions d'euros,3235.0,48.0,"Net income (TotalEnergies share) 21,384 20,526 16,032",corrige,gemma3:4b,2026-10-06T00:47:03
+3,ebitda,finances,46268,"50,030",millions de dollars,3235.0,48.0,"Adjusted EBITDA(a) 50,030 71,578 42,302",verifie,gemma3:4b,2026-10-06T00:47:03
+3,total_emissions_tCO2e,emissions,355000000,355,Mt CO2e,5644.0,620.0,Scope 3(a) Mt CO2e 355 389* (381) 400* (370) 410 of which Europe: EU 27 + Norway + UK + Switzerland Mt CO2e 216 191* (187) 220* (202) 256,invalide,gemma3:4b,2026-10-06T00:51:53
+3,scope_1_emissions,emissions,42000000,42,Mt CO2e,5641.0,619.0,Scope 1 Direct GHG emissions Mt CO2e 32 37 42 49 51 2021 34* (33) 2015 2023,verifie,gemma3:4b,2026-10-06T00:51:53
+3,scope_2_emissions,emissions,355000000,355,Mt CO2e,5644.0,620.0,Scope 3(a) Mt CO2e 355 389* (381) 400* (370) 410 of which Europe: EU 27 + Norway + UK + Switzerland Mt CO2e 216 191* (187) 220* (202) 256,invalide,gemma3:4b,2026-10-06T00:51:53
+3,scope_3_emissions,emissions,400000000,400,Mt CO2e,5644.0,620.0,Scope 3(a) Mt CO2e 355 389* (381) 400* (370) 410 of which Europe: EU 27 + Norway + UK + Switzerland Mt CO2e 216 191* (187) 220* (202) 256,verifie,gemma3:4b,2026-10-06T00:51:53
+3,carbon_neutrality_target_year,objectifs,2050,2050,,3866.0,180.0,4. A Net Zero Company by 2050 together with society,verifie,gemma3:4b,2026-10-06T00:55:16
+3,esg_goals,objectifs,Reduce GHG emissions (Scope 1+2) from operated facilities from 46 Mt CO2e in 2015 to less than 38 Mt CO2e by 2025,Reduce GHG emissions (Scope 1+2) from operated facilities from 46 Mt CO2e in 2015 to less than 38 Mt CO2e by 2025,Mt CO2e,4468.0,305.0,"In order to support its ambition of carbon neutrality (net zero emission) at a global scale (Scope 1+2+3), TotalEnergies has set targets and introduced a number of indicators to steer its performance.",approche,gemma3:4b,2026-10-06T00:55:16
+3,has_sustainability_policy,politique,oui,oui,,4383.0,288.0,"Climate issues are addressed at the highest level of the organization by the Board of Directors and the Executive Committee, which have fully committed to transforming TotalEnergies into an integrated energy company and a major player in the energy transition.",verifie,gemma3:4b,2026-10-06T00:58:42
+3,industry_sector,identite,"All activities relating to production and distribution of all forms of energy, including electricity from renewables","All activities relating to production and distribution of all forms of energy, including electricity from renewables",,4963.0,409.0,"The purpose of the Corporation, directly and indirectly and in all countries, is: 1. All activities relating to production and distribution of all forms of energy, including electricity from renewables;",verifie,gemma3:4b,2026-10-06T00:39:10
+48,climate_risk_management,politique,Cartographie des risques RSE bruts de la CASDEN Banque Populaire,Cartographie des risques RSE bruts de la CASDEN Banque Populaire,,11060.0,7.0,Cartographie des risques RSE bruts de la CASDEN Banque Populaire Inclusion financière (S) Diversité des salariés (S) Protection des clients (R) Financement de la transition énergétique et écologique (ENV) Risque ESG (R) Attractivité employeur (S) Sécurité des données (R) Relation durable client (E) Conditions de travail (S) Employabilité et transformation des métiers (S) Éthique des affaires (R),verifie,gemma3:4b,2026-11-15T03:21:07
+48,certifications,certifications,ISO 14001,ISO 14001,,,,,non_verifie,gemma3:4b,2026-11-15T03:22:45
+50,company_name,identite,PROCOVES,PROCOVES,,11324.0,4.0,La société PROCOVES est une entreprise,verifie,gemma3:4b,2026-11-15T04:17:18
+50,siren,identite,,,,,,,absent,gemma3:4b,2026-11-15T04:17:18
+50,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T04:17:18
+50,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-15T04:17:18
+50,country,identite,Tunisie,Tunisie,,11324.0,4.0,basée à Menzel Fersi dans le Gouvernorat de Monastir en Tunisie,verifie,gemma3:4b,2026-11-15T04:17:18
+50,region,identite,Semur en Auxois,Semur en Auxois,,11324.0,4.0,Semur en Auxois dans la région de Bourgogne Franche Comté,verifie,gemma3:4b,2026-11-15T04:17:18
+50,industry_sector,identite,fabrication des gants et de cagoules de protection,fabrication des gants et de cagoules de protection,,11324.0,4.0,spécialisée dans la fabrication des gants et de cagoules de protection,verifie,gemma3:4b,2026-11-15T04:17:18
+50,number_of_employees,effectifs,28,28,,11367.0,39.0,28-3 = 25 (89%),verifie,gemma3:4b,2026-11-15T04:18:49
+50,turnover,finances,7399,8 billions,de dollars,11324.0,4.0,Le groupe Marmon est composé de près de 180 sociétés pour un chiffre d’affaires consolidé de 8 billions de dollars.,approche,gemma3:4b,2026-11-15T04:20:46
+50,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T04:20:46
+50,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T04:20:46
+50,total_emissions_tCO2e,emissions,311,311,tonnes,11341.0,19.0,Total 382 311 -19%,verifie,gemma3:4b,2026-11-15T04:23:23
+50,scope_1_emissions,emissions,284,284,tonnes,11341.0,19.0,PROCOVES 365 284,verifie,gemma3:4b,2026-11-15T04:23:23
+50,scope_2_emissions,emissions,27,27,tonnes,11341.0,19.0,STGS 17 27,verifie,gemma3:4b,2026-11-15T04:23:23
+50,scope_3_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T04:23:23
+50,carbon_neutrality_target_year,objectifs,2040,2040,,11326.0,5.0,poursuivre nos actions concrètes en faveur du développement durable pour contribuer aux enjeux planétaires et à la neutralité carbone à horizon 2040.,verifie,gemma3:4b,2026-11-15T04:25:11
+50,esg_goals,objectifs,réduire l’impact des activités industrielles et infrastructurelles,réduire l’impact des activités industrielles et infrastructurelles,,11326.0,5.0,réduire l’impact des activités industrielles et infrastructurelles,verifie,gemma3:4b,2026-11-15T04:25:11
+50,has_sustainability_policy,politique,oui,oui,,11326.0,5.0,"Engagement – Stratégie RSE Vincent GAUDILLAT Président Depuis plusieurs années, PROCOVES est engagé dans une démarche de responsabilité sociétale, qui s’applique à toutes nos activités et à toutes nos relations.",verifie,gemma3:4b,2026-11-15T04:27:28
+52,siren,identite,306677678,306 677 678 RCS Paris,,,,RCS Paris,invalide,gemma3:4b,2026-11-15T04:55:04
+52,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T04:55:04
+52,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-15T04:55:04
+52,country,identite,France,France,,,,,non_verifie,gemma3:4b,2026-11-15T04:55:04
+52,region,identite,Paris,Paris,,,,,non_verifie,gemma3:4b,2026-11-15T04:55:04
+52,industry_sector,identite,Banque,Banque,,,,banque,non_verifie,gemma3:4b,2026-11-15T04:55:04
+52,number_of_employees,effectifs,121,121,employés,11510.0,27.0,121 employés en 2023 contre 114 employés au 31 décembre 2022.,verifie,gemma3:4b,2026-11-15T04:57:01
+52,turnover,finances,280,€280M,millions d'euros,11464.0,7.0,"1er €2Mds 1ère 1er 13 Actions couvertes en Europe ~1,200",verifie,gemma3:4b,2026-11-15T04:59:11
+52,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T04:59:11
+52,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T04:59:11
+52,total_emissions_tCO2e,emissions,8052,8 052,TCO2 EQ,11483.0,15.0,Total = 8 052 Tco2 EQ,verifie,gemma3:4b,2026-11-15T05:01:49
+52,scope_1_emissions,emissions,0,0,TCO2 EQ,11483.0,15.0,0 Tco2 EQ pour le Scope 1,verifie,gemma3:4b,2026-11-15T05:01:49
+52,scope_2_emissions,emissions,285,285,TCO2 EQ,11483.0,15.0,285 TCO pour le Scope 2,verifie,gemma3:4b,2026-11-15T05:01:49
+52,scope_3_emissions,emissions,7767,7 767,TCO2 EQ,11483.0,15.0,7 767 Tco2 EQ pour le Scope 3,verifie,gemma3:4b,2026-11-15T05:01:49
+52,carbon_neutrality_target_year,objectifs,2050,2050,,11519.0,29.0,objectif à moyen terme de neutralité carbone,verifie,gemma3:4b,2026-11-15T05:03:28
+52,esg_goals,objectifs,2050,2050,,11519.0,29.0,objectif à moyen terme de neutralité carbone,verifie,gemma3:4b,2026-11-15T05:03:28
+52,has_sustainability_policy,politique,oui,oui,,11516.0,29.0,"KCI fait face au changement climatique : à travers (i) son approche ESG détaillée dans sa Charte ESG (disponible sur le site internet de la Société) ; (ii) la signature de la charte UNPRI en 2020, qui souligne l'engagement de KCI à gérer les risques liés au changement climatique ; et (iii) l'ajout du développement durable à la cartographie des risques de KCI.",verifie,gemma3:4b,2026-11-15T05:05:43
+52,climate_risk_management,politique,l'ajout du développement durable à la cartographie des risques de KCI,l'ajout du développement durable à la cartographie des risques de KCI,,11516.0,29.0,l'ajout du développement durable à la cartographie des risques de KCI,verifie,gemma3:4b,2026-11-15T05:05:43
+52,certifications,certifications,,,,,,,absent,gemma3:4b,2026-11-15T05:07:12
+53,company_name,identite,MMA IARD,MMA IARD,,11599.0,4.0,,verifie,gemma3:4b,2026-11-15T05:28:23
+53,siren,identite,807231639,807231639,,,,,invalide,gemma3:4b,2026-11-15T05:28:23
+53,siret,identite,1234567890123,1234567890123,,,,,invalide,gemma3:4b,2026-11-15T05:28:23
+53,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-15T05:28:23
+53,country,identite,France,France,,11657.0,23.0,,verifie,gemma3:4b,2026-11-15T05:28:23
+53,region,identite,national,national,,11666.0,26.0,,verifie,gemma3:4b,2026-11-15T05:28:23
+53,industry_sector,identite,assurance,assurance,,11599.0,4.0,,verifie,gemma3:4b,2026-11-15T05:28:23
+53,number_of_employees,effectifs,89,89%,millions d’euros,11655.0,23.0,89 % des collaborateurs Covéa ont réalisé l’un des modules de formation réglementaire de mise à jour « LCB-FT Entretien des connaissances »,verifie,gemma3:4b,2026-11-15T05:30:10
+53,turnover,finances,4.4,4.4%,millions d’euros,11764.0,58.0,"Pour les entreprises non financières Sur la base du chiffre d’affaires 4,4 %",verifie,gemma3:4b,2026-11-15T05:32:06
+53,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T05:32:06
+53,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T05:32:06
+5,company_name,identite,Air France-KLM,Air France-KLM,,5918.0,5.0,,verifie,gemma3:4b,2026-11-14T16:00:46
+5,siren,identite,317193936,317193936,,,,,non_verifie,gemma3:4b,2026-11-14T16:00:46
+5,siret,identite,469636890,469636890,,,,,invalide,gemma3:4b,2026-11-14T16:00:46
+5,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-14T16:00:46
+5,country,identite,France,France,,5918.0,5.0,,verifie,gemma3:4b,2026-11-14T16:00:46
+5,region,identite,Paris,Paris,,,,,non_verifie,gemma3:4b,2026-11-14T16:00:46
+5,industry_sector,identite,transport aérien,transport aérien,,5918.0,5.0,,verifie,gemma3:4b,2026-11-14T16:00:46
+5,number_of_employees,effectifs,89109,89 109,salariés,6236.0,79.0,Nombre total de salariés tel que présenté dans l’état de durabilité (reporté en effectif) est rapproché du nombre moyen de salariés présenté dans les états financiers (reporté en équivalent temps plein) dans le tableau ci-dessous : 2024 Nombre total de salariés à la date de clôture (en effectif) 89 109,verifie,gemma3:4b,2026-11-14T16:03:35
+5,turnover,finances,31459,31 459,millions d’euros,6064.0,39.0,Revenu net total tel que reporté dans les états financiers (€ millions) 31 459,verifie,gemma3:4b,2026-11-14T16:06:53
+5,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-14T16:06:53
+5,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-14T16:06:53
+5,total_emissions_tCO2e,emissions,25736620,"25 736,62",kTonnes,6101.0,49.0,"Émissions d’Air France-KLM en 2024 kTonnes % TOTAL 25 736,62 100 %",approche,gemma3:4b,2026-11-14T16:10:23
+5,scope_1_emissions,emissions,25727000,25 727,kTonnes,,,Émissions de GES de scope 1 d'Air France-KLM sont les émissions directes de GES des actifs détenus ou contrôlés par le Groupe et ses filiales,non_verifie,gemma3:4b,2026-11-14T16:10:23
+5,scope_2_emissions,emissions,0.02,"0,02",%,5998.0,27.0,"les émissions de scope 2 représentent environ 0,02 %",verifie,gemma3:4b,2026-11-14T16:10:23
+5,scope_3_emissions,emissions,30,30,%,5998.0,27.0,les émissions de scope 3 représentent environ 30 % des émissions totales de GES,verifie,gemma3:4b,2026-11-14T16:10:23
+5,carbon_neutrality_target_year,objectifs,2050,2050,,6498.0,136.0,L’horizon 2050.,verifie,gemma3:4b,2026-11-14T16:30:32
+5,esg_goals,objectifs,2030 ; 2050,2030 ; 2050,,6018.0,31.0,"L’objectif de réduction des émissions de gaz à effet de serre d’Air France-KLM pour 2030, le considérant comme étant conforme à un scénario « bien en dessous de 2,0 °C ».",verifie,gemma3:4b,2026-11-14T16:30:32
+5,has_sustainability_policy,politique,oui,oui,,6196.0,69.0,Le système de management environnemental participe directement d’une inscription des activités de l’entreprise dans une logique de développement durable.,verifie,gemma3:4b,2026-11-14T16:35:40
+5,climate_risk_management,politique,"Air France-KLM a mené une évaluation des risques climatiques afin de mieux comprendre les risques associés au changement climatique et leur impact sur ses propres opérations. En 2024, cette évaluation a été mise à jour pour inclure la chaîne de valeur amont et aval de l’entreprise.","Air France-KLM a mené une évaluation des risques climatiques afin de mieux comprendre les risques associés au changement climatique et leur impact sur ses propres opérations. En 2024, cette évaluation a été mise à jour pour inclure la chaîne de valeur amont et aval de l’entreprise.",,6007.0,29.0,"En 2023, Air France-KLM a mené une évaluation des risques climatiques afin de mieux comprendre les risques associés au changement climatique et leur impact sur ses propres opérations. En 2024, cette évaluation a été mise à jour pour inclure la chaîne de valeur amont et aval de l’entreprise.",verifie,gemma3:4b,2026-11-14T16:35:40
+5,certifications,certifications,ISO 14001,ISO 14001,,6127.0,55.0,La norme ISO 14001 est une norme internationalement reconnue pour les systèmes de management environnemental (SME)…,verifie,gemma3:4b,2026-11-14T16:38:31
+47,company_name,identite,ACOME,ACOME,,10940.0,10.0,ACOME,verifie,gemma3:4b,2026-11-15T02:26:50
+47,siren,identite,9003338300017,9003338300017,,,,,invalide,gemma3:4b,2026-11-15T02:26:50
+47,siret,identite,3338300017,3 338300017,,,,,invalide,gemma3:4b,2026-11-15T02:26:50
+47,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-15T02:26:50
+47,country,identite,France,France,,10947.0,12.0,,verifie,gemma3:4b,2026-11-15T02:26:50
+47,region,identite,Paris,Paris,,,,,non_verifie,gemma3:4b,2026-11-15T02:26:50
+47,industry_sector,identite,équipement électronique,équipement électronique,,10947.0,12.0,à la 9e place pour le secteur équipement électronique,approche,gemma3:4b,2026-11-15T02:26:50
+47,number_of_employees,effectifs,1701,1 701,effectifs,11008.0,28.0,Effectif total Effectif moyen proratisé (CDI + CDD & intérim de surcroit) 2023 1 701,verifie,gemma3:4b,2026-11-15T02:29:01
+47,turnover,finances,0.14,"0,14",millions d'euros,10991.0,23.0,"Ratio consommation d’eau (m3) vs chiffre d’affaires 0,14",approche,gemma3:4b,2026-11-15T02:31:19
+47,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T02:31:19
+47,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T02:31:19
+47,total_emissions_tCO2e,emissions,24285,24 285,tonnes eq CO2,,,"Les indicateurs environnementaux sont suivis par les sites industriels. Néanmoins en 2023, suite à la réalisation du bilan carbone complet, seules les émissions de gaz à effet serre scope 3 du site de Romagny ont été publiées dans ce rapport.",invalide,gemma3:4b,2026-11-15T02:34:08
+47,scope_1_emissions,emissions,11447,11 447,tonnes eqCO2,11014.0,31.0,Quantité de Gaz à effet de serre scope 1 (émissions directes) en tonnes eqCO2 * données consolidées pour les sites industriels ACOME 2023 11 447,verifie,gemma3:4b,2026-11-15T02:34:08
+47,scope_2_emissions,emissions,12837,12 837,tonnes eqCO2,11014.0,31.0,"Quantité de Gaz à effet de serre scope 2, (émissions indirectes associées à l'énergie) en tonnes eqCO2 * données consolidées pour les sites industriels ACOME 2023 12 837",verifie,gemma3:4b,2026-11-15T02:34:08
+47,scope_3_emissions,emissions,152739,152 739,tonnes eq CO2,11014.0,31.0,évaluation sur l'ensemble des postes d'emission du scope 3 pour le site industriel de Mortain,verifie,gemma3:4b,2026-11-15T02:34:08
+47,carbon_neutrality_target_year,objectifs,2050,2050,,10917.0,4.0,ACOME s’engage à s’inscrire dans une trajectoire pour contribuer à la neutralité carbone mondiale en 2050.,verifie,gemma3:4b,2026-11-15T02:36:05
+47,esg_goals,objectifs,réduire les émissions carbone,réduire les émissions carbone,,10918.0,4.0,avoir des sites de production avec une trajectoire de réduction des émissions carbone,verifie,gemma3:4b,2026-11-15T02:36:05
+47,has_sustainability_policy,politique,oui,oui,,10915.0,4.0,La démarche RSE est ancrée dans l’identité et le savoir-faire d’ACOME,verifie,gemma3:4b,2026-11-15T02:38:30
+47,climate_risk_management,politique,Quatre priorités pour répondre aux risques identifiés et un programme transversal de transition environnementale et énergétique,Quatre priorités pour répondre aux risques identifiés et un programme transversal de transition environnementale et énergétique,,10915.0,4.0,Quatre priorités pour répondre aux risques identifiés et un programme transversal de transition environnementale et énergétique,verifie,gemma3:4b,2026-11-15T02:38:30
+47,certifications,certifications,ISO 14001,ISO 14001,,10943.0,11.0,norme ISO 14001,verifie,gemma3:4b,2026-11-15T02:40:02
+49,company_name,identite,Naval Group,Naval Group,,11232.0,4.0,Naval Group,verifie,gemma3:4b,2026-11-15T03:44:17
+49,siren,identite,900350238,900350238 RCS Paris,,11232.0,4.0,"Naval Group, un groupe international à la pointe de l’innovation",invalide,gemma3:4b,2026-11-15T03:44:17
+49,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T03:44:17
+49,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-15T03:44:17
+49,country,identite,France,France,,11232.0,4.0,France,verifie,gemma3:4b,2026-11-15T03:44:17
+49,region,identite,"Ollioules, Saint-Tropez, Toulon, Paris","Ollioules, Saint-Tropez, Toulon, Paris",,11233.0,4.0,"Ollioules, Systèmes, cybersécurité, Paris",verifie,gemma3:4b,2026-11-15T03:44:17
+49,industry_sector,identite,Marine,Marine,,11232.0,4.0,marines clientes,verifie,gemma3:4b,2026-11-15T03:44:17
+49,number_of_employees,effectifs,40000,40 000,collaborateurs,11232.0,4.0,"4,257 MD€ chiffre d’affaires 2023 16 325 collaborateurs* *Effectif annuel moyen équivalent temps plein (ETP)",verifie,gemma3:4b,2026-11-15T03:46:21
+49,turnover,finances,4257000,4 257 MD€,millions d'euros,11232.0,4.0,"4,257 MD€ chiffre d’affaires 2023",verifie,gemma3:4b,2026-11-15T03:48:27
+49,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T03:48:27
+49,ebitda,finances,18000,18 MD€,millions d'euros,11232.0,4.0,"14,4 MD€ 18 MD€ 50",approche,gemma3:4b,2026-11-15T03:48:27
+49,total_emissions_tCO2e,emissions,61000,61 000,tonnes de CO2e,11315.0,44.0,Ce chiffre intègre l’ensemble des catégories.,verifie,gemma3:4b,2026-11-15T03:50:43
+49,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T03:50:43
+49,scope_2_emissions,emissions,61000,61 000,tonnes de CO2e,11315.0,44.0,Ce chiffre intègre l’ensemble des catégories.,verifie,gemma3:4b,2026-11-15T03:50:43
+49,scope_3_emissions,emissions,31,31 %,%,11315.0,44.0,Déplacements domicile/travail 31 %,verifie,gemma3:4b,2026-11-15T03:50:43
+49,carbon_neutrality_target_year,objectifs,2050,2050,,11277.0,26.0,,verifie,gemma3:4b,2026-11-15T03:52:45
+49,esg_goals,objectifs,- 40 %,- 40 %,%,11277.0,26.0,réduire les émissions de CO2 par activité de transport d’au moins 40 % d’ici 2030,verifie,gemma3:4b,2026-11-15T03:52:45
+49,has_sustainability_policy,politique,oui,oui,,11238.0,6.0,Une stratégie RSE basée sur 4 piliers 16 chantiers RSE pilotés par des spécialistes des thématiques concernées Sponsorisés par des membres du Comité exécutif,verifie,gemma3:4b,2026-11-15T03:54:38
+49,climate_risk_management,politique,La gouvernance au service de la RSE,La gouvernance au service de la RSE,,11304.0,40.0,"Parmi les points forts de Naval Group, le Comité d’attribution a relevé l’intégration de la politique d’achats responsables à sa feuille de route RSE, les actions au profit de PME et de filières industrielles critiques pour consolider la base industrielle et technologique de défense ainsi que sa contribution au développement du territoire, en particulier grâce à l’implication forte du groupe dans le Cinav.",verifie,gemma3:4b,2026-11-15T03:54:38
+49,certifications,certifications,ISO 37001,ISO 37001,,11303.0,38.0,La certification ISO 37001 de Naval Group a été confirmée.,verifie,gemma3:4b,2026-11-15T03:56:01
+50,climate_risk_management,politique,contribuer aux enjeux planétaires et à la neutralité carbone à horizon 2040,contribuer aux enjeux planétaires et à la neutralité carbone à horizon 2040,,11326.0,5.0,Elle est d’ailleurs représentée par un axe à part entière de la politique de l’entreprise : « poursuivre nos actions concrètes en faveur du développement durable pour contribuer aux enjeux planétaires et à la neutralité carbone à horizon 2040.»,verifie,gemma3:4b,2026-11-15T04:27:28
+50,certifications,certifications,ISO 14001,ISO 14001,,11329.0,8.0,Déploiement du référentiel ISO 14001 au sein de la certification ISO 9001,verifie,gemma3:4b,2026-11-15T04:29:04
+51,company_name,identite,Covage,Covage,,11400.0,20.0,Covage,verifie,gemma3:4b,2026-11-15T04:38:55
+51,siren,identite,926373895,926373895 RCS Paris,,11400.0,20.0,Son positionnement en tant qu’acteur majeur du secteur des télécommunications oblige Covage à prendre en compte l’impact de son activité numérique tout au long de sa chaîne de valeur.,verifie,gemma3:4b,2026-11-15T04:38:55
+51,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T04:38:55
+51,vat_number,identite,FR92637389578,FR92637389578,,,,,non_verifie,gemma3:4b,2026-11-15T04:38:55
+51,country,identite,France,France,,11400.0,20.0,Son positionnement en tant qu’acteur majeur du secteur des télécommunications oblige Covage à prendre en compte l’impact de son activité numérique tout au long de sa chaîne de valeur.,verifie,gemma3:4b,2026-11-15T04:38:55
+51,region,identite,La Défense,La Défense,,11408.0,26.0,Tour Trinity,verifie,gemma3:4b,2026-11-15T04:38:55
+51,industry_sector,identite,télécommunications,télécommunications,,11400.0,20.0,Son positionnement en tant qu’acteur majeur du secteur des télécommunications oblige Covage à prendre en compte l’impact de son activité numérique tout au long de sa chaîne de valeur.,verifie,gemma3:4b,2026-11-15T04:38:55
+51,number_of_employees,effectifs,46,46,k,11420.0,33.0,"Covage comptait parmi ses collaborateurs 46 contrats d’apprentissages et 2 contrats de professionnalisation, soit 11% de l'effectif total.",verifie,gemma3:4b,2026-11-15T04:40:29
+51,turnover,finances,5000,5 Mds €,millions d'euros,11381.0,8.0,5 Mds €,verifie,gemma3:4b,2026-11-15T04:42:10
+51,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T04:42:10
+51,ebitda,finances,750,750 M€,millions d'euros,11381.0,8.0,750 M€,verifie,gemma3:4b,2026-11-15T04:42:10
+51,total_emissions_tCO2e,emissions,46773,46 773,TCO2éq,11405.0,24.0,46 773 TCO2 éq en 2023 Scope 1 Scope 2 Scope 3,verifie,gemma3:4b,2026-11-15T04:44:27
+51,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T04:44:27
+51,scope_2_emissions,emissions,10,10%,%,11390.0,13.0,de 10% sur le scope 3,invalide,gemma3:4b,2026-11-15T04:44:27
+51,scope_3_emissions,emissions,15,15%,%,11390.0,13.0,de 15 % sur les scopes 1 et 2,invalide,gemma3:4b,2026-11-15T04:44:27
+51,carbon_neutrality_target_year,objectifs,2030,2030/2050,,11390.0,13.0,alignée avec les accords de Paris et validée par la science,verifie,gemma3:4b,2026-11-15T04:46:32
+51,esg_goals,objectifs,"Sensibiliser 75% de nos collaborateurs aux enjeux RSE, aux achats et au numérique responsables","Sensibiliser 75% de nos collaborateurs aux enjeux RSE, aux achats et au numérique responsables",,11390.0,13.0,"Sensibiliser d’ici fin 2025 75% de nos collaborateurs aux enjeux RSE, aux achats et au numérique responsables",verifie,gemma3:4b,2026-11-15T04:46:32
+51,has_sustainability_policy,politique,oui,oui,,11390.0,13.0,"Dans le but de consolider et donner un aspect très opérationnel à sa stratégie RSE, le Groupe Altitude lui a attribué 10 ambitions.",verifie,gemma3:4b,2026-11-15T04:48:28
+51,climate_risk_management,politique,100%,100%,%,11390.0,13.0,Assurer notre résilience en cartographiant les risques climatiques et physiques de 100% de nos infrastructures d’ici fin 2025,verifie,gemma3:4b,2026-11-15T04:48:28
+51,certifications,certifications,HQE Exceptionnel ; BREEAM,HQE Exceptionnel ; BREEAM,,11408.0,26.0,,verifie,gemma3:4b,2026-11-15T04:50:00
+52,company_name,identite,Kepler Cheuvreux,Kepler Cheuvreux,,11512.0,28.0,Kepler Cheuvreux,verifie,gemma3:4b,2026-11-15T04:55:04
+4,certifications,certifications,Airport Carbon Accreditation (ACA) niveau 2,Airport Carbon Accreditation (ACA) niveau 2,,5877.0,4.0,L’Aéroport de Strasbourg a obtenu l’accréditation ACA niveau 2 en 2022,verifie,gemma3:4b,2026-11-14T15:14:46
+46,company_name,identite,Apivia Macif Mutuelle,Apivia Macif Mutuelle,,10897.0,21.0,Apivia Macif Mutuelle,verifie,gemma3:4b,2026-11-15T01:51:43
+46,siren,identite,779558501,779558501,,10897.0,21.0,7 381 100 €,verifie,gemma3:4b,2026-11-15T01:51:43
+46,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T01:51:43
+46,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-15T01:51:43
+46,country,identite,France,France,,,,France,non_verifie,gemma3:4b,2026-11-15T01:51:43
+46,region,identite,"17-21 place Etienne Pernet, 75015 Paris","17-21 place Etienne Pernet, 75015 Paris",,10897.0,21.0,"17-21 place Etienne Pernet, 75015 Paris",verifie,gemma3:4b,2026-11-15T01:51:43
+46,industry_sector,identite,banque,banque,,10897.0,21.0,code de la mutualité au fonds d’établissement,verifie,gemma3:4b,2026-11-15T01:51:43
+46,number_of_employees,effectifs,31,31%,%,10818.0,7.0,31% des effectifs se sont inscrits au programme,verifie,gemma3:4b,2026-11-15T01:53:48
+46,turnover,finances,88843,88 843,millions d'euros,,,"1 - Présentation d’Apivia Macif Mutuelle 1.1. UNE MUTUELLE ENGAGEE QUI CREE DE LA VALEUR SOCIETALE La protection sociale constitue un enjeu sociétal, économique, financier et politique majeur. Des millions de Françaises et de Français éprouvés par des crises économiques ou des accidents de la vie (deuil, perte d’emploi, invalidité ou incapacité, problème de santé, divorce, etc.) subissent de plein fouet des fluctuations de revenus fragilisant leur quotidien et leurs projets. En tant que mutuelle distribuant des contrats de complémentaire santé et de prévoyance, Apivia Macif Mutuelle a un impact concret sur la vie quotidienne de ses adhérents.",non_verifie,gemma3:4b,2026-11-15T01:56:45
+46,net_income,finances,40,40,millions d'euros,,,"A fin 2023, les indicateurs d’éligibilité sont les suivants, et en augmentation par rapport à 2022 : Part des investissements dans des activités écono- miques éligibles à la taxonomie 2022 2023",non_verifie,gemma3:4b,2026-11-15T01:56:45
+46,ebitda,finances,58,58,millions d'euros,,,"A fin 2023, les indicateurs d’éligibilité sont les suivants, et en augmentation par rapport à 2022 : Part des investissements dans des activités écono- miques éligibles à la taxonomie 2022 2023",non_verifie,gemma3:4b,2026-11-15T01:56:45
+46,total_emissions_tCO2e,emissions,14224140000,"14 224,14",millions de tonnes,10893.0,20.0,Total des émissions de CO2 (en TeqCO2) liées aux activités internes de l'entreprise (scopes 1; 2; 3),verifie,gemma3:4b,2026-11-15T02:00:16
+46,scope_1_emissions,emissions,20270,"20,27",ktonnes de CO2,10893.0,20.0,"Sources mobiles de combustion 138,65 20,27 118,38 174 NA NA",verifie,gemma3:4b,2026-11-15T02:00:16
+46,scope_2_emissions,emissions,14058990000,"14 058,99",millions de tonnes,10893.0,20.0,"Total des émissions de CO2 (en TeqCO2) liées aux activités internes de l'entreprise (scopes 1; 2; 3) 14 058,99",invalide,gemma3:4b,2026-11-15T02:00:16
+46,scope_3_emissions,emissions,13998120000,"13 998,12",millions de tonnes,10894.0,21.0,"Scope 3 - Emissions indirectes liées à la consommation d’électricité/gaz/fioul en amont 13 998,12",approche,gemma3:4b,2026-11-15T02:00:16
+46,carbon_neutrality_target_year,objectifs,,,année,,,,absent,gemma3:4b,2026-11-15T02:02:23
+46,esg_goals,objectifs,réduire de 30 % sa consommation d’énergie d’ici 2025 (VS 2016) et des émissions de gaz à effet de serre associées,réduire de 30 % sa consommation d’énergie d’ici 2025 (VS 2016) et des émissions de gaz à effet de serre associées,%,10867.0,14.0,réduire de 30 % sa consommation d’énergie d’ici 2025 (VS 2016) et des émissions de gaz à effet de serre associées,verifie,gemma3:4b,2026-11-15T02:02:23
+46,has_sustainability_policy,politique,oui,oui,,10800.0,3.0,"Dans le cadre de la préparation du futur plan stratégique Macif 2024-2026, les travaux préparatoires, portés par une forte impulsion tant politique qu’opérationnelle, ont identifié les enjeux RSE comme centraux.",verifie,gemma3:4b,2026-11-15T02:04:34
+46,climate_risk_management,politique,Impacts environnementaux (notamment climatiques) négatifs et controverses provenant de la mutuelle,Impacts environnementaux (notamment climatiques) négatifs et controverses provenant de la mutuelle,,10804.0,5.0,Risques environnementaux Impacts environnementaux (notamment climatiques) négatifs et controverses provenant de la mutuelle,verifie,gemma3:4b,2026-11-15T02:04:34
+46,certifications,certifications,,,,,,,absent,gemma3:4b,2026-11-15T02:05:41
+48,company_name,identite,CASDEN Banque Populaire,CASDEN Banque Populaire,,11127.0,22.0,,verifie,gemma3:4b,2026-11-15T03:09:55
+48,siren,identite,923149193,923149193,,,,,invalide,gemma3:4b,2026-11-15T03:09:55
+48,siret,identite,12345678901011,12345678901011,,,,,invalide,gemma3:4b,2026-11-15T03:09:55
+48,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-15T03:09:55
+48,country,identite,France,France,,,,,non_verifie,gemma3:4b,2026-11-15T03:09:55
+48,region,identite,Champs-sur-Marne,Champs-sur-Marne,,11127.0,22.0,,verifie,gemma3:4b,2026-11-15T03:09:55
+48,industry_sector,identite,Banque,Banque,,11127.0,22.0,,verifie,gemma3:4b,2026-11-15T03:09:55
+48,number_of_employees,effectifs,594,594,collaborateurs,11218.0,41.0,Notre capital humain 594 collaborateurs au siège et en Délégations,verifie,gemma3:4b,2026-11-15T03:11:50
+48,turnover,finances,10884,10 884,millions d'euros,11155.0,27.0,Encours Dont éligibles Dont alignés Dont éligibles Dont alignés GAR-Actifs couverts par le numérateur et le dénominateur: actifs soumis à analyse d'éligibilité et d'alignement 10 884,verifie,gemma3:4b,2026-11-15T03:14:18
+48,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T03:14:18
+48,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T03:14:18
+48,total_emissions_tCO2e,emissions,3546,3 546,tonnes eq CO2,11123.0,21.0,3 546 teq CO2,verifie,gemma3:4b,2026-11-15T03:16:39
+48,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T03:16:39
+48,scope_2_emissions,emissions,154162,130,tonnes eq CO2,11126.0,21.0,130 tonnes EQ CO2,corrige,gemma3:4b,2026-11-15T03:16:39
+48,scope_3_emissions,emissions,1472,1 453,tonnes eq CO2,11126.0,21.0,1 453 tonnes EQ CO2,corrige,gemma3:4b,2026-11-15T03:16:39
+48,carbon_neutrality_target_year,objectifs,2050,2050,millions d'euros,11045.0,4.0,Il veut accompagner tous ses clients dans leur transition environnementale et accélérer la réduction de son empreinte carbone propre,verifie,gemma3:4b,2026-11-15T03:18:46
+48,esg_goals,objectifs,35,35,kilos,11133.0,23.0,"Elle soutient son programme « Abeilles, sentinelles de l’environnement » qui vise à sensibiliser à la préservation de la vie des abeilles et à leur protection. En 2023, les abeilles ont produit 35 kilos de miel",approche,gemma3:4b,2026-11-15T03:18:46
+48,has_sustainability_policy,politique,oui,oui,,11048.0,5.0,LA CASDEN BANQUE POPULAIRE S’EST DOTÉE D’UNE STRATÉGIE COOPÉRATIVE ET RSE PROPRE,verifie,gemma3:4b,2026-11-15T03:21:07
+58,siren,identite,900386365,900 386 365 RCS Paris,,,,900 386 365 RCS Paris,invalide,gemma3:4b,2026-11-15T08:09:00
+58,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T08:09:00
+58,vat_number,identite,FR12345678901,FR12345678901,,,,FR12345678901,non_verifie,gemma3:4b,2026-11-15T08:09:00
+58,country,identite,France,France,,13106.0,72.0,France,verifie,gemma3:4b,2026-11-15T08:09:00
+58,region,identite,Paris,Paris,,13106.0,72.0,Paris,verifie,gemma3:4b,2026-11-15T08:09:00
+58,industry_sector,identite,logement,logement,,12902.0,5.0,logement,verifie,gemma3:4b,2026-11-15T08:09:00
+58,number_of_employees,effectifs,,,nombre,,,,absent,gemma3:4b,2026-11-15T08:10:35
+58,turnover,finances,642,"642,5",millions d'euros,13116.0,74.0,"Chiffre d’affaires Le chiffre d’affaires pour l’exercice 2023 est de 642,5 millions d’euros.",verifie,gemma3:4b,2026-11-15T08:13:00
+58,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T08:13:00
+58,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T08:13:00
+58,total_emissions_tCO2e,emissions,21,21,kg CO2/m2,,,Notre objectif est de réduire de plus de 30% nos émissions de gaz à effet de serre d’ici à 2030 en accélérant la décarbonation de nos activités pour atteindre 15 kg CO2/m2/an en moyenne dans notre patrimoine.,non_verifie,gemma3:4b,2026-11-15T08:15:52
+58,scope_1_emissions,emissions,23,23,kg CO2/m2,12956.0,25.0,Notre objectif est de réduire de plus de 30% nos émissions de gaz à effet de serre d’ici à 2030 en accélérant la décarbonation de nos activités pour atteindre 15 kg CO2/m2/an en moyenne dans notre patrimoine.,verifie,gemma3:4b,2026-11-15T08:15:52
+58,scope_2_emissions,emissions,21,21,kg CO2/m2,,,Notre objectif est de réduire de plus de 30% nos émissions de gaz à effet de serre d’ici à 2030 en accélérant la décarbonation de nos activités pour atteindre 15 kg CO2/m2/an en moyenne dans notre patrimoine.,non_verifie,gemma3:4b,2026-11-15T08:15:52
+58,scope_3_emissions,emissions,2.5,2.5%,%,13095.0,68.0,"En 2021, les postes d’émissions indirectes et directes en lien avec les activités de transport représentaient 2,5% du bilan carbone de CDC Habitat et de la Sainte-Barbe.",verifie,gemma3:4b,2026-11-15T08:15:52
+58,carbon_neutrality_target_year,objectifs,2030,2030,,12956.0,25.0,atteindre 15 kg CO2/m2/an en moyenne dans notre patrimoine.,verifie,gemma3:4b,2026-11-15T08:17:51
+58,esg_goals,objectifs,réduire de plus de 30% nos émissions de gaz à effet de serre d’ici à 2030,réduire de plus de 30% nos émissions de gaz à effet de serre d’ici à 2030,%,12956.0,25.0,réduire de plus de 30% nos émissions de gaz à effet de serre d’ici à 2030,verifie,gemma3:4b,2026-11-15T08:17:51
+58,has_sustainability_policy,politique,oui,oui,,13093.0,68.0,CDC Habitat met en œuvre une stratégie de réduction des émissions de gaz à effet de serre de ses activités de construction et d’exploitation.,verifie,gemma3:4b,2026-11-15T08:20:00
+58,climate_risk_management,politique,"Pour atténuer ce risque lié au changement climatique, CDC Habitat social met en œuvre une stratégie d’adaptation de son parc de logements aux aléas climatiques.","Pour atténuer ce risque lié au changement climatique, CDC Habitat social met en œuvre une stratégie d’adaptation de son parc de logements aux aléas climatiques.",,13148.0,88.0,"Pour atténuer ce risque lié au changement climatique, CDC Habitat social met en œuvre une stratégie d’adaptation de son parc de logements aux aléas climatiques.",verifie,gemma3:4b,2026-11-15T08:20:00
+58,certifications,certifications,EcoJardin,EcoJardin,,12987.0,34.0,trois résidences du Groupe en Île-de-France ont obtenu le label « EcoJardin »,verifie,gemma3:4b,2026-11-15T08:21:27
+59,company_name,identite,Matmut,Matmut,,13443.0,143.0,Matmut – Mutuelle assurance des travailleurs mutualistes,verifie,gemma3:4b,2026-11-15T08:44:21
+59,siren,identite,487597510,487 597 510,,13443.0,143.0,487 597 510 RCS Rouen,verifie,gemma3:4b,2026-11-15T08:44:21
+59,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T08:44:21
+59,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-15T08:44:21
+59,country,identite,France,France,,13443.0,143.0,Entreprise régie par le Code des assurances,verifie,gemma3:4b,2026-11-15T08:44:21
+59,region,identite,Rouen,Rouen,,13443.0,143.0,"66, rue de Sotteville 76100 Rouen",verifie,gemma3:4b,2026-11-15T08:44:21
+59,industry_sector,identite,assurance,assurance,,13443.0,143.0,Société d’assurance mutuelle à cotisations variables,verifie,gemma3:4b,2026-11-15T08:44:21
+59,number_of_employees,effectifs,6529,6 573,collaborateurs,13309.0,69.0,Nombre de collaborateurs Groupe Matmut* 6 573 6 529 6 486 + 44,corrige,gemma3:4b,2026-11-15T08:45:54
+59,turnover,finances,46884,46 884,millions d'euros,13198.0,21.0,46 884,verifie,gemma3:4b,2026-11-15T08:48:05
+59,net_income,finances,44057,44 057,millions d'euros,13198.0,21.0,44 057,verifie,gemma3:4b,2026-11-15T08:48:05
+59,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T08:48:05
+59,total_emissions_tCO2e,emissions,631,750,TCO2,13414.0,128.0,750 631 TCO2 659 465 TCO2,corrige,gemma3:4b,2026-11-15T08:50:28
+59,scope_1_emissions,emissions,3349,3 349,TCO2,13414.0,128.0,3 349 TCO2,verifie,gemma3:4b,2026-11-15T08:50:28
+59,scope_2_emissions,emissions,682,682,TCO2,13414.0,128.0,682 TCO2,verifie,gemma3:4b,2026-11-15T08:50:28
+59,scope_3_emissions,emissions,746600,746 600,TCO2,13414.0,128.0,746 600 TCO2,verifie,gemma3:4b,2026-11-15T08:50:28
+59,carbon_neutrality_target_year,objectifs,2050,2050,,13169.0,8.0,… dans une logique de réduction de son empreinte carbone d’ici à 2050.,verifie,gemma3:4b,2026-11-15T08:52:35
+59,esg_goals,objectifs,tendre vers zéro gaz à effet de serre,tendre vers zéro gaz à effet de serre,,13169.0,8.0,… tendre vers le zéro déchet ou encore encourager les mobilités douces.,verifie,gemma3:4b,2026-11-15T08:52:35
+59,has_sustainability_policy,politique,oui,oui,,13385.0,114.0,"En 2021, la Matmut a adhéré à la Net-zero insurance alliance (NZIA) et signé les principes pour une assurance responsable, une initiative du Programme des Nations unies pour l’environnement.",verifie,gemma3:4b,2026-11-15T08:54:48
+59,climate_risk_management,politique,des actions de prévention des risques climatiques en lien avec sa politique de réassurance ; une prise en compte des évolutions liées au changement climatique dans les offres d’assurance ; l’assurance des équipements de développement durable ; l’assurance des véhicules à motorisation hybride et électrique ; l’assurance des véhicules parcourant moins de 7 000 km par an,des actions de prévention des risques climatiques en lien avec sa politique de réassurance ; une prise en compte des évolutions liées au changement climatique dans les offres d’assurance ; l’assurance des équipements de développement durable ; l’assurance des véhicules à motorisation hybride et électrique ; l’assurance des véhicules parcourant moins de 7 000 km par an,,13385.0,114.0,des actions de prévention des risques climatiques en lien avec sa politique de réassurance ; une prise en compte des évolutions liées au changement climatique dans les offres d’assurance ; l’assurance des équipements de développement durable ; l’assurance des véhicules à motorisation hybride et électrique ; l’assurance des véhicules parcourant moins de 7 000 km par an,verifie,gemma3:4b,2026-11-15T08:54:48
+54,company_name,identite,MAAF Assurances SA,MAAF Assurances SA,,11818.0,5.0,"MAAF Assurances SA, filiale de Covéa Coopérations",verifie,gemma3:4b,2026-11-15T05:56:28
+54,siren,identite,312379186,312379186,,,,,invalide,gemma3:4b,2026-11-15T05:56:28
+54,siret,identite,31237918600014,31237918600014,,,,,invalide,gemma3:4b,2026-11-15T05:56:28
+54,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-15T05:56:28
+54,country,identite,France,France,,11817.0,4.0,"Covéa Coopérations, société de réassurance de droit français",verifie,gemma3:4b,2026-11-15T05:56:28
+54,region,identite,Paris,Paris,,11817.0,4.0,Covéa est un groupe d’assurance mutualiste engagé qui gère des relations financières fortes et durables avec ses entreprises affiliées.,verifie,gemma3:4b,2026-11-15T05:56:28
+54,industry_sector,identite,assurance,assurance,,11818.0,5.0,"MAAF Assurances SA, filiale de Covéa Coopérations, est une société d’assurance sans intermédiaire",verifie,gemma3:4b,2026-11-15T05:56:28
+54,number_of_employees,effectifs,89,89%,%,11875.0,24.0,89 % des collaborateurs Covéa ont réalisé l’un des modules de formation réglementaire de mise à jour « LCB-FT Entretien des connaissances » en fonction de leur exposition au risque,verifie,gemma3:4b,2026-11-15T05:58:22
+54,turnover,finances,,N/A,millions d’euros,,,N/A,invalide,gemma3:4b,2026-11-15T06:00:26
+54,net_income,finances,,N/A,millions d’euros,,,N/A,invalide,gemma3:4b,2026-11-15T06:00:26
+54,ebitda,finances,,N/A,millions d’euros,,,N/A,invalide,gemma3:4b,2026-11-15T06:00:26
+54,total_emissions_tCO2e,emissions,7790,"7,79",ktonnes de CO2,11947.0,51.0,"D’ÉMISSIONS DE GAZ À EFFET DE SERRE liées à l’énergie/m2 sur le périmètre MAAF Assurances SA (7,79 kgeqCO2/m2 en 2022 soit une baisse de 37,0 %)",verifie,gemma3:4b,2026-11-15T06:02:54
+54,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T06:02:54
+54,scope_2_emissions,emissions,4910,"4,91",ktonnes de CO2,11947.0,51.0,"INDICATEUR CLÉ CONSOMMATION D’ÉNERGIE 4,91 kgeqCO2/m2",verifie,gemma3:4b,2026-11-15T06:02:54
+54,scope_3_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T06:02:54
+54,carbon_neutrality_target_year,objectifs,,,% par an,,,,absent,gemma3:4b,2026-11-15T06:04:56
+54,esg_goals,objectifs,réduction annuel des émissions directes du Groupe de 3 % jusqu’en 2024,réduction annuel des émissions directes du Groupe de 3 % jusqu’en 2024,%,11841.0,15.0,Une « trajectoire bas carbone » a été définie en 2019 selon la méthodologie Science-Based Targets et constitue le fil directeur du Groupe en matière de transition. Elle fixe un objectif de réduction annuel des émissions directes du Groupe de 3 % jusqu’en 2024.,verifie,gemma3:4b,2026-11-15T06:04:56
+54,has_sustainability_policy,politique,oui,oui,,11826.0,7.0,"Élaborée en 2020, notre stratégie d’engagement sociétal s’intitule « Notre impact sociétal » (NIS).",verifie,gemma3:4b,2026-11-15T06:07:00
+54,climate_risk_management,politique,MAAF s’inscrivant dans la trajectoire bas carbone du Groupe.,MAAF s’inscrivant dans la trajectoire bas carbone du Groupe.,,11827.0,8.0,"réduire son empreinte environnementale, en s’inscrivant dans la trajectoire bas carbone du Groupe.",verifie,gemma3:4b,2026-11-15T06:07:00
+54,certifications,certifications,ISO 14289-1,ISO 14289-1,,12032.0,72.0,La version numérique de ce document est conforme aux normes d’accessibilité PDF/UA (ISO 14289-1),verifie,gemma3:4b,2026-11-15T06:08:43
+56,company_name,identite,Crédit Agricole Atlantique Vendée,Crédit Agricole Atlantique Vendée,,12283.0,10.0,Le Crédit Agricole Atlantique Vendée,verifie,gemma3:4b,2026-11-15T06:53:24
+56,siren,identite,9205706390016,9205706390016,,12283.0,10.0,Crédit Agricole Atlantique Vendée,invalide,gemma3:4b,2026-11-15T06:53:24
+56,siret,identite,9205706390016,9205706390016,,12283.0,10.0,Crédit Agricole Atlantique Vendée,invalide,gemma3:4b,2026-11-15T06:53:24
+56,vat_number,identite,FR12345678901,FR12345678901,,12295.0,12.0,FR,verifie,gemma3:4b,2026-11-15T06:53:24
+56,country,identite,France,France,,12283.0,10.0,LoireAtlantique et la Vendée,verifie,gemma3:4b,2026-11-15T06:53:24
+56,region,identite,Nantes,Nantes,,12396.0,30.0,siège social à Nantes,approche,gemma3:4b,2026-11-15T06:53:24
+56,industry_sector,identite,banque,banque,,,,banque…,non_verifie,gemma3:4b,2026-11-15T06:53:24
+56,number_of_employees,effectifs,435,435,personnes,12324.0,17.0,"Au 31 décembre 2023, 435 personnes ont ainsi réalisé la Fresque du climat au sein de la Caisse régionale",verifie,gemma3:4b,2026-11-15T06:55:15
+56,turnover,finances,433,"432,8 millions d’euros",millions d’euros,12276.0,7.0,"PNB : 432,8 millions d’euros",verifie,gemma3:4b,2026-11-15T06:57:32
+56,net_income,finances,86.4,"86,4 millions d’euros",millions d’euros,12276.0,7.0,"Résultat net consolidé : 86,4 millions d’euros",verifie,gemma3:4b,2026-11-15T06:57:32
+56,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T06:57:32
+56,total_emissions_tCO2e,emissions,14434,14 434,téq. CO2,12391.0,29.0,Elles atteignent 14 434téq. CO2 en 2021,verifie,gemma3:4b,2026-11-15T07:00:15
+56,scope_1_emissions,emissions,1628,1628,tonnes,12393.0,30.0,Consommations en (Mhw) Tonnes éq CO2 /an 2023 2022 2021 2023 2022 2021 Gaz 1628,verifie,gemma3:4b,2026-11-15T07:00:15
+56,scope_2_emissions,emissions,789,991,tonnes,12393.0,30.0,991,corrige,gemma3:4b,2026-11-15T07:00:15
+56,scope_3_emissions,emissions,,nc,nc nc nc nc,12389.0,29.0,nc,invalide,gemma3:4b,2026-11-15T07:00:15
+56,carbon_neutrality_target_year,objectifs,2050,2050,,12296.0,12.0,neutralité carbone 2050,verifie,gemma3:4b,2026-11-15T07:02:25
+56,esg_goals,objectifs,triplement des financements annuels en France en énergies renouvelables entre 2020 et 2030,triplement des financements annuels en France en énergies renouvelables entre 2020 et 2030,,12549.0,66.0,triplement des financements annuels en France par Crédit Agricole Transitions & Énergies sur les énergies renouvelables entre 2020 et 2030,verifie,gemma3:4b,2026-11-15T07:02:25
+56,has_sustainability_policy,politique,oui,oui,,12289.0,11.0,"La Caisse régionale a repensé sa stratégie de Responsabilité Sociétale des Entreprises. Le Conseil d’administration a validé une nouvelle stratégie RSE le 25 mars 2022 comprenant 19 engagements, qui dictent désormais sa ligne de conduite à long terme, et sur lesquels elle rendra compte régulièrement.",verifie,gemma3:4b,2026-11-15T07:04:41
+56,climate_risk_management,politique,L’identification et l’évaluation des risques physiques ont été réalisées sur la base de la méthodologie utilisée pour le reporting réglementaire Pilier 3 ESG. Cette méthodologie vise à identifier les aléas de risques auxquels les bâtiments sont exposés et évaluer les risques sur la base d’un scénario à 2050.,L’identification et l’évaluation des risques physiques ont été réalisées sur la base de la méthodologie utilisée pour le reporting réglementaire Pilier 3 ESG. Cette méthodologie vise à identifier les aléas de risques auxquels les bâtiments sont exposés et évaluer les risques sur la base d’un scénario à 2050.,,12500.0,54.0,L’identification et l’évaluation des risques physiques ont été réalisées sur la base de la méthodologie utilisée pour le reporting réglementaire Pilier 3 ESG. Cette méthodologie vise à identifier les aléas de risques auxquels les bâtiments sont exposés et évaluer les risques sur la base d’un scénario à 2050.,verifie,gemma3:4b,2026-11-15T07:04:41
+53,total_emissions_tCO2e,emissions,16010,"16,01",ktonnes de CO2,11732.0,49.0,"16,01 kgeqCO2/m2 en 2022 soit une baisse de 8,3 %",verifie,gemma3:4b,2026-11-15T05:34:28
+53,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T05:34:28
+53,scope_2_emissions,emissions,14680,"14,68",ktonnes de CO2,11732.0,49.0,"14,68 kgeqCO2/m2",verifie,gemma3:4b,2026-11-15T05:34:28
+53,scope_3_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T05:34:28
+53,carbon_neutrality_target_year,objectifs,2024,2024,ans,11621.0,15.0,Elle fixe un objectif de réduction annuel des émissions directes du Groupe de 3 % jusqu’en 2024.,verifie,gemma3:4b,2026-11-15T05:36:34
+53,esg_goals,objectifs,réduction de 3 %,réduction de 3 %,des émissions directes,11621.0,15.0,Elle fixe un objectif de réduction annuel des émissions directes du Groupe de 3 % jusqu’en 2024.,verifie,gemma3:4b,2026-11-15T05:36:34
+53,has_sustainability_policy,politique,oui,oui,,11605.0,7.0,"Notre ambition 2.1 Notre impact sociétal : la stratégie RSE de Covéa Assureur de premier plan, dans la continuité de son métier qui est de protéger, Covéa se veut acteur de la transition sociétale et environnementale et cherche à construire un modèle de croissance durable, qui bénéficie à ses clients, à ses collaborateurs et, au-delà, à la société au sens large.",verifie,gemma3:4b,2026-11-15T05:38:59
+53,climate_risk_management,politique,"Nous œuvrons pour l’environnement, en diminuant nos émissions de gaz à effet de serre dans le cadre de la trajectoire bas carbone du groupe Covéa.","Nous œuvrons pour l’environnement, en diminuant nos émissions de gaz à effet de serre dans le cadre de la trajectoire bas carbone du groupe Covéa.",,11608.0,8.0,"Nous œuvrons pour l’environnement, en diminuant nos émissions de gaz à effet de serre dans le cadre de la trajectoire bas carbone du groupe Covéa.",verifie,gemma3:4b,2026-11-15T05:38:59
+53,certifications,certifications,"BREEAM In-Use, H&E","BREEAM In-Use, H&E",,11736.0,50.0,deux certifications ont été obtenues. L’immeuble d’Uzès à Paris a obtenu la certification BREEAM In-Use. L’immeuble Breteuil à Paris (résidentiel) a obtenu la certification H&E.,verifie,gemma3:4b,2026-11-15T05:40:34
+55,company_name,identite,GMF Assurances,GMF Assurances,,12037.0,4.0,GMF Assurances,verifie,gemma3:4b,2026-11-15T06:24:55
+55,siren,identite,,,,,,,absent,gemma3:4b,2026-11-15T06:24:55
+55,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T06:24:55
+55,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-15T06:24:55
+55,country,identite,France,France,,12091.0,22.0,"conformément aux dispositions de la loi Sapin 2, Covéa déploie un programme de prévention et de détection de la corruption qui repose notamment sur : ຏune cartographie des risques d’exposition aux faits de corruption ;",approche,gemma3:4b,2026-11-15T06:24:55
+55,region,identite,non spécifié,non spécifié,,,,,non_verifie,gemma3:4b,2026-11-15T06:24:55
+55,industry_sector,identite,assurance,assurance,,12037.0,4.0,Covéa est un groupe d’assurance mutualiste,verifie,gemma3:4b,2026-11-15T06:24:55
+55,number_of_employees,effectifs,89,89%,%,12095.0,23.0,89 % des collaborateurs Covéa ont réalisé l’un des modules de formation réglementaire de mise à jour « LCB-FT Entretien des connaissances »,verifie,gemma3:4b,2026-11-15T06:26:31
+55,turnover,finances,3,3 3%,millions d’euros,12207.0,58.0,Sur la base du chiffre d’affaires,verifie,gemma3:4b,2026-11-15T06:28:37
+55,net_income,finances,97.4,"97,4",millions d’euros,12215.0,60.0,Sur la base du chiffre d’affaires,verifie,gemma3:4b,2026-11-15T06:28:37
+55,ebitda,finances,126,"126,4",millions d’euros,12215.0,60.0,Sur la base des dépenses d’investissement,verifie,gemma3:4b,2026-11-15T06:28:37
+55,total_emissions_tCO2e,emissions,7.53,"7,53",kgeqCO2/m2,12178.0,51.0,"7,53 kgeqCO2/m2 D’É M ISSIONS DE GAZ À EFFET DE SERRE liées à l’énergie/m2 sur le périmètre GMF Assurances",verifie,gemma3:4b,2026-11-15T06:31:13
+55,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T06:31:13
+55,scope_2_emissions,emissions,7.53,"7,53",kgeqCO2/m2,12178.0,51.0,"7,53 kgeqCO2/m2 D’É M ISSIONS DE GAZ À EFFET DE SERRE liées à l’énergie/m2 sur le périmètre GMF Assurances",verifie,gemma3:4b,2026-11-15T06:31:13
+55,scope_3_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T06:31:13
+55,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-15T06:33:18
+55,esg_goals,objectifs,REDUIRE LES ÉMISSIONS DIRECTES DU GROUPE DE 3 % PAR AN,REDUIRE LES ÉMISSIONS DIRECTES DU GROUPE DE 3 % PAR AN,par an,12065.0,15.0,RÉDUIRE LES ÉMISSIONS DIRECTES DU GROUPE DE 3 % PAR AN (périmètre d’exploitation UES),verifie,gemma3:4b,2026-11-15T06:33:18
+55,has_sustainability_policy,politique,oui,oui,,12045.0,7.0,"Élaborée en 2020, notre stratégie d’engagement sociétal s’intitule « Notre impact sociétal » (NIS).",verifie,gemma3:4b,2026-11-15T06:35:38
+55,climate_risk_management,politique,"Elle fait partie intégrante du métier d’assureur. L’ÉGALITÉ DES CHANCES Covéa veut promouvoir une société plus inclusive, en menant des actions en faveur de la parité et de l’employabilité, en luttant contre toute forme de discrimination.","Elle fait partie intégrante du métier d’assureur. L’ÉGALITÉ DES CHANCES Covéa veut promouvoir une société plus inclusive, en menant des actions en faveur de la parité et de l’employabilité, en luttant contre toute forme de discrimination.",,12046.0,7.0,"L’ENVIRONNEMENT Covéa contribue à accélérer la transition vers un modèle de société plus durable, en réduisant son empreinte environnementale, en favorisant l’investissement responsable et en sensibilisant ses clients et sociétaires.",verifie,gemma3:4b,2026-11-15T06:35:38
+55,certifications,certifications,Service France Garanti,Service France Garanti,,12165.0,47.0,GMF CERTIFIÉE SERVICE FRANCE GARANTI PAR L’AFNOR,verifie,gemma3:4b,2026-11-15T06:37:14
+56,certifications,certifications,ISO 9001; Happy Trainees,ISO 9001; Happy Trainees,,,,,non_verifie,gemma3:4b,2026-11-15T07:06:17
+57,company_name,identite,VusionGroup,VusionGroup,,12598.0,3.0,"Notre raison d’être commune VusionGroup invente les technologies de demain pourcunccommerce humain, durable et positif.",verifie,gemma3:4b,2026-11-15T07:30:35
+57,siren,identite,999999999,999 999 999 RCS Ville,,12598.0,3.0,"Notre raison d’être commune VusionGroup invente les technologies de demain pourcunccommerce humain, durable et positif.",invalide,gemma3:4b,2026-11-15T07:30:35
+57,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T07:30:35
+57,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-15T07:30:35
+57,country,identite,France,France,,12598.0,3.0,Le commerce est le premier employeur du secteur privé – 15c % des emplois – et le premier secteur économique au monde (~c20c% du PIB(4) mondial).,verifie,gemma3:4b,2026-11-15T07:30:35
+57,region,identite,Ville,Ville,,12598.0,3.0,Le commerce est le premier employeur du secteur privé – 15c % des emplois – et le premier secteur économique au monde (~c20c% du PIB(4) mondial).,verifie,gemma3:4b,2026-11-15T07:30:35
+57,industry_sector,identite,commerce,commerce,,12598.0,3.0,Le commerce est le premier employeur du secteur privé – 15c % des emplois – et le premier secteur économique au monde (~c20c% du PIB(4) mondial).,verifie,gemma3:4b,2026-11-15T07:30:35
+57,number_of_employees,effectifs,847,847,collaborateurs,12807.0,63.0,"Fin 2023, le Groupe comptait 847 collaborateurs dans le monde",approche,gemma3:4b,2026-11-15T07:32:55
+57,turnover,finances,92,92 9 millions d’euros,millions d’euros,,,Le dénominateur de l’indicateur relatif au chiffre d’affaires est basé sur le chiffre d’affaires consolidé.,non_verifie,gemma3:4b,2026-11-15T07:35:15
+57,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T07:35:15
+57,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T07:35:15
+57,total_emissions_tCO2e,emissions,136965,136 965,tonnes,12690.0,29.0,136c965,verifie,gemma3:4b,2026-11-15T07:37:37
+57,scope_1_emissions,emissions,645,645,tonnes,12742.0,45.0,645 tonnes de Eq. CO2,verifie,gemma3:4b,2026-11-15T07:37:37
+57,scope_2_emissions,emissions,449,449,tonnes,12742.0,45.0,449 tonnes de Eq. CO2,verifie,gemma3:4b,2026-11-15T07:37:37
+57,scope_3_emissions,emissions,135871,135 871,tonnes,,,135c871 tonnes de Eq. CO2,non_verifie,gemma3:4b,2026-11-15T07:37:37
+57,carbon_neutrality_target_year,objectifs,2030,2030,,12595.0,2.0,"en conformité avec les Accords de Paris, dans le cadre méthodologique international de référence SBTi.",verifie,gemma3:4b,2026-11-15T07:39:46
+57,esg_goals,objectifs,réduction de notre intensité carbone,réduction de notre intensité carbone,,12607.0,5.0,"notamment. En 2023, nous avons signé la lettre d’engagement de SBTi et avons commencé à élaborer le plan de réduction de notre empreinte carbone.",verifie,gemma3:4b,2026-11-15T07:39:46
+57,has_sustainability_policy,politique,oui,oui,,12820.0,67.0,"intégrer les considérations climatiques dans la politique de gestion des risques (risques de réputation, de transition ou physiques)",verifie,gemma3:4b,2026-11-15T07:42:10
+57,climate_risk_management,politique,"Une analyse des risques climatiques, doublée d’une analyse des catastrophes naturelles a été menée début 2024 de manière à comprendre l’exposition du groupe et identifier les actions de gestion du risque; Moyenterme Financier • Dans le cadre de la transition vers une économie plus durable, un des défis significatifs est lié à de nouvelles réglementations potentielles, imposant un système de tarification du carbone mondial ou régional, lequel entraînerait des répercussions financières directes pour toutes les entreprises.","Une analyse des risques climatiques, doublée d’une analyse des catastrophes naturelles a été menée début 2024 de manière à comprendre l’exposition du groupe et identifier les actions de gestion du risque; Moyenterme Financier • Dans le cadre de la transition vers une économie plus durable, un des défis significatifs est lié à de nouvelles réglementations potentielles, imposant un système de tarification du carbone mondial ou régional, lequel entraînerait des répercussions financières directes pour toutes les entreprises.",,12727.0,41.0,"Une analyse des risques climatiques, doublée d’une analyse des catastrophes naturelles a été menée début 2024 de manière à comprendre l’exposition du groupe et identifier les actions de gestion du risque;",verifie,gemma3:4b,2026-11-15T07:42:10
+57,certifications,certifications,ISO 14001 ; ISO 9001 ; ISO 45001 ; TAPA FSR ; R2 ; e-Stewards ; EcoVadis Platinum,ISO 14001 ; ISO 9001 ; ISO 45001 ; TAPA FSR ; R2 ; e-Stewards ; EcoVadis Platinum,,12712.0,37.0,"De plus, les sites Ingram Micro Lifecycle se concentrent sur la mise hors service des biens électroniques de manière à assurer la sécurité des données, la conformité aux règlements et la responsabilité environnementale et sociale par le biais de R2, e-Stewards et d’autres certifications.",verifie,gemma3:4b,2026-11-15T07:43:57
+58,company_name,identite,CDC Habitat,CDC Habitat,,12902.0,5.0,CDC Habitat,verifie,gemma3:4b,2026-11-15T08:09:00
+61,climate_risk_management,politique,"Garantir la maîtrise de l’empreinte carbone de notre fonctionnement Nous sommes conscients qu’il est essentiel d’intégrer la question du changement climatique dans notre gouvernance, notre stratégie, notre gestion des risques et nos opérations afin de gérer de manière appropriée les risques physiques et de transition qui pourraient impacter notre Groupe.","Garantir la maîtrise de l’empreinte carbone de notre fonctionnement Nous sommes conscients qu’il est essentiel d’intégrer la question du changement climatique dans notre gouvernance, notre stratégie, notre gestion des risques et nos opérations afin de gérer de manière appropriée les risques physiques et de transition qui pourraient impacter notre Groupe.",,13542.0,23.0,"Nous sommes conscients qu’il est essentiel d’intégrer la question du changement climatique dans notre gouvernance, notre stratégie, notre gestion des risques et nos opérations afin de gérer de manière appropriée les risques physiques et de transition qui pourraient impacter notre Groupe.",verifie,gemma3:4b,2026-11-15T10:50:13
+61,certifications,certifications,ISO 9001,ISO 9001,,13573.0,35.0,ISO 9001 (management de la qualité) et ISO 14001 (management environnemental) sous la version 2008,verifie,gemma3:4b,2026-11-15T10:52:04
+106,vat_number,identite,FR,FR,,18153.0,19.0,FR,invalide,gemma3:4b,2026-11-16T01:41:39
+106,country,identite,France,France,,18127.0,11.0,Paris,verifie,gemma3:4b,2026-11-16T01:41:39
+106,region,identite,Paris,Paris,,18160.0,21.0,23 rue Taitbout 75009 Paris,verifie,gemma3:4b,2026-11-16T01:41:39
+106,industry_sector,identite,gestion,gestion,,18160.0,21.0,Société de gestion agréée,verifie,gemma3:4b,2026-11-16T01:41:39
+106,number_of_employees,effectifs,878,878,nombre,18152.0,19.0,Il est prévu 878 recrutements dans les 12 prochains mois,verifie,gemma3:4b,2026-11-16T01:43:56
+106,turnover,finances,84962,84 962,millions d'euros,18146.0,16.0,Chiffre d’affaires 2022 84 962 €,verifie,gemma3:4b,2026-11-16T01:46:02
+106,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T01:46:02
+106,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T01:46:02
+106,total_emissions_tCO2e,emissions,44741,44 741,tCO2e,18129.0,11.0,"ce qui représente 99,5 % de l’empreinte absolue d’Isatis Capital.",verifie,gemma3:4b,2026-11-16T01:48:42
+106,scope_1_emissions,emissions,239,239,tCO2e,18129.0,11.0,ressort à 239 tonnes de CO2 (hors émissions générées par les sociétés en portefeuille).,verifie,gemma3:4b,2026-11-16T01:48:42
+106,scope_2_emissions,emissions,239,239,tCO2e,18129.0,11.0,ressort à 239 tonnes de CO2 (hors émissions générées par les sociétés en portefeuille).,verifie,gemma3:4b,2026-11-16T01:48:42
+106,scope_3_emissions,emissions,44503000,44 503,ktonnes de CO2,18129.0,11.0,"44 503, ce qui représente 99,5 % de l’empreinte absolue d’Isatis Capital.",verifie,gemma3:4b,2026-11-16T01:48:42
+106,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-16T01:51:08
+106,esg_goals,objectifs,25 %,25 %,%,18124.0,10.0,25 % de femmes ayant des responsabilités dans les décisions du comité d’investissement d’ici à 2030,verifie,gemma3:4b,2026-11-16T01:51:08
+106,has_sustainability_policy,politique,oui,oui,,18108.0,4.0,Notre Politique ESG est aussi disponible sur notre site internet.,verifie,gemma3:4b,2026-11-16T01:54:06
+107,company_name,identite,Astera,Astera,,18168.0,5.0,"Dans ce contexte de succession de crises, inflationnistes ou sanitaires, nous mesurons chaque jour l'importance de l'engagement de la coopérative dans une démarche de développement durable.",verifie,gemma3:4b,2026-11-16T02:20:16
+107,siren,identite,,XXX XXX XXX,RCS,18168.0,5.0,Astera,invalide,gemma3:4b,2026-11-16T02:20:16
+107,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T02:20:16
+107,vat_number,identite,FR,FR,,18168.0,5.0,FR,invalide,gemma3:4b,2026-11-16T02:20:16
+107,country,identite,France,France,,18208.0,12.0,France,verifie,gemma3:4b,2026-11-16T02:20:16
+107,region,identite,Rouen,Rouen,,18214.0,14.0,Rouen,verifie,gemma3:4b,2026-11-16T02:20:16
+107,industry_sector,identite,Répartition pharmaceutique et pôle Soins à la personne,Répartition pharmaceutique et pôle Soins à la personne,,18168.0,5.0,Répartition pharmaceutique et pôle Soins à la personne,verifie,gemma3:4b,2026-11-16T02:20:16
+107,number_of_employees,effectifs,718,718,personnes,,,Nb d’accidents du travail sur l’effectif total de fin d’année,non_verifie,gemma3:4b,2026-11-16T02:22:41
+107,turnover,finances,2050,2050,millions d'euros,,,Chiffre d’affaires 2023 par société (en Millions d’euros),non_verifie,gemma3:4b,2026-11-16T02:25:26
+107,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T02:25:26
+107,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T02:25:26
+107,total_emissions_tCO2e,emissions,23.9,23.9,g de CO2 par unité vendue,18203.0,12.0,"Comme tous les grossistes-répartiteurs, Astera se doit de respecter le Code de la Santé Publique et les Bonnes Pratiques de Distribution (BPD). Depuis plus de 100 ans, la qualité de service est une priorité pour le groupe coopératif. Astera déploie des procédures visant à maintenir et améliorer la qualité dans tous les domaines du métier de la répartition pharmaceutique. C’est pourquoi chaque pays suit avec attention le taux d’erreur de picking (préparation de commande) afin d’engager des mesures correctives pour les limiter.",verifie,gemma3:4b,2026-11-16T02:28:52
+107,scope_1_emissions,emissions,23.9,23.9,g de CO2 par unité vendue,18203.0,12.0,"Comme tous les grossistes-répartiteurs, Astera se doit de respecter le Code de la Santé Publique et les Bonnes Pratiques de Distribution (BPD). Depuis plus de 100 ans, la qualité de service est une priorité pour le groupe coopératif. Astera déploie des procédures visant à maintenir et améliorer la qualité dans tous les domaines du métier de la répartition pharmaceutique. C’est pourquoi chaque pays suit avec attention le taux d’erreur de picking (préparation de commande) afin d’engager des mesures correctives pour les limiter.",verifie,gemma3:4b,2026-11-16T02:28:52
+107,scope_2_emissions,emissions,199,0.199,kg CO2e* / kWh,18252.0,21.0,"Electricité Belgique European commission CoM Default Emission Factors, Dataset Version 2017 Belgique 2013 0.199 kg CO2e* / kWh",verifie,gemma3:4b,2026-11-16T02:28:52
+107,scope_3_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-16T02:28:52
+107,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-16T02:31:31
+107,esg_goals,objectifs,zéro accident,zéro accident,,18241.0,19.0,Un livret avec l’objectif de zéro accident a été diffusé aux agences du groupe,verifie,gemma3:4b,2026-11-16T02:31:31
+107,has_sustainability_policy,politique,oui,oui,,18162.0,3.0,"Dans le cadre de l’ordonnance N°2017-1180 et du décret d’application N°2017-1265 ayant transposé la Directive européenne 2014/95/UE relative à la publication d’informations non financières, Astera publie une Déclaration de Performance",verifie,gemma3:4b,2026-11-16T02:34:11
+107,climate_risk_management,politique,,,,,,,absent,gemma3:4b,2026-11-16T02:34:11
+107,certifications,certifications,ISO 9001,ISO 9001,,18210.0,13.0,La certification ISO 9001 acquise et maintenue depuis 2010 met évidence ce rapport au patient.,verifie,gemma3:4b,2026-11-16T02:35:58
+108,company_name,identite,Coverpla,Coverpla,,18259.0,3.0,Coverpla,verifie,gemma3:4b,2026-11-16T03:02:24
+108,siren,identite,930357696,930357696 RCS Nice,,18259.0,3.0,"Coverpla, alors basée sur le port de Nice, était spécialisée dans le négoce de bouteilles de vin.",invalide,gemma3:4b,2026-11-16T03:02:24
+108,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T03:02:24
+108,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-16T03:02:24
+108,country,identite,France,France,,18259.0,3.0,"Coverpla, alors basée sur le port de Nice, était spécialisée dans le négoce de bouteilles de vin.",verifie,gemma3:4b,2026-11-16T03:02:24
+108,region,identite,Nice,Nice,,18259.0,3.0,"Coverpla, alors basée sur le port de Nice, était spécialisée dans le négoce de bouteilles de vin.",verifie,gemma3:4b,2026-11-16T03:02:24
+108,industry_sector,identite,packaging pour la parfumerie,packaging pour la parfumerie,,18259.0,3.0,l’entreprise s’est naturellement développée dans le packaging pour la parfumerie,verifie,gemma3:4b,2026-11-16T03:02:24
+108,number_of_employees,effectifs,595,595,clients actifs,18272.0,10.0,595 clients actifs,verifie,gemma3:4b,2026-11-16T03:04:07
+108,turnover,finances,24,24 M€,millions d'euros,18272.0,10.0,24 M€ de CA en 2023 (+9 %/2022),verifie,gemma3:4b,2026-11-16T03:06:08
+108,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T03:06:08
+108,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T03:06:08
+108,total_emissions_tCO2e,emissions,,,tonnes,,,,absent,gemma3:4b,2026-11-16T03:08:35
+108,scope_1_emissions,emissions,,,tonnes,,,,absent,gemma3:4b,2026-11-16T03:08:35
+108,scope_2_emissions,emissions,1,1 kWh consommé = 1 kWh produit en électricité verte,kWh,18278.0,14.0,Une dépense énergétique contrôlée Coverpla a souscrit un contrat avec EDF par lequel l’intégralité des kWh consommés est compensée par une production d’énergie verte,verifie,gemma3:4b,2026-11-16T03:08:35
+108,scope_3_emissions,emissions,,,tonnes,,,,absent,gemma3:4b,2026-11-16T03:08:35
+108,carbon_neutrality_target_year,objectifs,2025,2025,,18280.0,15.0,2025 : objectif neutralité carbone,verifie,gemma3:4b,2026-11-16T03:10:37
+108,esg_goals,objectifs,neutralité carbone,neutralité carbone,,18280.0,15.0,2025 : objectif neutralité carbone,verifie,gemma3:4b,2026-11-16T03:10:37
+108,has_sustainability_policy,politique,oui,oui,,18283.0,16.0,Coverpla conduit une politique d’achat rigoureuse à tous les niveaux de l’entreprise en ligne avec la charte des achats responsables signée par l’ensemble des collaborateurs.,verifie,gemma3:4b,2026-11-16T03:12:41
+108,climate_risk_management,politique,,,,,,,absent,gemma3:4b,2026-11-16T03:12:41
+108,certifications,certifications,Great Place to Work,Great Place to Work,,18286.0,18.0,Coverpla a reçu la Certification Great Place to Work.,verifie,gemma3:4b,2026-11-16T03:13:49
+109,company_name,identite,CETIH,CETIH,,18292.0,2.0,CETIH,verifie,gemma3:4b,2026-11-16T03:36:24
+109,siren,identite,982967339,982967339,,,,982967339,invalide,gemma3:4b,2026-11-16T03:36:24
+109,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T03:36:24
+109,vat_number,identite,FR98296733901,FR98296733901,,,,FR98296733901,non_verifie,gemma3:4b,2026-11-16T03:36:24
+109,country,identite,France,France,,,,France,non_verifie,gemma3:4b,2026-11-16T03:36:24
+109,region,identite,Paris,Paris,,,,Paris,non_verifie,gemma3:4b,2026-11-16T03:36:24
+109,industry_sector,identite,bois,bois,,18292.0,2.0,bois,verifie,gemma3:4b,2026-11-16T03:36:24
+109,number_of_employees,effectifs,640,640,,18302.0,8.0,impliquant 640 personnes,verifie,gemma3:4b,2026-11-16T03:38:42
+59,certifications,certifications,ISO 14001 ; ISO 26 000,ISO 14001 ; ISO 26 000,,13293.0,61.0,"La Mutuelle Ociane Matmut a célébré les 10 ans de sa certification ISO 9001 ✔ Renouvellement du label « Engagé RSE » (ISO 26 000), niveau confirmé, délivré par l’AFNOR en 2013.",verifie,gemma3:4b,2026-11-15T08:56:15
+60,company_name,identite,Altares,Altares,,13462.0,7.0,Altares,verifie,gemma3:4b,2026-11-15T10:08:17
+60,siren,identite,572014199,572014199,,13500.0,22.0,SIREN 572014199,verifie,gemma3:4b,2026-11-15T10:08:17
+60,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T10:08:17
+60,vat_number,identite,FR89572014199,FR89572014199,,13500.0,22.0,TVA FR 89 572 014 199,verifie,gemma3:4b,2026-11-15T10:08:17
+60,country,identite,Belgique,Belgique,,13500.0,22.0,"Altares-D&B, Campus Equilibre, Immeuble Le Yard, 52/58 av Jean Jaurès, 92700 Colombes | Tél. : 01 41 37 50 00 | SAS au capital de 2.404.714,02 € | RCS Nanterre B 572 014 199",verifie,gemma3:4b,2026-11-15T10:08:17
+60,region,identite,Dilbeek,Dilbeek,,13500.0,22.0,Pontbeekstraat 4 1702 Dilbeek Belgique,verifie,gemma3:4b,2026-11-15T10:08:17
+60,industry_sector,identite,information sur les entreprises,information sur les entreprises,,13491.0,18.0,acteur majeur du secteur de l’information sur les entreprises,verifie,gemma3:4b,2026-11-15T10:08:17
+60,number_of_employees,effectifs,395,395,employés,13484.0,15.0,395 employés de plus de 55 ans,verifie,gemma3:4b,2026-11-15T10:09:53
+60,turnover,finances,88843,88 843,millions d'euros,,,88 843 millions d'euros,non_verifie,gemma3:4b,2026-11-15T10:11:39
+60,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T10:11:39
+60,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T10:11:39
+60,total_emissions_tCO2e,emissions,,,tonnes,,,L’évolution entre 2021 et 2022 s’explique par un changement de périmètre des activités évaluées.,absent,gemma3:4b,2026-11-15T10:13:41
+60,scope_1_emissions,emissions,,,tonnes,,,"Bilan carbone Altares mesure son empreinte carbone tous les deux ans sur les scopes 1, 2 et 3.",absent,gemma3:4b,2026-11-15T10:13:41
+60,scope_2_emissions,emissions,,,tonnes,,,"Bilan carbone Altares mesure son empreinte carbone tous les deux ans sur les scopes 1, 2 et 3.",absent,gemma3:4b,2026-11-15T10:13:41
+60,scope_3_emissions,emissions,,,tonnes,,,"Bilan carbone Altares mesure son empreinte carbone tous les deux ans sur les scopes 1, 2 et 3.",absent,gemma3:4b,2026-11-15T10:13:41
+60,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-15T10:15:19
+60,esg_goals,objectifs,2050,2050,millions de tonnes de CO2,13459.0,6.0,"Altares compte sur le soutien actif de ses collaborateurs qui s’engagent à respecter les lois, à agir selon les valeurs de l’entreprise, à mener des affaires avec des partenaires de réputation solide.",verifie,gemma3:4b,2026-11-15T10:15:19
+60,has_sustainability_policy,politique,oui,oui,,13463.0,7.0,"Altares a rédigé un corpus de politiques et de procédures portant notamment sur la stratégie RSE du groupe, le Code ethique et les principes de conduite des affaires, la politique sociale, la politique sociétale et environnementale, et la politique de recrutement.",verifie,gemma3:4b,2026-11-15T10:17:12
+60,climate_risk_management,politique,réponses aux enjeux climatiques adaptées à l’échelle d’Altares,réponses aux enjeux climatiques adaptées à l’échelle d’Altares,,13453.0,3.0,• réponses aux enjeux climatiques adaptées à l’échelle d’Altares,verifie,gemma3:4b,2026-11-15T10:17:12
+60,certifications,certifications,"EcoVadis, CyberVadis","EcoVadis, CyberVadis",,13454.0,4.0,,approche,gemma3:4b,2026-11-15T10:18:35
+105,company_name,identite,Rouquette,Rouquette,,18084.0,2.0,Rouquette,verifie,gemma3:4b,2026-11-16T01:09:12
+105,siren,identite,301672636,301672636,,,,301672636,invalide,gemma3:4b,2026-11-16T01:09:12
+105,siret,identite,30167263600030,30167263600030,,,,30167263600030,invalide,gemma3:4b,2026-11-16T01:09:12
+105,vat_number,identite,FR12345678901,FR12345678901,,,,FR12345678901,non_verifie,gemma3:4b,2026-11-16T01:09:12
+105,country,identite,France,France,,,,France,non_verifie,gemma3:4b,2026-11-16T01:09:12
+105,region,identite,Paris,Paris,,,,Paris,non_verifie,gemma3:4b,2026-11-16T01:09:12
+105,industry_sector,identite,agroalimentaire,agroalimentaire,,,,agroalimentaire,non_verifie,gemma3:4b,2026-11-16T01:09:12
+105,number_of_employees,effectifs,88843,88 843,employés,,,"Fort de l’union des femmes et des hommes, des compétences et des savoir-faire, le Groupe Rouquette, depuis 1947, n’a d’autre souhait que de satisfaire ses clients au quotidien.",non_verifie,gemma3:4b,2026-11-16T01:11:13
+105,turnover,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T01:12:24
+105,net_income,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T01:12:24
+105,ebitda,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T01:12:24
+105,total_emissions_tCO2e,emissions,102,102,tonnes,18100.0,14.0,RÉDUCTION DE NOS ÉMISSIONS : 102 TONNES DE CO2,verifie,gemma3:4b,2026-11-16T01:14:13
+105,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-16T01:14:13
+105,scope_2_emissions,emissions,22.81,"22,81",tonnes,18100.0,14.0,"RÉDUCTION DE NOS ÉMISSIONS : 22,81 TONNES DE CO2",verifie,gemma3:4b,2026-11-16T01:14:13
+105,scope_3_emissions,emissions,88843000,88 843,ktonnes de CO2,,,"3,8 T de marchandises ont été données au Secours Populaire.",non_verifie,gemma3:4b,2026-11-16T01:14:13
+105,carbon_neutrality_target_year,objectifs,,,%,,,,absent,gemma3:4b,2026-11-16T01:16:11
+105,esg_goals,objectifs,Réduire de 60% des émissions de gaz à effet de serre,Réduire de 60% des émissions de gaz à effet de serre,%,18100.0,14.0,réduire de 60% des émissions de gaz à effet de serre,verifie,gemma3:4b,2026-11-16T01:16:11
+105,has_sustainability_policy,politique,oui,oui,,18083.0,2.0,"Initiée depuis quelques années, 2023 a marqué un tournant dans notre démarche de développement durable, avec le souhait de bâtir un projet plus ambitieux en mobilisant l’ensemble de nos équipes et parties prenantes.",verifie,gemma3:4b,2026-11-16T01:18:36
+105,climate_risk_management,politique,"Parce que l’éco-conduite, c’est une pratique qui consiste à adopter des techniques de conduite responsable permettant de réduire sa consommation en carburant, son impact environnemental mais également le risque d’accident.","Parce que l’éco-conduite, c’est une pratique qui consiste à adopter des techniques de conduite responsable permettant de réduire sa consommation en carburant, son impact environnemental mais également le risque d’accident.",,18099.0,14.0,"L’éco-conduite, c’est quoi ? L’éco-conduite, c’est une pratique qui consiste à adopter des techniques de conduite responsable permettant de réduire sa consommation en carburant, son impact environnemental mais également le risque d’accident.",verifie,gemma3:4b,2026-11-16T01:18:36
+105,certifications,certifications,ISO 9001,ISO 9001,,18095.0,11.0,Mise en place d’un questionnaire de satisfaction client,verifie,gemma3:4b,2026-11-16T01:19:39
+106,climate_risk_management,politique,"analyse de matérialité est menée pour chaque opportunité d’investissement afin d’évaluer les risques et/ou des opportunités climatiques, physiques et de transition, qui peuvent avoir un impact financier sur l’entreprise investie, en phase de préinvestissement et tout au long de sa détention.","analyse de matérialité est menée pour chaque opportunité d’investissement afin d’évaluer les risques et/ou des opportunités climatiques, physiques et de transition, qui peuvent avoir un impact financier sur l’entreprise investie, en phase de préinvestissement et tout au long de sa détention.",,18129.0,11.0,"une analyse de matérialité est menée pour chaque opportunité d’investissement afin d’évaluer les risques et/ou des opportunités climatiques, physiques et de transition, qui peuvent avoir un impact financier sur l’entreprise investie, en phase de préinvestissement et tout au long de sa détention.",verifie,gemma3:4b,2026-11-16T01:54:06
+106,certifications,certifications,Relance,Relance,,18118.0,8.0,Notre FCPR ICVR obtient le label Relance.,verifie,gemma3:4b,2026-11-16T01:56:20
+109,turnover,finances,18.7,"18,7 t/M€",millions d'euros,18314.0,14.0,"18,7 t/M€ de CA Objectif 2023-2024",approche,gemma3:4b,2026-11-16T03:41:36
+109,net_income,finances,25,25%,,18322.0,18.0,25 % du résultat net consolidé du groupe ont été partagés cette année,verifie,gemma3:4b,2026-11-16T03:41:36
+109,ebitda,finances,100,100%,,18335.0,23.0,99 % de l’atteinte de l’EBITDA,approche,gemma3:4b,2026-11-16T03:41:36
+109,total_emissions_tCO2e,emissions,140800,140 800,t éq. CO2,18310.0,12.0,140 800 t,verifie,gemma3:4b,2026-11-16T03:44:33
+109,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-16T03:44:33
+109,scope_2_emissions,emissions,132800,132 800,t éq. CO2,18333.0,23.0,132 800 t éq. CO2,verifie,gemma3:4b,2026-11-16T03:44:33
+109,scope_3_emissions,emissions,7504,7 504,t éq. CO2,18335.0,23.0,7 504 t éq. CO2,verifie,gemma3:4b,2026-11-16T03:44:33
+109,carbon_neutrality_target_year,objectifs,2030,2030,,18309.0,12.0,Réduire de 50 % nos émissions de gaz à effet de serre entre 2019 et 2030,verifie,gemma3:4b,2026-11-16T03:46:49
+109,esg_goals,objectifs,- 38 % d’ici 2030,- 38 % d’ici 2030,%,18317.0,16.0,"Il reste du chemin à parcourir mais cela démontre que c’est possible. Nous suivons des trajectoires de progrès par activité (Portes, Fenêtres, Énergie, Rénovation), car les enjeux sont différents, et c’est le moyen le plus efficace pour piloter de manière opérationnelle la démarche.",approche,gemma3:4b,2026-11-16T03:46:49
+109,has_sustainability_policy,politique,oui,oui,,18299.0,6.0,"Notre objectif est notre performance durable, à travers le respect de nos engagements et en lien avec notre Mission.",verifie,gemma3:4b,2026-11-16T03:48:53
+109,climate_risk_management,politique,50 %,50 %,%,18309.0,12.0,Réduire de 50 % nos émissions de gaz à effet de serre entre 2019 et 2030,verifie,gemma3:4b,2026-11-16T03:48:53
+109,certifications,certifications,,,,,,,absent,gemma3:4b,2026-11-16T03:50:20
+110,company_name,identite,Exponens,Exponens,,18343.0,5.0,Exponens,verifie,gemma3:4b,2026-11-16T04:14:17
+110,siren,identite,,,,,,,absent,gemma3:4b,2026-11-16T04:14:17
+110,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T04:14:17
+110,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-16T04:14:17
+110,country,identite,,,,,,,absent,gemma3:4b,2026-11-16T04:14:17
+110,region,identite,,,,,,,absent,gemma3:4b,2026-11-16T04:14:17
+110,industry_sector,identite,OTI,OTI,,18384.0,23.0,"Le métier évolue vers de nouveaux horizons, élargissant son rôle pour devenir naturellement le premier OTI*",verifie,gemma3:4b,2026-11-16T04:14:17
+110,number_of_employees,effectifs,407,407,personnes,18350.0,8.0,L’effectif du Groupe Exponens est de 407 personnes et 31 associés au 31/08/2023.,verifie,gemma3:4b,2026-11-16T04:16:41
+104,company_name,identite,CONSUEL,CONSUEL,,18066.0,3.0,CONSUEL,verifie,gemma3:4b,2026-11-16T00:39:22
+104,siren,identite,930333890,930333890,,,,930333890,invalide,gemma3:4b,2026-11-16T00:39:22
+104,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T00:39:22
+104,vat_number,identite,FR12345678901,FR12345678901,,,,FR12345678901,non_verifie,gemma3:4b,2026-11-16T00:39:22
+104,country,identite,France,France,,,,France,non_verifie,gemma3:4b,2026-11-16T00:39:22
+104,region,identite,Paris,Paris,,18068.0,4.0,Métropole,verifie,gemma3:4b,2026-11-16T00:39:22
+104,industry_sector,identite,sécurité électrique,sécurité électrique,,18068.0,4.0,sécurité électrique,verifie,gemma3:4b,2026-11-16T00:39:22
+104,number_of_employees,effectifs,262,112,k,18071.0,6.0,Nombre de salariés Répartitions Femmes / Hommes Nombre d’employés ayant suivi au moins 1 formation sur l’année 2021 2022 2023 91 226 2022 101 238 2023 112 262,corrige,gemma3:4b,2026-11-16T00:41:37
+104,turnover,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T00:42:45
+104,net_income,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T00:42:45
+104,ebitda,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T00:42:45
+104,total_emissions_tCO2e,emissions,200,200,tonnes,18079.0,11.0,à hauteur potentiellement de 200 tonnes équivalent CO,verifie,gemma3:4b,2026-11-16T00:44:52
+104,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-16T00:44:52
+104,scope_2_emissions,emissions,200,200,tonnes,18079.0,11.0,à hauteur potentiellement de 200 tonnes équivalent CO,verifie,gemma3:4b,2026-11-16T00:44:52
+104,scope_3_emissions,emissions,52,52%,%,18078.0,10.0,plus de 52% de notre empreinte carbone,verifie,gemma3:4b,2026-11-16T00:44:52
+104,carbon_neutrality_target_year,objectifs,,,année,,,,absent,gemma3:4b,2026-11-16T00:46:50
+104,esg_goals,objectifs,réduire de 5%,réduire de 5%,%,18079.0,11.0,OBJECTIF 2024 : réduire de 5% l’empreinte carbone de nos déplacements,verifie,gemma3:4b,2026-11-16T00:46:50
+104,has_sustainability_policy,politique,oui,oui,,18066.0,3.0,"Nous nous sommes engagés, en tant que dirigeants et avec l’appui de notre Conseil d’Administration, à ce que nos actions intègrent une démarche RSE globale, innovante et pérenne, tant à l’interne avec une politique sociale engagée et une marque employeur lisible et forte, qu’à l’externe par l’appui d’opérations qui font sens par les messages qu’elles transmettent en faveur de plus d’inclusion, d’égalité, de solidarité et d’échange entre les générations.",verifie,gemma3:4b,2026-11-16T00:49:39
+104,climate_risk_management,politique,Contribuer à la diminution durable de notre empreinte carbone tout en responsabilisant nos politiques d’achats.,Contribuer à la diminution durable de notre empreinte carbone tout en responsabilisant nos politiques d’achats.,,18066.0,3.0,Nous souhaitons également œuvrer pour la diminution durable de notre empreinte carbone tout en responsabilisant nos politiques d’achats.,verifie,gemma3:4b,2026-11-16T00:49:39
+104,certifications,certifications,ISO 26000,ISO 26000,,18069.0,5.0,Nous avons défini le périmètre de notre responsabilité et identifié les domaines d’actions pertinents et prioritaires en nous attachant à traiter les thématiques centrales de la norme ISO 26000.,verifie,gemma3:4b,2026-11-16T00:51:29
+106,company_name,identite,Société anonyme à Directoire et Conseil de surveillance,Société anonyme à Directoire et Conseil de surveillance,,18160.0,21.0,Société anonyme à Directoire et Conseil de surveillance au capital de 1 000 000 €,verifie,gemma3:4b,2026-11-16T01:41:39
+106,siren,identite,792875064,792875064,,18160.0,21.0,RCS PARIS 792 875 064,verifie,gemma3:4b,2026-11-16T01:41:39
+106,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T01:41:39
+61,company_name,identite,ODDO BHF,ODDO BHF,,13551.0,27.0,ODDO BHF,verifie,gemma3:4b,2026-11-15T10:39:10
+61,siren,identite,,,,,,,absent,gemma3:4b,2026-11-15T10:39:10
+61,siret,identite,,,,,,,absent,gemma3:4b,2026-11-15T10:39:10
+61,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-15T10:39:10
+61,country,identite,Allemagne,Allemagne,,13560.0,30.0,Social Club regroupe les activités sociales des collaboratrices et collaborateurs de ODDO BHF en Allemagne.,verifie,gemma3:4b,2026-11-15T10:39:10
+61,region,identite,,,,,,,absent,gemma3:4b,2026-11-15T10:39:10
+61,industry_sector,identite,banque,banque,,13551.0,27.0,ODDO BHF Agir pour demain Le Groupe souhaite encourager la dynamique collective en permettant aux collaborateurs de se rassembler autour d’une cause commune et de montrer que les valeurs qui structurent l’entreprise et ses activités s’inscrivent également dans leur approche de la vie en société.,verifie,gemma3:4b,2026-11-15T10:39:10
+61,number_of_employees,effectifs,3094,3 094,KWH,13509.0,6.0,3 094 KWH,verifie,gemma3:4b,2026-11-15T10:41:02
+61,turnover,finances,0,"0,0",millions d’euros,13619.0,51.0,GAR INFORMATION PAR SECTEUR (BASÉ SUR LE CHIFFRE D’AFFAIRES) | 1/2 Ventilation par secteur - Niveau à 4 chiffres de la NACE (code et intitulé),verifie,gemma3:4b,2026-11-15T10:43:12
+61,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-15T10:43:12
+61,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-15T10:43:12
+61,total_emissions_tCO2e,emissions,2257,"2 256,6",tonnes,,,"Des mesures ont été prises en 2023 pour limiter cette hausse, notamment pour limiter les trajets en avion en faveur du train, et pour raisonner les voyages d’affaires.",non_verifie,gemma3:4b,2026-11-15T10:45:40
+61,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-15T10:45:40
+61,scope_2_emissions,emissions,2,2%,tonnes,13543.0,23.0,2 % 98 %,verifie,gemma3:4b,2026-11-15T10:45:40
+61,scope_3_emissions,emissions,20000,20 000 18 000 16 000 14 000 12 000 10 000 8 000 6 000 4 000 2 000 tCO2e,tCO2e,13546.0,24.0,20 000 18 000 16 000 14 000 12 000 10 000 8 000 6 000 4 000 2 000 tCO2e Achats de biens et services Déplacements Immobilisations Déchets Gaz réfrigérants Énergie COMPARAISON DES ÉMISSIONS DE CO2 PAR CATÉGORIE (2019 & 2023) ©2023 Sustainable Metrics 2023 2019,verifie,gemma3:4b,2026-11-15T10:45:40
+61,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-15T10:47:31
+61,esg_goals,objectifs,Réduire l’empreinte carbone de nos activités,Réduire l’empreinte carbone de nos activités,,13502.0,2.0,réduire l’empreinte carbone de nos activités,verifie,gemma3:4b,2026-11-15T10:47:31
+61,has_sustainability_policy,politique,oui,oui,,13511.0,7.0,"Nous engager dans la durée est l’une de nos valeurs clés. Depuis 2015, nous soutenons les Dix principes du Pacte mondial des Nations Unies dans les domaines des droits humains, du droit du travail, de l’environnement et de la lutte contre la corruption.",verifie,gemma3:4b,2026-11-15T10:50:13
+113,company_name,identite,Square Management,Square Management,,18556.0,3.0,Square Management,verifie,gemma3:4b,2026-11-16T06:16:04
+113,siren,identite,,XXX XXX XXX RCS Ville,,18556.0,3.0,Square Management,invalide,gemma3:4b,2026-11-16T06:16:04
+113,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T06:16:04
+113,vat_number,identite,FR,FR,,18556.0,3.0,FR,invalide,gemma3:4b,2026-11-16T06:16:04
+113,country,identite,France,France,,18560.0,5.0,3 PAYS,verifie,gemma3:4b,2026-11-16T06:16:04
+113,region,identite,Ville,Ville,,18560.0,5.0,3 PAYS,verifie,gemma3:4b,2026-11-16T06:16:04
+113,industry_sector,identite,conseil pour les affaires,conseil pour les affaires,,18565.0,8.0,conseil pour les affaires,verifie,gemma3:4b,2026-11-16T06:16:04
+113,number_of_employees,effectifs,,NA,,18607.0,27.0,NA,invalide,gemma3:4b,2026-11-16T06:18:11
+113,turnover,finances,140,140 M€,millions d'euros,18559.0,4.0,140 M€ Chiffre d’affaires,verifie,gemma3:4b,2026-11-16T06:20:05
+113,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T06:20:05
+113,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T06:20:05
+113,total_emissions_tCO2e,emissions,821000,821 67,ktonnes de CO2,,,Total des émissions brutes de GES du scope 3 (tCO2) 821 635 569,non_verifie,gemma3:4b,2026-11-16T06:23:00
+113,scope_1_emissions,emissions,23,23,tCO2,18629.0,37.0,Total des émissions de gaz à effet de serre du scope 1 (tCO2) 23 33 119,verifie,gemma3:4b,2026-11-16T06:23:00
+113,scope_2_emissions,emissions,19,19,tCO2,18629.0,37.0,Total des émissions de gaz à effet de serre du scope 2 (tCO2) 19 18 14,verifie,gemma3:4b,2026-11-16T06:23:00
+113,scope_3_emissions,emissions,635000,635,ktonnes de CO2,18629.0,37.0,Total des émissions brutes de GES du scope 3 (tCO2) 821 635 569,verifie,gemma3:4b,2026-11-16T06:23:00
+113,carbon_neutrality_target_year,objectifs,2050,2050,,18593.0,22.0,d’ici 2050,verifie,gemma3:4b,2026-11-16T06:25:15
+113,esg_goals,objectifs,Limiter les impacts des opérations,Limiter les impacts des opérations,,18593.0,22.0,Limiter les impacts des opérations,verifie,gemma3:4b,2026-11-16T06:25:15
+113,has_sustainability_policy,politique,oui,oui,,18567.0,8.0,Politique RSE,verifie,gemma3:4b,2026-11-16T06:27:17
+113,climate_risk_management,politique,"Nous avons notamment mis en place le domaine d’excellence Sustainability, qui accompagne les acteurs du secteur financier dans la prise en compte des risques de durabilité et des nouvelles réglementations en la matière.","Nous avons notamment mis en place le domaine d’excellence Sustainability, qui accompagne les acteurs du secteur financier dans la prise en compte des risques de durabilité et des nouvelles réglementations en la matière.",,18589.0,20.0,"Nous avons notamment mis en place le domaine d’excellence Sustainability, qui accompagne les acteurs du secteur financier dans la prise en compte des risques de durabilité et des nouvelles réglementations en la matière.",verifie,gemma3:4b,2026-11-16T06:27:17
+113,certifications,certifications,B Corp,B Corp,,18568.0,9.0,Nous avons également soumis notre candidature à la certification B Corp.,verifie,gemma3:4b,2026-11-16T06:28:55
+115,company_name,identite,Enedis,Enedis,,18707.0,2.0,Enedis,verifie,gemma3:4b,2026-11-16T07:33:46
+115,siren,identite,,,,,,,absent,gemma3:4b,2026-11-16T07:33:46
+115,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T07:33:46
+115,vat_number,identite,FR,FR,,18802.0,27.0,FR,invalide,gemma3:4b,2026-11-16T07:33:46
+115,country,identite,France,France,,18802.0,27.0,France,verifie,gemma3:4b,2026-11-16T07:33:46
+115,region,identite,Pays de la Loire,Pays de la Loire,,18767.0,18.0,Pays de la Loire,verifie,gemma3:4b,2026-11-16T07:33:46
+115,industry_sector,identite,énergie,énergie,,18707.0,2.0,secteur de l’énergie,verifie,gemma3:4b,2026-11-16T07:33:46
+115,number_of_employees,effectifs,2383,2 383,,18839.0,35.0,"Enedis comptait 2 383 alternants, contre 2 173 en 2022.",verifie,gemma3:4b,2026-11-16T07:36:52
+115,turnover,finances,495,495M,millions d'euros,18857.0,40.0,495M (23%),verifie,gemma3:4b,2026-11-16T07:39:18
+115,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T07:39:18
+115,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T07:39:18
+115,total_emissions_tCO2e,emissions,2960000,2 960,ktCO2e,18743.0,13.0,Total tous scopes 2 960,verifie,gemma3:4b,2026-11-16T07:42:28
+115,scope_1_emissions,emissions,87000,87,ktCO2e,18743.0,13.0,"Carburant des véhicules et engins mobiles 56 64 % 1,9 % 87 ktCO2e",verifie,gemma3:4b,2026-11-16T07:42:28
+115,scope_2_emissions,emissions,802000,802,ktCO2e,18870.0,44.0,Total des émissions indirectes (Scope 2) équivalent CO2.e» d’une valeur de 802 ktCO2.e,verifie,gemma3:4b,2026-11-16T07:42:28
+115,scope_3_emissions,emissions,2071000,2 071,ktCO2e,18870.0,44.0,Total des émissions indirectes (Scope 3) équivalent CO2.e» d’une valeur de 2 071 ktCO2.e,verifie,gemma3:4b,2026-11-16T07:42:28
+115,carbon_neutrality_target_year,objectifs,2050,2050,,18719.0,5.0,contribuer à atteindre la neutralité carbone en 2050,verifie,gemma3:4b,2026-11-16T07:45:05
+115,esg_goals,objectifs,réduire ses émissions de scopes 1 et 2 de 30 % à l’horizon 2030,réduire ses émissions de scopes 1 et 2 de 30 % à l’horizon 2030,%,18750.0,14.0,Enedis se fixe pour objectif de réduire ses émissions de scopes 1 et 2 de 30 % à l’horizon 2030,verifie,gemma3:4b,2026-11-16T07:45:05
+115,has_sustainability_policy,politique,oui,oui,,18717.0,5.0,La politique de Responsabilité Sociétale et Environnementale d’Enedis Un engagement depuis plusieurs années 2012 2015 2019 2020 2021 2022 2023 Première politique de développement durable et adhésion au Pacte mondial (ex-Global Compact) des Nations unies,verifie,gemma3:4b,2026-11-16T07:47:52
+115,climate_risk_management,politique,"Pour faire face aux aléas du changement climatique, Enedis envisage les actions d’adaptation comme une stratégie complémentaire à celles qu’elle entreprend en parallèle pour l’atténuation.","Pour faire face aux aléas du changement climatique, Enedis envisage les actions d’adaptation comme une stratégie complémentaire à celles qu’elle entreprend en parallèle pour l’atténuation.",,18759.0,16.0,Un plan d’adaptation aux aléas climatiques pour assurer la résilience des réseaux et la continuité de fourniture,verifie,gemma3:4b,2026-11-16T07:47:52
+115,certifications,certifications,Numérique responsable,Numérique responsable,,18751.0,15.0,Enedis s’est engagée dans un processus d’obtention du label Numérique responsable.,verifie,gemma3:4b,2026-11-16T07:50:07
+116,company_name,identite,LORCA,LORCA,,18970.0,39.0,Le Groupe LORCA,verifie,gemma3:4b,2026-11-16T08:24:08
+116,siren,identite,9343338330016,9343338330016,,,,,invalide,gemma3:4b,2026-11-16T08:24:08
+116,siret,identite,9393338330016,9393338330016,,,,,invalide,gemma3:4b,2026-11-16T08:24:08
+116,vat_number,identite,FR9343338330016,FR9343338330016,,,,,invalide,gemma3:4b,2026-11-16T08:24:08
+116,country,identite,France,France,,18885.0,4.0,LORCA,verifie,gemma3:4b,2026-11-16T08:24:08
+116,region,identite,Pas d'information dans les extraits,Pas d'information dans les extraits,,,,,non_verifie,gemma3:4b,2026-11-16T08:24:08
+116,industry_sector,identite,"Matériaux de construction, Carburants, Énergies, Jardinage, Animalerie","Matériaux de construction, Carburants, Énergies, Jardinage, Animalerie",,18885.0,4.0,PÔLE MATERIAUX & ENERGIES,verifie,gemma3:4b,2026-11-16T08:24:08
+116,number_of_employees,effectifs,721,721,(396 H et 325 F),18904.0,14.0,721 (396 H et 325 F),verifie,gemma3:4b,2026-11-16T08:26:21
+110,turnover,finances,49,49 M€,millions d'euros,18341.0,4.0,49 M€ de chiffre d’affaires en 2023,verifie,gemma3:4b,2026-11-16T04:18:56
+110,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T04:18:56
+110,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T04:18:56
+110,total_emissions_tCO2e,emissions,1935,1 935,tCO2e,18366.0,15.0,1 935 tC O2e,verifie,gemma3:4b,2026-11-16T04:21:32
+110,scope_1_emissions,emissions,2850,2 850,tCO2e,18366.0,15.0,2 850 tCO2e,verifie,gemma3:4b,2026-11-16T04:21:32
+110,scope_2_emissions,emissions,39.5,"39,5",tCO2e/M € de CA,18366.0,15.0,"39,5 tCO2e/M € de CA",verifie,gemma3:4b,2026-11-16T04:21:32
+110,scope_3_emissions,emissions,4.75,"4,75",tCO2e/ETP,18366.0,15.0,"4,75 tCO2e/ETP",verifie,gemma3:4b,2026-11-16T04:21:32
+110,carbon_neutrality_target_year,objectifs,,,année,,,,absent,gemma3:4b,2026-11-16T04:23:53
+110,esg_goals,objectifs,1 935 tCO2e,1 935 tCO2e,tonnes de CO2e,18366.0,15.0,1 935 tCO2e,approche,gemma3:4b,2026-11-16T04:23:53
+110,has_sustainability_policy,politique,oui,oui,,18339.0,3.0,"Par nos actions et notre dynamisme, nous souhaitons être porteurs de messages engagés auprès des forces de notre collectif pour mieux vivre ensemble, mais aussi auprès de nos clients afin de les accompagner sur un chemin souhaité par tous mais semé d’embûches et d’incertitudes.",verifie,gemma3:4b,2026-11-16T04:26:32
+110,climate_risk_management,politique,Aucune information,Aucune information,,,,,non_verifie,gemma3:4b,2026-11-16T04:26:32
+110,certifications,certifications,"ISO 26000, ISO 20400","ISO 26000, ISO 20400",,18377.0,19.0,…aligné avec les normes ISO 26000 et ISO 20400.,verifie,gemma3:4b,2026-11-16T04:28:19
+112,company_name,identite,Vignal Group,Vignal Group,,18491.0,4.0,Rapport extra-financier - Vignal Group 2023,verifie,gemma3:4b,2026-11-16T05:38:18
+112,siren,identite,903000730,FR903000730,,18491.0,4.0,Rapport extra-financier - Vignal Group 2023 p. 4/38,invalide,gemma3:4b,2026-11-16T05:38:18
+112,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T05:38:18
+112,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-16T05:38:18
+112,country,identite,France,France,,18553.0,38.0,Siège social : Vignal Group 19 avenue du 24 Août 1944 69960 Corbas – France,verifie,gemma3:4b,2026-11-16T05:38:18
+112,region,identite,Corbas,Corbas,,18553.0,38.0,Siège social : Vignal Group 19 avenue du 24 Août 1944 69960 Corbas – France,verifie,gemma3:4b,2026-11-16T05:38:18
+112,industry_sector,identite,agroalimentaire,agroalimentaire,,18524.0,20.0,"Nos résultats démontrent la volonté du Groupe à développer une pratique responsable ; de la technologie, des pratiques managériales et de la chaîne d’approvisionnement tout en s'engageant pour la préservation de l'environnement.",verifie,gemma3:4b,2026-11-16T05:38:18
+112,number_of_employees,effectifs,10,10%,des effectifs du groupe,,,représente 10% des effectifs du groupe,non_verifie,gemma3:4b,2026-11-16T05:40:02
+112,turnover,finances,170,170 Millions,d'euros,18490.0,3.0,170 Millions de CA,verifie,gemma3:4b,2026-11-16T05:41:55
+112,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T05:41:55
+112,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T05:41:55
+112,total_emissions_tCO2e,emissions,,,ktonnes de CO2,,,,absent,gemma3:4b,2026-11-16T05:44:29
+112,scope_1_emissions,emissions,16700,"16,7",ktonnes de CO2,18550.0,35.0,"Consommation gaz kWh/k€ 27,6",verifie,gemma3:4b,2026-11-16T05:44:29
+112,scope_2_emissions,emissions,37800,"37,8",ktonnes de CO2,18550.0,35.0,"Consommation énergétique kWh/k€ 49,4",approche,gemma3:4b,2026-11-16T05:44:29
+112,scope_3_emissions,emissions,97000,97,ktonnes de CO2,18539.0,28.0,Usage des feux Vignal 97%,verifie,gemma3:4b,2026-11-16T05:44:29
+112,carbon_neutrality_target_year,objectifs,2050,2050,,18538.0,28.0,Contribuer à la neutralité carbone en 2050,verifie,gemma3:4b,2026-11-16T05:46:24
+112,esg_goals,objectifs,baisse de 15%,baisse de 15%,%,18531.0,24.0,baisse de 15% de notre intensité carbone tous les 3 ans,verifie,gemma3:4b,2026-11-16T05:46:24
+112,has_sustainability_policy,politique,oui,oui,,18488.0,2.0,Notre politique RSE et stratégie « Global design / Local production »,verifie,gemma3:4b,2026-11-16T05:49:04
+112,climate_risk_management,politique,Prendre d’urgence des mesures pour lutter contre les changements climatiques… Les bilans carbone permettent d’orienter notre stratégie bas carbone au bénéfice de la planète et des hommes.,Prendre d’urgence des mesures pour lutter contre les changements climatiques… Les bilans carbone permettent d’orienter notre stratégie bas carbone au bénéfice de la planète et des hommes.,,18522.0,19.0,Prendre d’urgence des mesures pour lutter contre les changements climatiques et leurs répercussions La stratégie du groupe Vignal « Global design – local production » permet grâce à nos usines d’être au plus près de nos clients. Nous réduisons ainsi nos transports intercontinentaux et de fait nos émissions de gaz à effet de serre.,verifie,gemma3:4b,2026-11-16T05:49:04
+112,certifications,certifications,ISO 14001,ISO 14001,,18506.0,12.0,"2000 Certification ISO 14001 , norme environnementale",verifie,gemma3:4b,2026-11-16T05:50:34
+114,company_name,identite,RSM,RSM,,18641.0,6.0,RSM France,verifie,gemma3:4b,2026-11-16T06:54:07
+114,siren,identite,333000000000000,333000000000000,,18641.0,6.0,RSM France,invalide,gemma3:4b,2026-11-16T06:54:07
+114,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T06:54:07
+114,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-16T06:54:07
+114,country,identite,United Kingdom,United Kingdom,,18704.0,42.0,"dont le siège social est situé au 50 Cannon Street, London, EC4N6JJ, United Kingdom.",verifie,gemma3:4b,2026-11-16T06:54:07
+114,region,identite,Paris,Paris,,18704.0,42.0,"RSM France 26, rue Cambacérès 75008 Paris",verifie,gemma3:4b,2026-11-16T06:54:07
+114,industry_sector,identite,"Audit, d’Expertise et de Conseil","Audit, d’Expertise et de Conseil",,18704.0,42.0,"chaque membre du réseau RSM est un cabinet indépendant d’Audit, d’Expertise et de Conseil, exerçant pour son propre compte.",verifie,gemma3:4b,2026-11-16T06:54:07
+114,number_of_employees,effectifs,88843,88 843,collaborateurs,,,1308 collaborateurs,non_verifie,gemma3:4b,2026-11-16T06:56:23
+114,turnover,finances,50,50,%,18654.0,15.0,Le chiffre d’affaires du pôle client RSE a augmenté de 50 % en 2022-23 par rapport à 2021-22.,verifie,gemma3:4b,2026-11-16T06:58:54
+114,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T06:58:54
+114,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T06:58:54
+114,total_emissions_tCO2e,emissions,,,ktonnes de CO2,,,,absent,gemma3:4b,2026-11-16T07:01:19
+114,scope_1_emissions,emissions,,,ktonnes de CO2,,,,absent,gemma3:4b,2026-11-16T07:01:19
+114,scope_2_emissions,emissions,1017,1017,mégawatts d’électricité,18691.0,34.0,"25 sites opérationnels, qui ont consommé 1017 MwH d’électricité en 2022-23",verifie,gemma3:4b,2026-11-16T07:01:19
+114,scope_3_emissions,emissions,227,"226,56",kg eq. CO2,18691.0,34.0,"Le matériel informatique de chaque collaborateur a émis en moyenne 226,56 kg equivalent CO2",verifie,gemma3:4b,2026-11-16T07:01:19
+114,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-16T07:03:37
+114,esg_goals,objectifs,Réduire nos émissions de gaz à effet de serre sur le scope 1 et 2 par rapport au Bilan de 2023,Réduire nos émissions de gaz à effet de serre sur le scope 1 et 2 par rapport au Bilan de 2023,,18655.0,15.0,Réduire nos émissions de gaz à effet de serre sur le scope 1 et 2 par rapport au Bilan de 2023,verifie,gemma3:4b,2026-11-16T07:03:37
+114,has_sustainability_policy,politique,oui,oui,,18638.0,5.0,"RSM, un réseau singulier d’audit et de conseil Modèle d’affaires Dialogue avec nos parties prenantes Matrice de matérialité Enjeux RSE et risques associés Nos engagements Concordance avec les Objectifs de Développement Durable (ODD) Créer de la valeur utile et durable",approche,gemma3:4b,2026-11-16T07:06:19
+114,climate_risk_management,politique,plan d’actions lié à chaque enjeu va contribuer à réduire la portée des risques résiduels pour RSM,plan d’actions lié à chaque enjeu va contribuer à réduire la portée des risques résiduels pour RSM,,18651.0,13.0,"Les risques associés aux enjeux RSE sont issus de la matrice des risques majeurs dont la liste exhaustive a été mise à jour par le Comité stratégique RSM France en octobre 2023. Au sein de la feuille de route, le plan d’actions lié à chaque enjeu va contribuer à réduire la portée des risques résiduels pour RSM.",verifie,gemma3:4b,2026-11-16T07:06:19
+114,certifications,certifications,ISAE 3402,ISAE 3402,,18669.0,22.0,RSM est reconnu ISAE 3402 et certifié ISO 27 001,verifie,gemma3:4b,2026-11-16T07:08:21
+116,turnover,finances,404,404M,€,18887.0,6.0,LE GROUPE LORCA : UN MODÈLE COOPÉRATIF 404M € de chiffre d’affaires,verifie,gemma3:4b,2026-11-16T08:29:05
+116,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T08:29:05
+116,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T08:29:05
+116,total_emissions_tCO2e,emissions,6035,6 035,Teq CO2,18908.0,15.0,Empreinte carbone (en T eq CO2) (scope 1 et 2) 6 706.00,invalide,gemma3:4b,2026-11-16T08:32:01
+116,scope_1_emissions,emissions,5253,5 253,Teq CO2,18955.0,32.0,5 253 TeqCO2 soit environ 26 % de moins que sur l’exercice précédent,verifie,gemma3:4b,2026-11-16T08:32:01
+116,scope_2_emissions,emissions,6706,6 706.00,Teq CO2,18908.0,15.0,6 706.00,verifie,gemma3:4b,2026-11-16T08:32:01
+116,scope_3_emissions,emissions,574000,574,ktonnes de CO2,18908.0,15.0,574 130,verifie,gemma3:4b,2026-11-16T08:32:01
+116,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-16T08:34:48
+116,esg_goals,objectifs,Réduire la consommation d’électricité des magasins ; Diminuer la consommation de fioul de la flotte de véhicules ; Réduire la consommation Poids Lourds (km au 100),Réduire la consommation d’électricité des magasins ; Diminuer la consommation de fioul de la flotte de véhicules ; Réduire la consommation Poids Lourds (km au 100),,18908.0,15.0,Réduire la consommation d’électricité des magasins ; Diminuer la consommation de fioul de la flotte de véhicules ; Réduire la consommation Poids Lourds (km au 100),approche,gemma3:4b,2026-11-16T08:34:48
+116,has_sustainability_policy,politique,oui,oui,,18878.0,2.0,NOTRE POLITIQUE RSE Notre démarche RSE 10,verifie,gemma3:4b,2026-11-16T08:37:50
+116,climate_risk_management,politique,La matrice de matérialité,La matrice de matérialité,,18898.0,10.0,L’objectif était d’identifier les risques en fonction de leur niveau d’importance et d’urgence au travers de la matrice de matérialité.,verifie,gemma3:4b,2026-11-16T08:37:50
+116,certifications,certifications,HVE,HVE,,18942.0,26.0,"La certification HVE est une démarche volontaire destinée aux exploitants ayant un itinéraire technique à bas niveau d’impact sur l’environnement, limitant le recours aux intrants et qui veulent valoriser leurs bonnes pratiques.",verifie,gemma3:4b,2026-11-16T08:39:45
+117,company_name,identite,Verallia,Verallia,,19054.0,32.0,Verallia,verifie,gemma3:4b,2026-11-16T09:05:00
+117,siren,identite,812163913,812163913,,19097.0,47.0,R.C.S. Nanterre 812 163 913,verifie,gemma3:4b,2026-11-16T09:05:00
+117,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T09:05:00
+117,vat_number,identite,FR64812163913,FR64812163913,,19097.0,47.0,FR64812163913,verifie,gemma3:4b,2026-11-16T09:05:00
+117,country,identite,France,France,,19061.0,35.0,France,verifie,gemma3:4b,2026-11-16T09:05:00
+117,region,identite,Nanterre,Nanterre,,19097.0,47.0,Nanterre,verifie,gemma3:4b,2026-11-16T09:05:00
+117,industry_sector,identite,viticole,viticole,,19061.0,35.0,viticole,verifie,gemma3:4b,2026-11-16T09:05:00
+117,number_of_employees,effectifs,68,68,millions,19091.0,45.0,Nombre de nationalités des salariés présentes au sein du Groupe,verifie,gemma3:4b,2026-11-16T09:07:34
+117,turnover,finances,3904,3 904,millions d'euros,18987.0,6.0,3 904 M€,verifie,gemma3:4b,2026-11-16T09:10:12
+117,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T09:10:12
+117,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T09:10:12
+117,total_emissions_tCO2e,emissions,2625000,2 625,ktonnes CO2,18995.0,10.0,Émissions de CO2 scopes 1 et 2 en kilotonnes CO2 3 090 en 2019 2 603 2 625 1 669,invalide,gemma3:4b,2026-11-16T09:13:56
+117,scope_1_emissions,emissions,1669000,1 669,ktonnes CO2,18995.0,10.0,Émissions de CO2 scopes 1 et 2 en kilotonnes CO2 3 090 en 2019 2 603 2 625 1 669,verifie,gemma3:4b,2026-11-16T09:13:56
+117,scope_2_emissions,emissions,2625000,2 625,ktonnes CO2,18995.0,10.0,Émissions de CO2 scopes 1 et 2 en kilotonnes CO2 3 090 en 2019 2 603 2 625 1 669,invalide,gemma3:4b,2026-11-16T09:13:56
+117,scope_3_emissions,emissions,1765000,1 765,ktonnes CO2,18995.0,10.0,Émissions de CO2 scope 3 en kilotonnes CO2 1 765 en 20193 1 534 < 1 751 < 1 112,verifie,gemma3:4b,2026-11-16T09:13:56
+117,carbon_neutrality_target_year,objectifs,2050,2050,,19025.0,22.0,atteindre la neutralité carbone en 2050,verifie,gemma3:4b,2026-11-16T09:16:20
+117,esg_goals,objectifs,"réduction de 15,8 % par rapport à 2019","réduction de 15,8 % par rapport à 2019",%,19025.0,22.0,"réduction de 15,8 % par rapport à 2019",verifie,gemma3:4b,2026-11-16T09:16:20
+117,has_sustainability_policy,politique,oui,oui,,18984.0,4.0,"Nous avons besoin de toutes les collaborations possibles pour atteindre nos objectifs. C’est ce que nous avons souhaité exprimer dans ce rapport en mettant en avant l’engagement des équipes Verallia, de nos clients qui sont dans une logique de cocréation pour des produits écoconçus, et de nos fournisseurs avec lesquels nous partageons nos ambitions RSE.",verifie,gemma3:4b,2026-11-16T09:19:37
+111,company_name,identite,Siparex,Siparex,,18467.0,25.0,La stratégie d’engagement actionnarial du Groupe couvre 100 % des activités du Groupe Siparex.,verifie,gemma3:4b,2026-11-16T04:54:01
+111,siren,identite,,,,,,,absent,gemma3:4b,2026-11-16T04:54:01
+111,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T04:54:01
+111,vat_number,identite,FR,FR,,18410.0,11.0,FR,invalide,gemma3:4b,2026-11-16T04:54:01
+111,country,identite,France,France,,,,,non_verifie,gemma3:4b,2026-11-16T04:54:01
+111,region,identite,Provence-Alpes-Côte d'Azur,Provence-Alpes-Côte d'Azur,,18410.0,11.0,Provence-Alpes-Côte d'Azur,verifie,gemma3:4b,2026-11-16T04:54:01
+111,industry_sector,identite,énergie,énergie,,18410.0,11.0,transition énergétique,verifie,gemma3:4b,2026-11-16T04:54:01
+111,number_of_employees,effectifs,226,226,sociétés,18416.0,12.0,Sur 226 sociétés interrogées,verifie,gemma3:4b,2026-11-16T04:56:16
+111,turnover,finances,54,54 millions d’euros,millions d’euros,18428.0,16.0,Sur 226 sociétés interrogées (avec un taux de réponse variant entre 55 et 80 %) : Chiffres clés,approche,gemma3:4b,2026-11-16T04:58:56
+111,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T04:58:56
+111,ebitda,finances,0.06,"0,06 GWH/M€",GWH/M€,18437.0,18.0,"Section C : 0,06 GWH/M€",verifie,gemma3:4b,2026-11-16T04:58:56
+111,total_emissions_tCO2e,emissions,318849,"318 849,1",tCO2eq,,,"318 849,1 TEQCO2",non_verifie,gemma3:4b,2026-11-16T05:02:22
+111,scope_1_emissions,emissions,38259,"38 259,4",tCO2eq,18436.0,18.0,"38 259,4 tCO2eq",approche,gemma3:4b,2026-11-16T05:02:22
+111,scope_2_emissions,emissions,5533,"5 533,3",tCO2eq,18436.0,18.0,"5 533,3 tCO2eq",approche,gemma3:4b,2026-11-16T05:02:22
+111,scope_3_emissions,emissions,275056,"275 056,4",tCO2eq,18436.0,18.0,"275 056,4 tCO2eq",approche,gemma3:4b,2026-11-16T05:02:22
+111,carbon_neutrality_target_year,objectifs,,100%,%,18395.0,6.0,Engagements de réduction de l’intensité carbone*** 14 % 17 % +23 % 25 % 75 %,invalide,gemma3:4b,2026-11-16T05:05:23
+111,esg_goals,objectifs,75%,75%,%,18395.0,6.0,Engagements de réduction de l’intensité carbone*** 14 % 17 % +23 % 25 % 75 %,verifie,gemma3:4b,2026-11-16T05:05:23
+111,has_sustainability_policy,politique,oui,oui,,18459.0,23.0,"En complément de la politique ESG du Groupe, pour nos fonds article 8 SFDR, engagements d’investissement durable et définition de priorités d’impact en cohérence avec les moyens internes et externes d’accompagnement opérationnels et stratégiques mobilisables pour transformer les entreprises cibles.",verifie,gemma3:4b,2026-11-16T05:08:07
+111,climate_risk_management,politique,outil propriétaire d’évaluation de la matérialité des risques climatiques. Ce dernier évalue à la fois le profil de risques climatiques de l’opportunité d’investissement et sa maturité en matière de gestion des risques physiques et de transition liés au changement climatique.,outil propriétaire d’évaluation de la matérialité des risques climatiques. Ce dernier évalue à la fois le profil de risques climatiques de l’opportunité d’investissement et sa maturité en matière de gestion des risques physiques et de transition liés au changement climatique.,,18481.0,30.0,Ce dernier évalue à la fois le profil de risques climatiques de l’opportunité d’investissement et sa maturité en matière de gestion des risques physiques et de transition liés au changement climatique.,verifie,gemma3:4b,2026-11-16T05:08:07
+111,certifications,certifications,FSCTM,FSCTM,,18412.0,11.0,"garantissant que le bois, le caoutchouc, le carton ou les papiers utilisés sont issus de filières gérées de façon responsable.",verifie,gemma3:4b,2026-11-16T05:09:45
+122,company_name,identite,Crédit Agricole La Réunion – Mayotte,Crédit Agricole La Réunion – Mayotte,,19964.0,6.0,Le Groupe Crédit Agricole,verifie,gemma3:4b,2026-11-16T12:54:57
+122,siren,identite,817723687,817 723 687,,20227.0,114.0,R.C.S. Nanterre,verifie,gemma3:4b,2026-11-16T12:54:57
+122,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T12:54:57
+122,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-16T12:54:57
+122,country,identite,France,France,,20227.0,114.0,www.ey.com/fr,verifie,gemma3:4b,2026-11-16T12:54:57
+122,region,identite,Paris-La Défense,Paris-La Défense,,20227.0,114.0,TSA 14444 92037,verifie,gemma3:4b,2026-11-16T12:54:57
+122,industry_sector,identite,banque,banque,,19964.0,6.0,Le Crédit Agricole est né de l’entraide entre agriculteurs,approche,gemma3:4b,2026-11-16T12:54:57
+122,number_of_employees,effectifs,958,958,collaborateurs,19970.0,12.0,La Caisse régionale de La Réunion –Mayotte compte 958 collaborateurs dont : 611 femmes 347 hommes,verifie,gemma3:4b,2026-11-16T12:56:53
+122,turnover,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T12:59:16
+122,net_income,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T12:59:16
+122,ebitda,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T12:59:16
+122,total_emissions_tCO2e,emissions,797,797,TéqCO2,20009.0,30.0,9 797 TéqCO2,verifie,gemma3:4b,2026-11-16T13:01:42
+122,scope_1_emissions,emissions,2000,2,ktonnes de CO2,19999.0,27.0,2 %,verifie,gemma3:4b,2026-11-16T13:01:42
+122,scope_2_emissions,emissions,75000,75,ktonnes de CO2,20009.0,30.0,75 %,verifie,gemma3:4b,2026-11-16T13:01:42
+122,scope_3_emissions,emissions,23000,23,ktonnes de CO2,20009.0,30.0,23 %,verifie,gemma3:4b,2026-11-16T13:01:42
+122,carbon_neutrality_target_year,objectifs,2050,2050,years,20014.0,33.0,Groupe de contribuer à atteindre la neutralité carbone à horizon 2050,verifie,gemma3:4b,2026-11-16T13:04:00
+122,esg_goals,objectifs,18%,18%,%,20016.0,33.0,avoir 18 % des actifs sous gestion dans des fonds/mandats explicitement alignés sur les objectifs Net Zéro 2050 d’ici à 2025,approche,gemma3:4b,2026-11-16T13:04:00
+122,has_sustainability_policy,politique,oui,oui,,20018.0,34.0,"La stratégie climat de Crédit Agricole, précisée en 2022 et enrichie en décembre 2023, repose ainsi sur l’équation suivante : (i) déployer massivement des financements et investissements dans les énergies renouvelables, les infrastructures bas-carbone, les technologies propres et les projets d’efficacité énergétique, (ii) accompagner tous les clients dans leurs transitions et (iii) cesser tout financement de nouveaux projets d’extraction d’énergies fossiles et adopter une approche sélective dans l’accompagnement des énergéticiens inscrits dans cette transition.",verifie,gemma3:4b,2026-11-16T13:06:45
+122,climate_risk_management,politique,"analyse de scénarios, cartographie des risques physiques et de transition, plans d’adaptation","analyse de scénarios, cartographie des risques physiques et de transition, plans d’adaptation",,20169.0,90.0,L’identification et l’évaluation des risques physiques ont été réalisées sur la base de la méthodologie utilisée pour le reporting règlementaire Pilier 3 ESG. Cette méthodologie vise à identifier les aléas de risques auxquels les bâtiments sont exposés et évaluer les risques sur la base d’un scénario à 2050.,verifie,gemma3:4b,2026-11-16T13:06:45
+122,certifications,certifications,ISO 37001,ISO 37001,,20047.0,47.0,première certification individuelle ISO 37001,verifie,gemma3:4b,2026-11-16T13:08:21
+124,region,identite,"Toulouse, LILLE, BORDEAUX, PARIS","Toulouse, LILLE, BORDEAUX, PARIS",,21889.0,5.0,implantation de nos 3 usines et de nos 5 dépôts nous permet de réduire de manière significative le nombre de kilomètres parcourus par les transporteurs et donc par extension notre empreinte carbone.,verifie,gemma3:4b,2026-11-24T20:22:51
+124,industry_sector,identite,PVC,PVC,,21891.0,6.0,Fabricant de produits PVC depuis plus de 40 ans,verifie,gemma3:4b,2026-11-24T20:22:51
+124,number_of_employees,effectifs,88843,88 843,millions d'euros,,,"Nous sommes convaincus que notre entreprise a un rôle important à jouer dans la construction d'un avenir plus durable, et nous prenons cet engagement très au sérieux.",non_verifie,gemma3:4b,2026-11-24T20:26:09
+124,turnover,finances,88843,88 843,millions d'euros,,,"Le groupe MEP s’engage à préserver l’environnement. Dans une industrie jugée trop polluante et consommatrice d’énergie, nous sommes conscients que pour continuer à évoluer elle se doit de préserver l’environnement qui l’entoure.",non_verifie,gemma3:4b,2026-11-24T20:30:01
+124,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-24T20:30:01
+124,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-24T20:30:01
+124,total_emissions_tCO2e,emissions,,,ktonnes,,,,absent,gemma3:4b,2026-11-24T20:33:07
+124,scope_1_emissions,emissions,,,ktonnes,,,,absent,gemma3:4b,2026-11-24T20:33:07
+124,scope_2_emissions,emissions,,,ktonnes,,,,absent,gemma3:4b,2026-11-24T20:33:07
+124,scope_3_emissions,emissions,,,ktonnes,,,,absent,gemma3:4b,2026-11-24T20:33:07
+124,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-24T20:35:02
+124,esg_goals,objectifs,2050 ; Réduire de 50 % nos émissions de CO2,2050 ; Réduire de 50 % nos émissions de CO2,,21887.0,4.0,,approche,gemma3:4b,2026-11-24T20:35:02
+124,has_sustainability_policy,politique,oui,oui,,21889.0,5.0,NOTRE STRATÉGIE RSE • Limiter le transport et l’impact de notre activité sur l’environnement,verifie,gemma3:4b,2026-11-24T20:37:45
+124,climate_risk_management,politique,"réduire de manière significative le nombre de kilomètres parcourus par les transporteurs et donc par extension notre empreinte carbone. Afin d’éviter les déplacements, nous optons pour les réunions en visioconférence. Des salles de réunion sont aménagées avec le matériel nécessaire.","réduire de manière significative le nombre de kilomètres parcourus par les transporteurs et donc par extension notre empreinte carbone. Afin d’éviter les déplacements, nous optons pour les réunions en visioconférence. Des salles de réunion sont aménagées avec le matériel nécessaire.",,21889.0,5.0,"L’implantation de nos 3 usines et de nos 5 dépôts nous permet de réduire de manière significative le nombre de kilomètres parcourus par les transporteurs et donc par extension notre empreinte carbone. Afin d’éviter les déplacements, nous optons pour les réunions en visioconférence.",verifie,gemma3:4b,2026-11-24T20:37:45
+124,certifications,certifications,,,,,,,absent,gemma3:4b,2026-11-24T20:39:07
+125,company_name,identite,SFMI,SFMI,,21915.0,11.0,Le groupe SFMI,verifie,gemma3:4b,2026-11-24T20:45:11
+125,siren,identite,306600009,306600009,,,,306600009 RCS Ville,invalide,gemma3:4b,2026-11-24T20:45:11
+125,siret,identite,,,,,,,absent,gemma3:4b,2026-11-24T20:45:11
+125,vat_number,identite,FR12345678901,FR12345678901,,,,FR12345678901,non_verifie,gemma3:4b,2026-11-24T20:45:11
+125,country,identite,France,France,,21903.0,4.0,Charquemont fusion de Laquor et FMI,verifie,gemma3:4b,2026-11-24T20:45:11
+125,region,identite,Charquemont,Charquemont,,21903.0,4.0,Charquemont fusion de Laquor et FMI,verifie,gemma3:4b,2026-11-24T20:45:11
+125,industry_sector,identite,"galvanoplastie, la tribofinition","galvanoplastie, la tribofinition",,21908.0,7.0,"galvanoplastie, la tribofinition consomment de l’eau",verifie,gemma3:4b,2026-11-24T20:45:11
+125,number_of_employees,effectifs,,SFMI,groupe consolidé au niveau mondial,21909.0,8.0,Le groupe SFMI s’est engagé à sensibiliser ses collaborateurs aux enjeux du changement climatiques à travers les ateliers « fresques du climat ».,invalide,gemma3:4b,2026-11-24T20:47:35
+125,turnover,finances,88843,88 843,millions d'euros,,,a. Apprentissage dans le groupe ................................................................................................ 8,non_verifie,gemma3:4b,2026-11-24T20:49:46
+125,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-24T20:49:46
+125,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-24T20:49:46
+125,total_emissions_tCO2e,emissions,2759,2759,tCO2e,21909.0,8.0,Le groupe SFMI a émis 2759 tCO2 en 2022.,verifie,gemma3:4b,2026-11-24T20:52:07
+125,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-24T20:52:07
+125,scope_2_emissions,emissions,2759,2759,tCO2e,21909.0,8.0,Le groupe SFMI a émis 2759 tCO2 en 2022.,verifie,gemma3:4b,2026-11-24T20:52:07
+125,scope_3_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-24T20:52:07
+125,carbon_neutrality_target_year,objectifs,2030,2030,%,21909.0,8.0,Pour se conformer à un objectif de réduction de -55% d’ici 2030,verifie,gemma3:4b,2026-11-24T20:54:18
+125,esg_goals,objectifs,10%,10%,chaque année,21909.0,8.0,Le groupe SFMI s’est engagé à sensibiliser ses collaborateurs aux enjeux du changement climatiques à travers les ateliers « fresques du climat » et souhaite diminuer de 10% chaque année.,approche,gemma3:4b,2026-11-24T20:54:18
+125,has_sustainability_policy,politique,oui,oui,,21902.0,4.0,"Le groupe SFMI a actualisé sa politique RSE en 2024. Sa vision : « Créer durablement, innover avec respect »",verifie,gemma3:4b,2026-11-24T20:56:32
+125,climate_risk_management,politique,,,,,,,absent,gemma3:4b,2026-11-24T20:56:32
+125,certifications,certifications,RJC COP,RJC COP,,21902.0,4.0,L’engagement RSE du groupe s’est matérialisé par l’obtention de la certification RJC COP en 2024,verifie,gemma3:4b,2026-11-24T20:58:04
+126,company_name,identite,Interstiss,Interstiss,,21916.0,2.0,Interstiss,verifie,gemma3:4b,2026-11-24T21:08:48
+126,siren,identite,9343175300017,9343175300017,,,,,invalide,gemma3:4b,2026-11-24T21:08:48
+126,siret,identite,38017000100001,38017000100001,,,,,non_verifie,gemma3:4b,2026-11-24T21:08:48
+126,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-24T21:08:48
+126,country,identite,France,France,,21918.0,4.0,,verifie,gemma3:4b,2026-11-24T21:08:48
+126,region,identite,Paris,Paris,,,,,non_verifie,gemma3:4b,2026-11-24T21:08:48
+126,industry_sector,identite,textile,textile,,21918.0,4.0,textile,verifie,gemma3:4b,2026-11-24T21:08:48
+126,number_of_employees,effectifs,88843,88 843,employés,,,88 843,non_verifie,gemma3:4b,2026-11-24T21:11:02
+126,turnover,finances,8.33,8.33,millions d’euros,21922.0,7.0,8.33 de turnover (1 entrée / 3 sorties),verifie,gemma3:4b,2026-11-24T21:12:51
+126,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-24T21:12:51
+126,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-24T21:12:51
+126,total_emissions_tCO2e,emissions,88843000,88 843,ktonnes de CO2,,,88 843,non_verifie,gemma3:4b,2026-11-24T21:15:45
+126,scope_1_emissions,emissions,,,ktonnes de CO2,,,,absent,gemma3:4b,2026-11-24T21:15:45
+126,scope_2_emissions,emissions,-22000,-22%,ktonnes de CO2,21922.0,7.0,-22% litre d’eau utilisé grâce à notre processus par sublimation,verifie,gemma3:4b,2026-11-24T21:15:45
+126,scope_3_emissions,emissions,,,ktonnes de CO2,,,,absent,gemma3:4b,2026-11-24T21:15:45
+126,carbon_neutrality_target_year,objectifs,2025,2025,,21919.0,4.0,LA FORMALISATION DE NOS BONNES PRATIQUES Quels impacts ? Interstiss s’engage donc à améliorer ses pratiques afin de participer à l’essor d’une filière textile française plus durable et responsable En 2025.,approche,gemma3:4b,2026-11-24T21:18:12
+126,esg_goals,objectifs,0,0,accident,21926.0,9.0,Objectif 0 accident pour la 5e année consécutive 2024,approche,gemma3:4b,2026-11-24T21:18:12
+117,climate_risk_management,politique,"analyse des scénarios climatiques a été lancée avec AXA Climate fin 2023. Cette analyse se découpe en deux études complémentaires : l’une dite « analyse des risques physiques », pour analyser des risques pouvant impacter ses actifs dans les scénarios les plus pessimistes du changement climatique ; l’autre, dite « analyse des risques de transition », pour identifier les risques et opportunités auxquels le Groupe pourrait être exposé dans le cadre de la transition vers une économie bas-carbone.","analyse des scénarios climatiques a été lancée avec AXA Climate fin 2023. Cette analyse se découpe en deux études complémentaires : l’une dite « analyse des risques physiques », pour analyser des risques pouvant impacter ses actifs dans les scénarios les plus pessimistes du changement climatique ; l’autre, dite « analyse des risques de transition », pour identifier les risques et opportunités auxquels le Groupe pourrait être exposé dans le cadre de la transition vers une économie bas-carbone.",,19034.0,25.0,"D É C A R B O N E R N O S A C T I V I T É S Adapter nos sites au changement climatique Verallia a souhaité disposer d’une vision complète et détaillée de l’exposition, de la vulnérabilité et de la résilience du Groupe face au changement climatique tel qu’il est défini dans le référentiel international du GIEC.",verifie,gemma3:4b,2026-11-16T09:19:37
+117,certifications,certifications,ISO 14001,ISO 14001,,19028.0,23.0,certification ISO 50001 (management de l’énergie),verifie,gemma3:4b,2026-11-16T09:21:29
+119,company_name,identite,OTHUA,OTHUA,,19233.0,6.0,OTHUA,verifie,gemma3:4b,2026-11-16T10:29:36
+119,siren,identite,,XXX XXX XXX RCS Ville,,,,XXX XXX XXX RCS Ville,invalide,gemma3:4b,2026-11-16T10:29:36
+119,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T10:29:36
+119,vat_number,identite,FR,FR,,19233.0,6.0,FR,invalide,gemma3:4b,2026-11-16T10:29:36
+119,country,identite,France,France,,19233.0,6.0,hexagonal,verifie,gemma3:4b,2026-11-16T10:29:36
+119,region,identite,Ville,Ville,,19233.0,6.0,hexagonal,verifie,gemma3:4b,2026-11-16T10:29:36
+119,industry_sector,identite,bureau d’études,bureau d’études,,19267.0,42.0,bureau d’études,verifie,gemma3:4b,2026-11-16T10:29:36
+119,number_of_employees,effectifs,,,nombre,,,,absent,gemma3:4b,2026-11-16T10:31:25
+119,turnover,finances,40,40 M€,millions d'euros,19232.0,5.0,OTHUA réalise un chiffre d’affaires de plus de 40 M€.,verifie,gemma3:4b,2026-11-16T10:33:35
+119,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-16T10:33:35
+119,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T10:33:35
+119,total_emissions_tCO2e,emissions,1024,1024,tonnes,19257.0,31.0,1024 tonnes de CO2 ont été émises par l’entreprise en 2022.,verifie,gemma3:4b,2026-11-16T10:35:45
+119,scope_1_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-16T10:35:45
+119,scope_2_emissions,emissions,8.54,"8,54",tonnes,,,"consommation d’électricité, de gaz, etc.",non_verifie,gemma3:4b,2026-11-16T10:35:45
+119,scope_3_emissions,emissions,999,"999,40",tonnes,19257.0,31.0,déplacements professionnels des salariés.,verifie,gemma3:4b,2026-11-16T10:35:45
+119,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-16T10:37:45
+119,esg_goals,objectifs,réduire de 20% les émissions de GES d'ici 2025 ; atteindre la neutralité carbone d'ici 2050,réduire de 20% les émissions de GES d'ici 2025 ; atteindre la neutralité carbone d'ici 2050,,,,atteindre la neutralité carbone d’ici 2050,non_verifie,gemma3:4b,2026-11-16T10:37:45
+119,has_sustainability_policy,politique,oui,oui,,19237.0,10.0,OTHUA a un taux de turn-over très faible.,verifie,gemma3:4b,2026-11-16T10:39:58
+119,climate_risk_management,politique,,,,,,,absent,gemma3:4b,2026-11-16T10:39:58
+119,certifications,certifications,ISO 14001,ISO 14001,,19281.0,58.0,6 d’une certification ISO 14001 de leur système de management environnemental,verifie,gemma3:4b,2026-11-16T10:40:58
+121,company_name,identite,Confédération Nationale du Crédit Mutuel,Confédération Nationale du Crédit Mutuel,,19942.0,101.0,Confédération Nationale du Crédit Mutuel Exercice clos le 31 décembre 2023 Rapport du vérificateur indépendant sur la déclaration consolidée de performance extra-financière,verifie,gemma3:4b,2026-11-16T11:59:11
+121,siren,identite,,,,,,,absent,gemma3:4b,2026-11-16T11:59:11
+121,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T11:59:11
+121,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-16T11:59:11
+121,country,identite,France,France,,19615.0,8.0,Crédit Mutuel adhère ainsi pleinement et défend les sept principes coopératifs de l’Alliance coopérative internationale,verifie,gemma3:4b,2026-11-16T11:59:11
+121,region,identite,Paris,Paris,,19615.0,8.0,Crédit Mutuel le promeut en étant actif dans les organisations coopératives françaises et internationales,verifie,gemma3:4b,2026-11-16T11:59:11
+121,industry_sector,identite,Banque,Banque,,19834.0,71.0,G47.54 - Commerce de détail d’appareils électroménagers en magasin spécialisé,verifie,gemma3:4b,2026-11-16T11:59:11
+121,number_of_employees,effectifs,475075,475 075,tonnes équivalent CO2,19723.0,40.0,total des émissions se stabilise à 475 075 tonnes équivalent CO2,verifie,gemma3:4b,2026-11-16T12:02:07
+121,turnover,finances,18701,18 701,M€,19609.0,6.0,PNB : 18 701 M€,verifie,gemma3:4b,2026-11-16T12:05:11
+121,net_income,finances,4571,4 571,M€,19609.0,6.0,Résultat net part du groupe : 4 571 M€,verifie,gemma3:4b,2026-11-16T12:05:11
+121,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T12:05:11
+121,total_emissions_tCO2e,emissions,475075,475 075,tonnes équivalent CO2,19723.0,40.0,total des émissions se stabilise à 475 075 tonnes équivalent CO2,verifie,gemma3:4b,2026-11-16T12:09:01
+121,scope_1_emissions,emissions,27097,27 097,tonnes équivalent CO2,19726.0,41.0,Émissions directes de gaz à effet de serre (scope 1) 27 097,approche,gemma3:4b,2026-11-16T12:09:01
+121,scope_2_emissions,emissions,435757,435 757,tonnes équivalent CO2,19726.0,41.0,Émissions indirectes de gaz à effet de serre (scope 3) 435 757,invalide,gemma3:4b,2026-11-16T12:09:01
+121,scope_3_emissions,emissions,14162,14 162,tonnes équivalent CO2,19726.0,41.0,Émissions indirectes de gaz à effet de serre (scope 3) 14 162,approche,gemma3:4b,2026-11-16T12:09:01
+121,carbon_neutrality_target_year,objectifs,2050,2050,,19633.0,15.0,neutralité carbone à horizon 2050,verifie,gemma3:4b,2026-11-16T12:12:06
+121,esg_goals,objectifs,réduire de 30 % l’empreinte carbone de ses financements dans le secteur Pétrole & Gaz d’ici à 2030,réduire de 30 % l’empreinte carbone de ses financements dans le secteur Pétrole & Gaz d’ici à 2030,%,19682.0,30.0,réduire de 30 % l’empreinte carbone de ses financements dans le secteur Pétrole & Gaz d’ici à 2030,verifie,gemma3:4b,2026-11-16T12:12:06
+121,has_sustainability_policy,politique,oui,oui,,19629.0,13.0,Un administrateur référent sur les sujets climatiques et RSE y siège.,verifie,gemma3:4b,2026-11-16T12:14:41
+121,climate_risk_management,politique,La notion d’impacts et de dépendances à la biodiversité et aux services écosystémiques a permis de construire une première approche d’analyse.,La notion d’impacts et de dépendances à la biodiversité et aux services écosystémiques a permis de construire une première approche d’analyse.,,19669.0,27.0,La notion d’impacts et de dépendances à la biodiversité et aux services écosystémiques a permis de construire une première approche d’analyse.,verifie,gemma3:4b,2026-11-16T12:14:41
+121,certifications,certifications,,,,,,,absent,gemma3:4b,2026-11-16T12:16:46
+123,company_name,identite,SERFIM,SERFIM,,20284.0,24.0,SERFIM,verifie,gemma3:4b,2026-11-16T13:42:21
+123,siren,identite,,XXXXXXXXXXXX RCS Ville,,20284.0,24.0,SERFIM,invalide,gemma3:4b,2026-11-16T13:42:21
+123,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T13:42:21
+123,vat_number,identite,FR,FR,,20284.0,24.0,FR,invalide,gemma3:4b,2026-11-16T13:42:21
+123,country,identite,France,France,,20427.0,94.0,France,verifie,gemma3:4b,2026-11-16T13:42:21
+123,region,identite,Ville,Ville,,,,Ville,non_verifie,gemma3:4b,2026-11-16T13:42:21
+123,industry_sector,identite,aménagement des territoires,aménagement des territoires,,20277.0,19.0,aménagement des territoires,verifie,gemma3:4b,2026-11-16T13:42:21
+123,number_of_employees,effectifs,582,582,embauches en 2023,20258.0,11.0,582 embauches en 2023,verifie,gemma3:4b,2026-11-16T13:44:53
+123,turnover,finances,582,582 M€,millions d'euros,20257.0,10.0,582 M€ de chiffre d’affaires,verifie,gemma3:4b,2026-11-16T13:48:17
+123,net_income,finances,16.7,"16,7 M€",millions d'euros,20257.0,10.0,"16,7 M€ de résultat",verifie,gemma3:4b,2026-11-16T13:48:17
+123,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T13:48:17
+123,total_emissions_tCO2e,emissions,11900,11 900,tCO2e,20367.0,62.0,Trajectoire globale ..............................11 900 tCO2e Scopes 1 et 2……….,invalide,gemma3:4b,2026-11-16T13:52:15
+123,scope_1_emissions,emissions,16,16,tCO2e,20362.0,60.0,Scope 3.........................(2°C) -25% soit 16 tCO2e,invalide,gemma3:4b,2026-11-16T13:52:15
+123,scope_2_emissions,emissions,1720,1720,tCO2e,20367.0,62.0,"Scopes 1 et 2...........(1,5°C) -42% soit 1720 tCO2e Scope 3……….",invalide,gemma3:4b,2026-11-16T13:52:15
+123,scope_3_emissions,emissions,3200,3200,tCO2e,20367.0,62.0,Scope 3.......................(2°C) -25% soit 3200 tCO2e,verifie,gemma3:4b,2026-11-16T13:52:15
+123,carbon_neutrality_target_year,objectifs,2030,2030,,20246.0,4.0,2030 représente un horizon clé...,verifie,gemma3:4b,2026-11-16T13:55:15
+123,esg_goals,objectifs,réduire nos émissions de CO2 de 40% pour les scopes 1 et 2 et de 25% pour le scope 3,réduire nos émissions de CO2 de 40% pour les scopes 1 et 2 et de 25% pour le scope 3,,20246.0,4.0,"réduire nos émissions de CO2 de 40% pour les scopes 1 et 2 et de 25% pour le scope 3, afin de respecter les Accords de Paris",verifie,gemma3:4b,2026-11-16T13:55:15
+123,has_sustainability_policy,politique,oui,oui,,20273.0,18.0,NOTRE GOUVERNANCE RSE EN 2023 Notre ambition • Embarquer l’ensemble de nos collaboratrices et collaborateurs • Coconstruire avec nos parties prenantes externes,verifie,gemma3:4b,2026-11-16T13:58:24
+123,climate_risk_management,politique,analyse et cartographie des risques pour l’entreprise avec un focus sur la cybersécurité,analyse et cartographie des risques pour l’entreprise avec un focus sur la cybersécurité,,20265.0,14.0,2020 : analyse et cartographie des risques pour l’entreprise avec un focus sur la cybersécurité,verifie,gemma3:4b,2026-11-16T13:58:24
+123,certifications,certifications,ISO 14001,ISO 14001,,20526.0,144.0,9 sociétés certifiées ISO 14001 (management environnemental),approche,gemma3:4b,2026-11-16T14:01:35
+124,company_name,identite,Groupe MEP,Groupe MEP,,21889.0,5.0,Groupe MEP,verifie,gemma3:4b,2026-11-24T20:22:51
+124,siren,identite,,XXXXXXXXXX RCS Toulouse,,,,XXXXXXXXXX RCS Toulouse,invalide,gemma3:4b,2026-11-24T20:22:51
+124,siret,identite,,,,,,,absent,gemma3:4b,2026-11-24T20:22:51
+124,vat_number,identite,,,,,,,absent,gemma3:4b,2026-11-24T20:22:51
+124,country,identite,France,France,,21889.0,5.0,partout en France,verifie,gemma3:4b,2026-11-24T20:22:51
+118,company_name,identite,Société anonyme coopérative de pharmaciens d’officine à Directoire et Conseil de Surveillance,Société anonyme coopérative de pharmaciens d’officine à Directoire et Conseil de Surveillance,,19100.0,2.0,Société anonyme coopérative de pharmaciens d’officine à Directoire et Conseil de Surveillance,verifie,gemma3:4b,2026-11-16T09:48:53
+118,siren,identite,754801348,754 801 348,,19100.0,2.0,Siège social : Technopôle de Nancy Brabois 5 allée de Saint-Cloud 54600 Villers-lès-Nancy 754 801 348 RCS NANCY,verifie,gemma3:4b,2026-11-16T09:48:53
+118,siret,identite,,,,,,,absent,gemma3:4b,2026-11-16T09:48:53
+118,vat_number,identite,FR,FR,,19198.0,40.0,,invalide,gemma3:4b,2026-11-16T09:48:53
+118,country,identite,France,France,,19100.0,2.0,Technopôle de Nancy Brabois 5 allée de Saint-Cloud 54600 Villers-lès-Nancy,verifie,gemma3:4b,2026-11-16T09:48:53
+118,region,identite,Nancy,Nancy,,19100.0,2.0,Technopôle de Nancy Brabois 5 allée de Saint-Cloud 54600 Villers-lès-Nancy,verifie,gemma3:4b,2026-11-16T09:48:53
+118,industry_sector,identite,pharmaceutique,pharmaceutique,,19198.0,40.0,,verifie,gemma3:4b,2026-11-16T09:48:53
+118,number_of_employees,effectifs,1867,1 867,salariés,19200.0,41.0,"ÉGALITÉ DES CHANCES, DIVERSITÉ, INCLUSION ET PRÉCARITE Promouvoir l’égalité de traitement femmes-hommes L’effectif du Groupe WELCOOP au 31 décembre 2023 est de 1 867 salariés (1 843 salariés en Équivalent Temps Plein – ETP) contre 1 827 salariés (1 802 salariés en Équivalent Temps Plein – ETP) en 2022.",verifie,gemma3:4b,2026-11-16T09:51:26
+118,turnover,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T09:53:50
+118,net_income,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T09:53:50
+118,ebitda,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-16T09:53:50
+118,total_emissions_tCO2e,emissions,106338,106 338,tonnes,19164.0,31.0,"Compte tenu de la difficulté d'appréhender l'ensemble des gaz à effet de serre indirects (scope 3), cette information revêt un caractère potentiellement incertain.",invalide,gemma3:4b,2026-11-16T09:56:34
+118,scope_1_emissions,emissions,3316,3 316,tonnes,19164.0,31.0,Scopes 1 - Émissions directes de l'entreprise 3 316,verifie,gemma3:4b,2026-11-16T09:56:34
+118,scope_2_emissions,emissions,191,191,tonnes,19164.0,31.0,Scopes 2 - Émissions indirectes de l'entreprise liées à la consommation d'énergies 191,approche,gemma3:4b,2026-11-16T09:56:34
+118,scope_3_emissions,emissions,102831,102 831,tonnes,19164.0,31.0,Scope 3 - Autres émissions indirectes 102 831,verifie,gemma3:4b,2026-11-16T09:56:34
+118,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-16T09:58:49
+118,esg_goals,objectifs,1 contribution de la Coopérative par enjeu sur 5 ans (2023-2027),1 contribution de la Coopérative par enjeu sur 5 ans (2023-2027),,19117.0,13.0,1 contribution de la Coopérative par enjeu sur 5 ans (2023-2027),verifie,gemma3:4b,2026-11-16T09:58:49
+118,has_sustainability_policy,politique,oui,oui,,19112.0,10.0,• Mettre la RSE au cœur de nos stratégies avec une Gouvernance dédiée • Avoir une démarche éthique des affaires robustes,verifie,gemma3:4b,2026-11-16T10:01:16
+118,climate_risk_management,politique,Pas d'information,Pas d'information,,,,,non_verifie,gemma3:4b,2026-11-16T10:01:16
+118,certifications,certifications,ISO 27001 ; HDS,ISO 27001 ; HDS,,19136.0,21.0,certifiés Iso 27001 et bénéficiant de l’agrément HDS au regard de la sécurisation des données sensibles de santé,verifie,gemma3:4b,2026-11-16T10:03:02
+120,company_name,identite,Crédit Coopératif,Crédit Coopératif,,19285.0,2.0,Crédit Coopératif,verifie,gemma3:4b,2026-11-16T11:07:58
+120,siren,identite,9003706360019,9003706360019,,,,,invalide,gemma3:4b,2026-11-16T11:07:58
+120,siret,identite,31600000700016,31600000700016,,,,,invalide,gemma3:4b,2026-11-16T11:07:58
+120,vat_number,identite,FR12345678901,FR12345678901,,,,,non_verifie,gemma3:4b,2026-11-16T11:07:58
+120,country,identite,France,France,,,,,non_verifie,gemma3:4b,2026-11-16T11:07:58
+120,region,identite,Paris,Paris,,,,,non_verifie,gemma3:4b,2026-11-16T11:07:58
+120,industry_sector,identite,Banque,Banque,,19285.0,2.0,,verifie,gemma3:4b,2026-11-16T11:07:58
+120,number_of_employees,effectifs,117141,117 141,personnes,19510.0,53.0,Nombre de salariés temps partiel inscrits 117 141,verifie,gemma3:4b,2026-11-16T11:10:30
+120,turnover,finances,606,606/1 000,millions d'euros,19302.0,8.0,606/1 000 : tel est le score d’impact RSE selon la société indépendante impak Finance,verifie,gemma3:4b,2026-11-16T11:13:07
+120,net_income,finances,13,13,millions d'euros,19302.0,8.0,13 millions d’euros,verifie,gemma3:4b,2026-11-16T11:13:07
+120,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-16T11:13:07
+120,total_emissions_tCO2e,emissions,9871,9 821,TeqCO2,19481.0,47.0,9 821 TeqCO2 contre 9 871 TeqCO2 en 2022,corrige,gemma3:4b,2026-11-16T11:17:43
+120,scope_1_emissions,emissions,0.15,0.15,TeqCO2,19481.0,47.0,Scope 1 du Bilan Carbone TeqCO2 0.15,verifie,gemma3:4b,2026-11-16T11:17:43
+120,scope_2_emissions,emissions,274,269,TeqCO2,19481.0,47.0,Scope 2 du Bilan Carbone TeqCO2 269,corrige,gemma3:4b,2026-11-16T11:17:43
+120,scope_3_emissions,emissions,9597,9 553,TeqCO2,19481.0,47.0,Scope 3 du Bilan Carbone TeqCO2 9 553,corrige,gemma3:4b,2026-11-16T11:17:43
+120,carbon_neutrality_target_year,objectifs,2025,2025,%,19332.0,15.0,Ecofi a également obtenu un très bon score au bilan carbone de financement initié par le Crédit Coopératif. Ecofi a mobilisé ses collaborateurs pendant la Semaine Européenne du Développement Durable (SEDD) sur le numérique responsable avec des objectifs de réduction de taille des dossiers et d’utilisation des mails.,approche,gemma3:4b,2026-11-16T11:21:25
+120,esg_goals,objectifs,réduire l’empreinte carbone de 10 % d’ici 2025,réduire l’empreinte carbone de 10 % d’ici 2025,%,19332.0,15.0,Ecofi a également obtenu un très bon score au bilan carbone de financement initié par le Crédit Coopératif. Ecofi a mobilisé ses collaborateurs pendant la Semaine Européenne du Développement Durable (SEDD) sur le numérique responsable avec des objectifs de réduction de taille des dossiers et d’utilisation des mails.,approche,gemma3:4b,2026-11-16T11:21:25
+120,has_sustainability_policy,politique,oui,oui,,19325.0,14.0,Travaux sur la politique RSE de la banque avec identification ● des principales orientations RSE et indicateurs stratégiques,verifie,gemma3:4b,2026-11-16T11:24:41
+120,climate_risk_management,politique,"Le risque climatique est systématiquement qualifié selon deux prismes : le risque physique : événements climatiques extrêmes et ● changement progressif de température ; le risque de transition : pollution de l’air, de l’eau, de la terre, ● réglementation CO2.","Le risque climatique est systématiquement qualifié selon deux prismes : le risque physique : événements climatiques extrêmes et ● changement progressif de température ; le risque de transition : pollution de l’air, de l’eau, de la terre, ● réglementation CO2.",,19463.0,43.0,"Le risque climatique est systématiquement qualifié selon deux prismes : le risque physique : événements climatiques extrêmes et ● changement progressif de température ; le risque de transition : pollution de l’air, de l’eau, de la terre, ● réglementation CO2.",verifie,gemma3:4b,2026-11-16T11:24:41
+120,certifications,certifications,ISO 26000,ISO 26000,,19320.0,13.0,Éclairé par les recommandations de la norme ISO 26000,verifie,gemma3:4b,2026-11-16T11:28:14
+132,siret,identite,49831000700030,49831000700030,,,,49831000700030,invalide,gemma3:4b,2026-11-25T01:35:05
+132,vat_number,identite,FR12345678901,FR12345678901,,,,FR12345678901,non_verifie,gemma3:4b,2026-11-25T01:35:05
+132,country,identite,France,France,,,,France,non_verifie,gemma3:4b,2026-11-25T01:35:05
+132,region,identite,Bordeaux,Bordeaux,,22301.0,33.0,Bordeaux,verifie,gemma3:4b,2026-11-25T01:35:05
+132,industry_sector,identite,autocars et autobus,autocars et autobus,,22273.0,5.0,univers des autocars et autobus,verifie,gemma3:4b,2026-11-25T01:35:05
+132,number_of_employees,effectifs,13,13,k,22301.0,33.0,12 % de nos effectifs.,verifie,gemma3:4b,2026-11-25T01:37:14
+132,turnover,finances,39.4,"39,4",millions d'euros,22278.0,9.0,"Chiffre d'affaires 2023 : 39,4 millions d'euros",verifie,gemma3:4b,2026-11-25T01:39:02
+132,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-25T01:39:02
+132,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-25T01:39:02
+132,total_emissions_tCO2e,emissions,366900,"366,9",ktonnes de CO2,22305.0,36.0,"Emission de Scope 4 366,9 tCO2e",verifie,gemma3:4b,2026-11-25T01:41:56
+132,scope_1_emissions,emissions,170,"170,4",tCO2e,22305.0,36.0,"Emission de GES Scope 1 : 170,4 tCO2e",verifie,gemma3:4b,2026-11-25T01:41:56
+132,scope_2_emissions,emissions,5,5,tCO2e,22305.0,36.0,Emission de GES Scope 2 : 5 tCO2e,verifie,gemma3:4b,2026-11-25T01:41:56
+132,scope_3_emissions,emissions,154,154,tCO2e,22305.0,36.0,Emission de GES Scope 3 :154 tCO2e,verifie,gemma3:4b,2026-11-25T01:41:56
+132,carbon_neutrality_target_year,objectifs,,,année,,,,absent,gemma3:4b,2026-11-25T01:44:08
+132,esg_goals,objectifs,1 véhicule,1 véhicule,véhicule,22297.0,29.0,1 véhicule,verifie,gemma3:4b,2026-11-25T01:44:08
+132,has_sustainability_policy,politique,oui,oui,,22273.0,5.0,"Nous sommes pleinement engagés dans la transition énergétique, en adoptant des pratiques qui favorisent l'utilisation de technologies et de matériaux respectueux de l'environnement.",verifie,gemma3:4b,2026-11-25T01:47:02
+132,climate_risk_management,politique,"risques liés aux transitions climatiques (tempêtes, grêle, inondations, incendies, perturbations de la chaîne d’approvisionnement, bien-être des salariés, réputation, restrictions réglementaires, risques financiers)","risques liés aux transitions climatiques (tempêtes, grêle, inondations, incendies, perturbations de la chaîne d’approvisionnement, bien-être des salariés, réputation, restrictions réglementaires, risques financiers)",,22303.0,35.0,"Bien que le Groupe BACQUEYRISSES ne soit pas directement vulnérable aux impacts physiques (élévation du niveau de la mer, réchauffement planétaire, etc.), il reste exposé aux risques liés aux transitions climatiques (tempêtes, grêle, inondations, incendies, perturbations de la chaîne d’approvisionnement, bien-être des salariés, réputation, restrictions réglementaires, risques financiers).",verifie,gemma3:4b,2026-11-25T01:47:02
+132,certifications,certifications,ISO 9001,ISO 9001,,22282.0,13.0,1925 GRI 413-1 certifié ISO 9001 depuis2021,verifie,gemma3:4b,2026-11-25T01:49:06
+133,scope_2_emissions,emissions,4.43,4.43,tonnes métriques de CO2e,22343.0,9.0,Total des émissions de gaz à effet de serre de Scope 2 en tonnes métriques de CO2e tCO2e 4.43,approche,gemma3:4b,2026-11-25T02:32:06
+133,scope_3_emissions,emissions,1322,1322,tonnes métriques de CO2e,22343.0,9.0,Total des émissions brutes de GES du Scope 3 tCO2e 1322,verifie,gemma3:4b,2026-11-25T02:32:06
+133,carbon_neutrality_target_year,objectifs,,,%,,,,absent,gemma3:4b,2026-11-25T02:34:53
+133,esg_goals,objectifs,Réduire de 25% nos émissions de CO2 d’ici fin 2026,Réduire de 25% nos émissions de CO2 d’ici fin 2026,%,22336.0,6.0,Diminution de nos émissions de CO2 de 25% d’ici fin 2026 pour PTS DUFOUR et de 13% pour TRANSFRET d’ici fin 2027,verifie,gemma3:4b,2026-11-25T02:34:53
+133,has_sustainability_policy,politique,oui,oui,,22337.0,7.0,RAPPORT RSE 2024 Mesures Nous mettons en place les pratiques suivantes permettant de remplir nos engagements et atteindre nos objectifs :,verifie,gemma3:4b,2026-11-25T02:37:54
+133,climate_risk_management,politique,"Nous mettons en place des actions concrètes dans notre stratégie d'entreprise. En parallèle, la sensibilisation à l'urgence climatique a été renforcée par la participation de notre équipe à la soirée IMPACT, un événement marquant qui a rassemblé des acteurs clés du développement durable.","Nous mettons en place des actions concrètes dans notre stratégie d'entreprise. En parallèle, la sensibilisation à l'urgence climatique a été renforcée par la participation de notre équipe à la soirée IMPACT, un événement marquant qui a rassemblé des acteurs clés du développement durable.",,22337.0,7.0,RAPPORT RSE 2024 Mesures Nous mettons en place les pratiques suivantes permettant de remplir nos engagements et atteindre nos objectifs :,verifie,gemma3:4b,2026-11-25T02:37:54
+133,certifications,certifications,"ISO 14001, ISO 9001, OEA","ISO 14001, ISO 9001, OEA",,,,,non_verifie,gemma3:4b,2026-11-25T02:39:40
+127,company_name,identite,COFATECH,COFATECH,,21942.0,2.0,COFATECH,verifie,gemma3:4b,2026-11-24T21:53:02
+127,siren,identite,88843,88843XXX RCS Ville,,21942.0,2.0,COFATECH,invalide,gemma3:4b,2026-11-24T21:53:02
+127,siret,identite,,,,,,,absent,gemma3:4b,2026-11-24T21:53:02
+127,vat_number,identite,FR,FR,,21942.0,2.0,COFATECH,invalide,gemma3:4b,2026-11-24T21:53:02
+127,country,identite,France,France,,21942.0,2.0,COFATECH,verifie,gemma3:4b,2026-11-24T21:53:02
+127,region,identite,Ville,Ville,,21942.0,2.0,COFATECH,verifie,gemma3:4b,2026-11-24T21:53:02
+127,industry_sector,identite,conditionnement de parfums et de cosmétiques,conditionnement de parfums et de cosmétiques,,21942.0,2.0,COFATECH s’engage à réduire son empreinte écologique en adoptant des pratiques durables telles que l’utilisation de matériaux d’emballage biodégradables ou recyclés,verifie,gemma3:4b,2026-11-24T21:53:02
+127,number_of_employees,effectifs,16,16,,21954.0,9.0,16,verifie,gemma3:4b,2026-11-24T21:55:15
+127,turnover,finances,88843,88 843,millions d'euros,,,COFATECH est une entreprise française spécialisée dans le développement clefs en main d’échantillons et de mini produits pour l’industrie des cosmétiques et des parfums.,non_verifie,gemma3:4b,2026-11-24T21:57:51
+127,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-24T21:57:51
+127,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-24T21:57:51
+127,total_emissions_tCO2e,emissions,3100,3.1 ktCO2e,ktonnes de CO2,21953.0,8.0,3.1 ktCO2e,verifie,gemma3:4b,2026-11-24T22:00:43
+127,scope_1_emissions,emissions,3200,3.2 k tCO2e,ktonnes de CO2,21952.0,8.0,3.2 k tCO2e,verifie,gemma3:4b,2026-11-24T22:00:43
+127,scope_2_emissions,emissions,2.4,2.4 t/M€,tonnes de CO2,21953.0,8.0,2.4 t/M€,verifie,gemma3:4b,2026-11-24T22:00:43
+127,scope_3_emissions,emissions,449,449 t/M€,tonnes de CO2,21953.0,8.0,449 t/M€,verifie,gemma3:4b,2026-11-24T22:00:43
+127,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-24T22:02:55
+127,esg_goals,objectifs,réduction annuelle de ses émissions,réduction annuelle de ses émissions,,21950.0,7.0,"atteindre le taux de réduction compatible avec 1,5°C de réchauffement total au cours des 10 prochaines années",verifie,gemma3:4b,2026-11-24T22:02:55
+127,has_sustainability_policy,politique,oui,oui,,21945.0,4.0,Stratégie RSE COFATECH ARTICULE SA STRATÉGIE RSE AUTOUR DE 4 PILIERS :,verifie,gemma3:4b,2026-11-24T22:05:25
+127,climate_risk_management,politique,,,,,,,absent,gemma3:4b,2026-11-24T22:05:25
+127,certifications,certifications,ISO 22716,ISO 22716,,21978.0,20.0,norme internationale ISO 22716,verifie,gemma3:4b,2026-11-24T22:07:44
+129,company_name,identite,JVD,JVD,,22034.0,4.0,JVD est une entreprise française qui conçoit et fabrique des équipements et solutions d’hygiène professionnelle et d’hôtellerie.,verifie,gemma3:4b,2026-11-24T23:31:56
+129,siren,identite,930570033,930570033RCS Rezé,,22034.0,4.0,JVD est une entreprise française qui conçoit et fabrique des équipements et solutions d’hygiène professionnelle et d’hôtellerie.,invalide,gemma3:4b,2026-11-24T23:31:56
+129,siret,identite,,,,,,,absent,gemma3:4b,2026-11-24T23:31:56
+129,vat_number,identite,FR930570033RCSREZÉ,FR930570033RCS Rezé,,22034.0,4.0,JVD est une entreprise française qui conçoit et fabrique des équipements et solutions d’hygiène professionnelle et d’hôtellerie.,invalide,gemma3:4b,2026-11-24T23:31:56
+129,country,identite,France,France,,22034.0,4.0,JVD est une entreprise française qui conçoit et fabrique des équipements et solutions d’hygiène professionnelle et d’hôtellerie.,verifie,gemma3:4b,2026-11-24T23:31:56
+129,region,identite,Rezé,Rezé,,22034.0,4.0,JVD est une entreprise française qui conçoit et fabrique des équipements et solutions d’hygiène professionnelle et d’hôtellerie.,verifie,gemma3:4b,2026-11-24T23:31:56
+129,industry_sector,identite,hygiène professionnelle et d’hôtellerie,hygiène professionnelle et d’hôtellerie,,22034.0,4.0,JVD est une entreprise française qui conçoit et fabrique des équipements et solutions d’hygiène professionnelle et d’hôtellerie.,verifie,gemma3:4b,2026-11-24T23:31:56
+129,number_of_employees,effectifs,,,nombre,,,,absent,gemma3:4b,2026-11-24T23:33:57
+129,turnover,finances,41.41,"41,41",millions d'euros,22043.0,10.0,"41,41% de consommation de ressources en moins",verifie,gemma3:4b,2026-11-24T23:36:08
+129,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-24T23:36:08
+129,ebitda,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-24T23:36:08
+129,total_emissions_tCO2e,emissions,,,tonnes,,,,absent,gemma3:4b,2026-11-24T23:38:29
+129,scope_1_emissions,emissions,0.21,0.21%,%,22041.0,9.0,Sources fixes de combustion SCOPE 1 0.21%,verifie,gemma3:4b,2026-11-24T23:38:29
+129,scope_2_emissions,emissions,84.12,84.12%,%,22041.0,9.0,SCOPE 2 Achats de produits et de services 84.12%,verifie,gemma3:4b,2026-11-24T23:38:29
+129,scope_3_emissions,emissions,2.37,2.37%,%,22041.0,9.0,Immobilisation des biens 2.37%,verifie,gemma3:4b,2026-11-24T23:38:29
+129,carbon_neutrality_target_year,objectifs,,,année,,,,absent,gemma3:4b,2026-11-24T23:40:50
+129,esg_goals,objectifs,réduire de 30% les déchets non réemployables,réduire de 30% les déchets non réemployables,%,22072.0,28.0,réduire de 30% les déchets non réemployables,verifie,gemma3:4b,2026-11-24T23:40:50
+129,has_sustainability_policy,politique,oui,oui,,22038.0,7.0,Ces politiques définissent les comportements vertueux en matière d’impact environnemental et sociétal au sein de JVD.,verifie,gemma3:4b,2026-11-24T23:43:33
+129,climate_risk_management,politique,"réduction de l’empreinte carbone, optimisation des consommations énergétiques, éco-conception des produits","réduction de l’empreinte carbone, optimisation des consommations énergétiques, éco-conception des produits",,22045.0,11.0,"réduction de l’empreinte carbone, optimisation des consommations énergétiques, éco-conception des produits",verifie,gemma3:4b,2026-11-24T23:43:33
+129,certifications,certifications,EcoVadis Gold,EcoVadis Gold,,22044.0,11.0,JVD a obtenu la certification EcoVadis Gold en 2023 puis renouvelé cette distinction en 2024,verifie,gemma3:4b,2026-11-24T23:45:15
+131,company_name,identite,Equans France,Equans France,,22182.0,4.0,Equans France,verifie,gemma3:4b,2026-11-25T00:53:17
+131,siren,identite,,XXXXXXXXXXXX RCS Ville,,22182.0,4.0,Equans France,invalide,gemma3:4b,2026-11-25T00:53:17
+131,siret,identite,,,,,,,absent,gemma3:4b,2026-11-25T00:53:17
+131,vat_number,identite,FR,FR,,22182.0,4.0,FR,invalide,gemma3:4b,2026-11-25T00:53:17
+131,country,identite,France,France,,22182.0,4.0,Equans France,verifie,gemma3:4b,2026-11-25T00:53:17
+131,region,identite,Ville,Ville,,22182.0,4.0,Equans France,verifie,gemma3:4b,2026-11-25T00:53:17
+131,industry_sector,identite,énergie et des services,énergie et des services,,22182.0,4.0,Leader mondial dans le secteur de l’énergie et des services,verifie,gemma3:4b,2026-11-25T00:53:17
+131,number_of_employees,effectifs,3500,3 500,salariés,22217.0,23.0,3 500 salariés sensibilisés aux ateliers Inventons nos vies bas carbone ou La Fresque du climat,verifie,gemma3:4b,2026-11-25T00:55:32
+131,turnover,finances,7100,"7,1 Mds€",milliards d'euros,22183.0,5.0,"7,1 Mds€ de chiffre d’affaires",verifie,gemma3:4b,2026-11-25T00:57:48
+131,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-25T00:57:48
+131,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-25T00:57:48
+131,total_emissions_tCO2e,emissions,2200000,2 200,Kt CO2 eq,22200.0,14.0,"MESURER ET RÉDUIRE NOTRE EMPREINTE BAS CARBONE Equans France s’est engagé à réduire de manière ambitieuse ses émissions de CO2 en agissant sur ses transports, ses bâtiments et ses achats. Le bilan carbone d’Equans France (réalisé avec la société de conseil Carbone 4) représente 2 200 Kt CO2 eq pour l’année 2022 scopes 1 & 2, 3, hors usage des produits vendus)",invalide,gemma3:4b,2026-11-25T01:00:57
+131,scope_1_emissions,emissions,42,42,%,22200.0,14.0,Réduire de : 42 %* nos émissions directes du scope 1 & 2,verifie,gemma3:4b,2026-11-25T01:00:57
+131,scope_2_emissions,emissions,52,52,%,22200.0,14.0,"Réduire de : 52 %* nos émissions indirectes du scope 3, uniquement au niveau des achats de matériaux et de sous-traitance (en intensité)",invalide,gemma3:4b,2026-11-25T01:00:57
+131,scope_3_emissions,emissions,6,6,%,22201.0,14.0,87 % 6 % 2 % 2 % 1 % 1 % 1 %,verifie,gemma3:4b,2026-11-25T01:00:57
+131,carbon_neutrality_target_year,objectifs,,,,,,,absent,gemma3:4b,2026-11-25T01:03:16
+131,esg_goals,objectifs,2026 ; Réduire les émissions de C02e/an de nos véhicules et bâtiments à 7 %,2026 ; Réduire les émissions de C02e/an de nos véhicules et bâtiments à 7 %,%,22185.0,6.0,7 % émissions de C02e/an de nos véhicules & bâtiments,verifie,gemma3:4b,2026-11-25T01:03:16
+131,has_sustainability_policy,politique,oui,oui,,22177.0,2.0,Diminuer l’impact de nos déplacements professionnels Réduire la consommation énergétique de nos bâtiments Amplifier’l’écoconception et l’économie circulaire,verifie,gemma3:4b,2026-11-25T01:05:43
+131,climate_risk_management,politique,analyses de risques physiques et de risques de transition face au changement climatique,analyses de risques physiques et de risques de transition face au changement climatique,,22217.0,23.0,Equans France a entamé des analyses de risques physiques et de risques de transition face au changement climatique.,verifie,gemma3:4b,2026-11-25T01:05:43
+131,certifications,certifications,ISO 14001,ISO 14001,,22182.0,4.0,Certifications RSE et qualifications ISO,verifie,gemma3:4b,2026-11-25T01:07:40
+133,company_name,identite,PTS Dufour,PTS Dufour,,22385.0,29.0,Groupe DUFOUR,verifie,gemma3:4b,2026-11-25T02:25:11
+133,siren,identite,,,,,,,absent,gemma3:4b,2026-11-25T02:25:11
+133,siret,identite,,,,,,,absent,gemma3:4b,2026-11-25T02:25:11
+133,vat_number,identite,FR,FR,,22407.0,40.0,SAPIN (2),invalide,gemma3:4b,2026-11-25T02:25:11
+133,country,identite,France,France,,,,,non_verifie,gemma3:4b,2026-11-25T02:25:11
+133,region,identite,Ville,Ville,,,,,non_verifie,gemma3:4b,2026-11-25T02:25:11
+133,industry_sector,identite,transport et de la logistique,transport et de la logistique,,22330.0,4.0,secteur du transport et de la logistique,verifie,gemma3:4b,2026-11-25T02:25:11
+133,number_of_employees,effectifs,88843,88 843,employés,,,Réduire les émissions de CO2 et autres polluants atmosphériques issus de nos activités de transport. Diminution de nos émissions de CO2 de 25% d’ici fin 2026 pour PTS DUFOUR et de 13% pour TRANSFRET d’ici fin 2027,non_verifie,gemma3:4b,2026-11-25T02:27:38
+133,turnover,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-25T02:29:22
+133,net_income,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-25T02:29:22
+133,ebitda,finances,,,millions d'euros,,,,absent,gemma3:4b,2026-11-25T02:29:22
+133,total_emissions_tCO2e,emissions,2518,2518,tonnes métriques de CO2e,22343.0,9.0,Total des émissions de gaz à effet de serre de Scope 1 en tonnes métriques de CO2e tCO2e 2518,verifie,gemma3:4b,2026-11-25T02:32:06
+133,scope_1_emissions,emissions,2066,2066,tonnes métriques de CO2e,22343.0,9.0,Total des émissions de gaz à effet de serre de Scope 1 en tonnes métriques de CO2e tCO2e 2066,approche,gemma3:4b,2026-11-25T02:32:06
+126,has_sustainability_policy,politique,oui,oui,,21931.0,12.0,"Nous avons formalisé notre politique d’achats responsables signée par la direction et les acheteurs, mis en place et fait signer notre code de conduite à l’intention des fournisseurs.",verifie,gemma3:4b,2026-11-24T21:21:14
+126,climate_risk_management,politique,Limiter nos externalités négatives Préservation de la ressource en eau Gestion raisonnée des déchets et de l’énergie Sensibilisation et actions à travers notre activité Pérennité du modèle économique Limitation des risques Conformité réglementaire Intégrité financière Loyauté des pratiques,Limiter nos externalités négatives Préservation de la ressource en eau Gestion raisonnée des déchets et de l’énergie Sensibilisation et actions à travers notre activité Pérennité du modèle économique Limitation des risques Conformité réglementaire Intégrité financière Loyauté des pratiques,,21919.0,4.0,Nous avons conscience et connaissance de l’impact des activités industrielles textiles sur l’environnement et souhaitons agir pour les limiter.,verifie,gemma3:4b,2026-11-24T21:21:14
+126,certifications,certifications,,,,,,,absent,gemma3:4b,2026-11-24T21:21:50
+128,company_name,identite,Beissier,Beissier,,22021.0,21.0,Beissier,verifie,gemma3:4b,2026-11-24T22:45:14
+128,siren,identite,,,,,,,absent,gemma3:4b,2026-11-24T22:45:14
+128,siret,identite,,,,,,,absent,gemma3:4b,2026-11-24T22:45:14
+128,vat_number,identite,FR,FR,,22030.0,24.0,FR,invalide,gemma3:4b,2026-11-24T22:45:14
+128,country,identite,France,France,,,,France,non_verifie,gemma3:4b,2026-11-24T22:45:14
+128,region,identite,La Chapelle-la-Reine,La Chapelle-la-Reine,,22030.0,24.0,La Chapelle-la-Reine,verifie,gemma3:4b,2026-11-24T22:45:14
+128,industry_sector,identite,"Peintures, Encres, Couleurs, Colles et adhésifs, Résines","Peintures, Encres, Couleurs, Colles et adhésifs, Résines",,22021.0,21.0,"Peintures, Encres, Couleurs, Colles et adhésifs, Résines",verifie,gemma3:4b,2026-11-24T22:45:14
+128,number_of_employees,effectifs,89,89,millions,,,88 843 collaborateurs,non_verifie,gemma3:4b,2026-11-24T22:48:36
+128,turnover,finances,88843,88 843,millions d'euros,,,Chiffres clés,non_verifie,gemma3:4b,2026-11-24T22:51:10
+128,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-24T22:51:10
+128,ebitda,finances,,,millions d'euros,,,Chiffres clés,absent,gemma3:4b,2026-11-24T22:51:10
+128,total_emissions_tCO2e,emissions,33980,33 980,tCO2e,22006.0,14.0,TOTAL 33 980 TCO2e,verifie,gemma3:4b,2026-11-24T22:54:58
+128,scope_1_emissions,emissions,0.7,"0,7",%,22006.0,14.0,"Scope 1 0,7 %",verifie,gemma3:4b,2026-11-24T22:54:58
+128,scope_2_emissions,emissions,0.1,"0,1",%,22006.0,14.0,"Scope 2 0,1 %",verifie,gemma3:4b,2026-11-24T22:54:58
+128,scope_3_emissions,emissions,99.1,"99,1",%,22006.0,14.0,"Scope 3 99,1 %",verifie,gemma3:4b,2026-11-24T22:54:58
+128,carbon_neutrality_target_year,objectifs,2050,2050,%,22004.0,13.0,-80 % de GES en 2050,verifie,gemma3:4b,2026-11-24T22:57:56
+128,esg_goals,objectifs,-40 % en 2030,-40 % en 2030,%,22004.0,13.0,-40 % en 2030,verifie,gemma3:4b,2026-11-24T22:57:56
+128,has_sustainability_policy,politique,oui,oui,,21993.0,7.0,Des équipes mobilisées pour transformer notre engagement en actions,verifie,gemma3:4b,2026-11-24T23:00:58
+128,climate_risk_management,politique,Adapter notre activité aux enjeux climatiques,Adapter notre activité aux enjeux climatiques,,21993.0,7.0,Adapter notre activité aux enjeux climatiques,verifie,gemma3:4b,2026-11-24T23:00:58
+128,certifications,certifications,ISO 9001 ; ISO 14001,ISO 9001 ; ISO 14001,,22030.0,24.0,,verifie,gemma3:4b,2026-11-24T23:03:12
+130,company_name,identite,RS France,RS France,,22111.0,16.0,RS France,verifie,gemma3:4b,2026-11-25T00:11:05
+130,siren,identite,,XXX XXX XXX RCS Ville,,,,XXX XXX XXX RCS Ville,invalide,gemma3:4b,2026-11-25T00:11:05
+130,siret,identite,,,,,,,absent,gemma3:4b,2026-11-25T00:11:05
+130,vat_number,identite,FR,FR,,22111.0,16.0,FR,invalide,gemma3:4b,2026-11-25T00:11:05
+130,country,identite,France,France,,22111.0,16.0,France,verifie,gemma3:4b,2026-11-25T00:11:05
+130,region,identite,Ville,Ville,,,,Ville,non_verifie,gemma3:4b,2026-11-25T00:11:05
+130,industry_sector,identite,secteur industriel,secteur industriel,,22087.0,7.0,secteur industriel,verifie,gemma3:4b,2026-11-25T00:11:05
+130,number_of_employees,effectifs,1.1,"1,1 M",millions,22084.0,5.0,"RS Group, sous la houlette de son CEO Simon Pryce, est présent dans 31 pays et compte aujourd’hui plus d’un million de clients à travers le monde.",approche,gemma3:4b,2026-11-25T00:13:59
+130,turnover,finances,336,"335,5",millions d’euros,22082.0,4.0,"CA de 335,5 M d’euros d’avril 2021 à mars 2022 (FY23)",verifie,gemma3:4b,2026-11-25T00:16:31
+130,net_income,finances,,,,,,,absent,gemma3:4b,2026-11-25T00:16:31
+130,ebitda,finances,,,,,,,absent,gemma3:4b,2026-11-25T00:16:31
+130,total_emissions_tCO2e,emissions,681860,681 860,tonnes,22174.0,47.0,Emissions totales de gaz à effet de serre (scope 1 et 2) en tonnes équivalent C02,verifie,gemma3:4b,2026-11-25T00:19:43
+130,scope_1_emissions,emissions,681860,681 860,tonnes,22174.0,47.0,Emissions totales de gaz à effet de serre (scope 1 et 2) en tonnes équivalent C02,verifie,gemma3:4b,2026-11-25T00:19:43
+130,scope_2_emissions,emissions,756,756,tonnes,22174.0,47.0,Emissions totales de gaz à effet de serre (scope 1 et 2) en tonnes équivalent C02,invalide,gemma3:4b,2026-11-25T00:19:43
+130,scope_3_emissions,emissions,,,,,,,absent,gemma3:4b,2026-11-25T00:19:43
+130,carbon_neutrality_target_year,objectifs,2050,2050,,22088.0,7.0,Nous nous engageons à collaborer avec nos fournisseurs et nos clients en amont et en aval de la chaîne de valeur afin de créer ce changement et d’atteindre le niveau zéro d’ici à 2050.,verifie,gemma3:4b,2026-11-25T00:22:18
+130,esg_goals,objectifs,zéro émission nette,zéro émission nette,de gaz à effet de serre,22089.0,8.0,Le groupe s’est engagé à atteindre l’objectif zéro émission nette de gaz à effet de serre d’ici 2030 dans l’ensemble de ses activités mondiales et d’ici 2050 dans l’ensemble de sa chaîne de valeur.,verifie,gemma3:4b,2026-11-25T00:22:18
+130,has_sustainability_policy,politique,oui,oui,,22095.0,11.0,POLITIQUE RESPONSABILITÉ SOCIÉTALE DES ENTREPRISES QUALITÉ - SANTÉ & SÉCURITÉ – ENVIRONNEMENT,verifie,gemma3:4b,2026-11-25T00:25:18
+130,climate_risk_management,politique,"Nous leur avons notamment demandé de développer des produits et des services plus durables, de réduire les émissions de carbone et de mettre en place des Science Based Target (SBTi) pour mesurer les résultats.","Nous leur avons notamment demandé de développer des produits et des services plus durables, de réduire les émissions de carbone et de mettre en place des Science Based Target (SBTi) pour mesurer les résultats.",,22086.0,6.0,"Nous leur avons notamment demandé de développer des produits et des services plus durables, de réduire les émissions de carbone et de mettre en place des Science Based Target (SBTi) pour mesurer les résultats.",verifie,gemma3:4b,2026-11-25T00:25:18
+130,certifications,certifications,"ISO 9001, ISO 14001, ISO 45001","ISO 9001, ISO 14001, ISO 45001",,22079.0,3.0,"Nos certifications ISO 9001, 14001 et ISO 45001 en témoignent.",verifie,gemma3:4b,2026-11-25T00:27:09
+132,company_name,identite,Bacqueyrisses,Bacqueyrisses,,22273.0,5.0,Bacqueyrisses,verifie,gemma3:4b,2026-11-25T01:35:05
+132,siren,identite,9333173390016,9333173390016,,,,9333173390016,invalide,gemma3:4b,2026-11-25T01:35:05

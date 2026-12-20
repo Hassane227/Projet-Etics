@@ -1,0 +1,71 @@
++ MAAF_DPEF_2023.pdf : MAAF 2023 (fr) — 72 pages, 220 passages
+
+=== MAAF_DPEF_2023.pdf (MAAF 2023) ===
+   … identite
+     company_name                   MAAF Assurances SA                                           [verifie, p5]
+     siren                          312379186                                                    [invalide]
+     siret                          31237918600014                                               [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p4]
+     region                         Paris                                                        [verifie, p4]
+     industry_sector                assurance                                                    [verifie, p5]
+   ✓ identite (140.2 s)
+   … effectifs
+     number_of_employees            89 salariés                                                  [verifie, p24]
+   ✓ effectifs (114.4 s)
+   … finances
+     turnover                       —                                                            [invalide]
+     net_income                     —                                                            [invalide]
+     ebitda                         —                                                            [invalide]
+   ✓ finances (124.2 s)
+   … emissions
+     total_emissions_tCO2e          7790 tCO2e                                                   [verifie, p51]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              4910 tCO2e                                                   [verifie, p51]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (147.3 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      réduction annuel des émissions directes du Groupe de 3 % jus [verifie, p15]
+   ✓ objectifs (121.9 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p7]
+     climate_risk_management        MAAF s’inscrivant dans la trajectoire bas carbone du Groupe. [verifie, p8]
+   ✓ politique (124.8 s)
+   … certifications
+     certifications                 ISO 14289-1                                                  [verifie, p72]
+   ✓ certifications (102.2 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions, carbon_neutrality_target_year
+
+=== MAAF_DPEF_2023.pdf : 15 passages dans le périmètre RSE ===
+   pré-filtre : 13 passages avec indices, 13 retenus, 13 à analyser
+   [1-4/13]
+     p.   7  langage_vague (faible)                
+     p.   7  langage_vague (faible)                
+     p.   8  langage_vague (faible)                
+     p.  12  non toxique                           
+   lot traité en 268 s (67 s par passage)
+   [5-8/13]
+     p.  10  langage_vague (moyenne)               
+     p.   7  langage_vague (faible)                
+     p.   9  langage_vague (moyenne)               
+     p.  12  objectif_sans_jalons (moyenne)        
+   lot traité en 241 s (60 s par passage)
+   [9-12/13]
+     p.   9  langage_vague (moyenne)               
+     p.  11  selection_donnees (elevee)            
+     p.  10  non toxique                           
+     p.   9  objectif_sans_jalons (moyenne)        
+   lot traité en 223 s (56 s par passage)
+   [13-13/13]
+     p.  11  langage_vague (moyenne)               
+   lot traité en 102 s (102 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.368 (textuel 0.483, données 0.1)
+   - 11 passage(s) toxique(s) sur 13 analysé(s) (les plus suspects parmi 15 passages RSE).
+   - Catégories : Langage vague ou invérifiable (8), Objectif lointain sans jalons (2), Sélection favorable des données (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 11 [Sélection favorable des données, élevée] « Compte tenu de la nature de nos activités, les thématiques suivantes ne constituent pas un risque pour les filiales du groupe Covéa, à savoir : la lutte contre  »
+   - p. 10 [Langage vague ou invérifiable, moyenne] « L’éthique des affaires et la gouvernance responsable sont des enjeux RSE clés pour Covéa. La lutte contre le risque de corruption et celle contre les risques so »
+   - p. 9 [Langage vague ou invérifiable, moyenne] « Le Comité Directeur Durabilité, placé sous la responsabilité du Directeur de la Communication extra-financière et Durabilité, vise à engager les directions dans »

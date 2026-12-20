@@ -1,0 +1,11 @@
+
+=== deudanone2023interactive.pdf (Danone 2023) ===
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p164]
+     climate_risk_management        Danone a évalué les conséquences du changement climatique et [verifie, p180]
+   ✓ politique (328.2 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [grave] unite_contradictoire : La valeur « 21 659 » est publiée avec des unités incompatibles (facteur 1000) : p. 185 : « ktco2eq » ; p. 262 : « millions de tonnes » ; p. 263 : « ktonnes ».
+     [grave] unite_contradictoire : La valeur « 20 614 » est publiée avec des unités incompatibles (facteur 1000) : p. 185 : « ktco2eq » ; p. 185 : « ktonnes » ; p. 262 : « millions de tonnes » ; p. 263 : « ktonnes ».
+
+Dataset : 1 rapport(s) -> table dataset_rse, data/dataset_rse.csv, data/dataset_rse.json

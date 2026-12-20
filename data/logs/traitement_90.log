@@ -1,0 +1,82 @@
++ Equans_RSE_2023.pdf : Equans France 2023 (fr) — 50 pages, 93 passages
+
+=== Equans_RSE_2023.pdf (Equans France 2023) ===
+   … identite
+     company_name                   Equans France                                                [verifie, p4]
+     siren                          —                                                            [invalide, p4]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p4]
+     country                        France                                                       [verifie, p4]
+     region                         Ville                                                        [verifie, p4]
+     industry_sector                énergie et des services                                      [verifie, p4]
+   ✓ identite (144.5 s)
+   … effectifs
+     number_of_employees            3500 salariés                                                [verifie, p23]
+   ✓ effectifs (134.4 s)
+   … finances
+     turnover                       7100 M€                                                      [verifie, p5]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (136.8 s)
+   … emissions
+     total_emissions_tCO2e          2200000 tCO2e                                                [verifie, p14]
+     scope_1_emissions              42 tCO2e                                                     [verifie, p14]
+     scope_2_emissions              52 tCO2e                                                     [approche, p14]
+     scope_3_emissions              6 tCO2e                                                      [verifie, p14]
+   ✓ emissions (189.0 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      2026 ; Réduire les émissions de C02e/an de nos véhicules et  [verifie, p6]
+   ✓ objectifs (138.9 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p2]
+     climate_risk_management        analyses de risques physiques et de risques de transition fa [verifie, p23]
+   ✓ politique (146.8 s)
+   … certifications
+     certifications                 ISO 14001                                                    [verifie, p4]
+   ✓ certifications (116.9 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 52 » prise sur une ligne qui concerne le scope 3 (p. 14) : rejetée.
+     [info] extraction_mauvaise_ligne : Valeur « 2 200 » prise sur une ligne qui concerne le scope 1 (p. 14) : rejetée.
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== Equans_RSE_2023.pdf : 90 passages dans le périmètre RSE ===
+   pré-filtre : 74 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   2  social_washing (moyenne)              
+     p.   2  langage_vague (moyenne)               
+     p.   3  greenwashing (elevee)                 
+     p.   6  objectif_sans_jalons (moyenne)        
+   lot traité en 287 s (72 s par passage)
+   [5-8/20]
+     p.  24  social_washing (moyenne)              
+     p.  25  social_washing (moyenne)              
+     p.  35  langage_vague (moyenne)               
+     p.  42  langage_vague (moyenne)               
+   lot traité en 269 s (67 s par passage)
+   [9-12/20]
+     p.   3  langage_vague (faible)                
+     p.   6  langage_vague (faible)                
+     p.   8  objectif_sans_jalons (moyenne)        
+     p.  11  langage_vague (moyenne)               
+   lot traité en 293 s (73 s par passage)
+   [13-16/20]
+     p.  14  objectif_sans_jalons (moyenne)        
+     p.  28  social_washing (moyenne)              
+     p.  33  social_washing (moyenne)              
+     p.  16  greenwashing (moyenne)                
+   lot traité en 325 s (81 s par passage)
+   [17-20/20]
+     p.  30  langage_vague (moyenne)               
+     p.  31  objectif_sans_jalons (moyenne)        
+     p.  33  langage_vague (faible)                
+     p.  34  langage_vague (moyenne)               
+   lot traité en 282 s (70 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.4 (textuel 0.528, données 0.1)
+   - 17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 90 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (8), Social washing (5), Greenwashing (2), Objectif lointain sans jalons (2).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 3 [Greenwashing, élevée] « « Consommer moins, consommer vert, consommer flexible. Cette trajectoire est la boussole de nos actions pour aider chaque jour nos clients à relever les défis d »
+   - p. 34 [Langage vague ou invérifiable, moyenne] « Ces dispositifs visent à donner à ces personnes une égalité des chances dans la prise en compte de leurs compétences. »
+   - p. 2 [Social washing, moyenne] « « Former par l’apprentissage Favoriser la mobilité et la promotion interne Encourager la mixité et promouvoir l’égalité professionnelle Prévenir le sexisme et l »

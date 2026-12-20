@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "etics-app",
+      "runtimeExecutable": "venv/Scripts/streamlit.exe",
+      "runtimeArgs": ["run", "app.py", "--server.headless", "true", "--server.port", "8501"],
+      "port": 8501
+    },
+    {
+      "name": "MosqueWebApp",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "C:/Users/pc/source/repos/MosqueWebApp/src/MosqueWebApp/MosqueWebApp/MosqueWebApp.csproj", "--urls", "http://localhost:5178"],
+      "port": 5178
+    }
+  ]
+}

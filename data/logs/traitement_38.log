@@ -1,0 +1,75 @@
++ ACOME_DPEF_2023.pdf : ACOME 2023 (fr) — 40 pages, 125 passages
+
+=== ACOME_DPEF_2023.pdf (ACOME 2023) ===
+   … identite
+     company_name                   ACOME                                                        [verifie, p10]
+     siren                          9003338300017                                                [invalide]
+     siret                          3338300017                                                   [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p12]
+     region                         Paris                                                        [non_verifie]
+     industry_sector                équipement électronique                                      [approche, p12]
+   ✓ identite (134.9 s)
+   … effectifs
+     number_of_employees            1701 salariés                                                [verifie, p28]
+   ✓ effectifs (130.9 s)
+   … finances
+     turnover                       0.14 M€                                                      [approche, p23]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (137.3 s)
+   … emissions
+     total_emissions_tCO2e          24285 tCO2e                                                  [non_verifie]
+     scope_1_emissions              11447 tCO2e                                                  [verifie, p31]
+     scope_2_emissions              12837 tCO2e                                                  [verifie, p31]
+     scope_3_emissions              152739 tCO2e                                                 [verifie, p31]
+   ✓ emissions (169.8 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p4]
+     esg_goals                      réduire les émissions carbone                                [verifie, p4]
+   ✓ objectifs (116.3 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p4]
+     climate_risk_management        Quatre priorités pour répondre aux risques identifiés et un  [verifie, p4]
+   ✓ politique (145.6 s)
+   … certifications
+     certifications                 ISO 14001                                                    [verifie, p11]
+   ✓ certifications (92.1 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 24 285 » prise sur une ligne qui concerne le scope 3 (p. None) : rejetée.
+
+=== ACOME_DPEF_2023.pdf : 109 passages dans le périmètre RSE ===
+   pré-filtre : 79 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  16  objectif_sans_jalons (moyenne)        
+     p.   4  objectif_sans_jalons (moyenne)        
+     p.  14  selection_donnees (moyenne)           
+     p.  25  selection_donnees (faible)            
+   lot traité en 211 s (53 s par passage)
+   [5-8/20]
+   ! lot 11016,10916,10919,10942 : ÉCHEC (Échec après 2 essais : Unterminated string starting at: line 29 column 12 (char 5113))
+   [9-12/20]
+     p.  20  objectif_sans_jalons (moyenne)        
+     p.  21  langage_vague (faible)                
+     p.  32  langage_vague (faible)                
+     p.   4  langage_vague (moyenne)               
+   lot traité en 261 s (65 s par passage)
+   [13-16/20]
+     p.   4  objectif_sans_jalons (moyenne)        
+     p.   9  social_washing (moyenne)              
+     p.  10  non toxique                           
+     p.  11  non toxique                           
+   lot traité en 256 s (64 s par passage)
+   [17-20/20]
+     p.  13  objectif_sans_jalons (moyenne)        
+     p.  13  langage_vague (faible)                
+     p.  14  non toxique                           
+     p.  21  greenwashing (moyenne)                
+   lot traité en 257 s (64 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.318 (textuel 0.454, données 0.0)
+   - 13 passage(s) toxique(s) sur 16 analysé(s) (les plus suspects parmi 109 passages RSE).
+   - Catégories : Objectif lointain sans jalons (5), Langage vague ou invérifiable (4), Sélection favorable des données (2), Social washing (1), Greenwashing (1).
+   - p. 16 [Objectif lointain sans jalons, moyenne] « « L’ambition d’atteindre le “zéro accident” concerne aussi bien les accidents avec et sans arrêt de travail, qu’il s’agisse d’Acomiens, de presta‐ taires ou de  »
+   - p. 4 [Objectif lointain sans jalons, moyenne] « « ACOME s’engage à s’inscrire dans une trajectoire pour contribuer à la neutralité carbone mondiale en 2050. » »
+   - p. 14 [Sélection favorable des données, moyenne] « « 115 tonnes de CO2 en 2024 (équivalent aux émissions des déplacements professionnels d’ACOME SA au titre de l’exercice 2023). » »

@@ -1,0 +1,78 @@
++ KeplerCheuvreux_DPEF_2023.pdf : Kepler Cheuvreux 2023 (fr) — 57 pages, 144 passages
+
+=== KeplerCheuvreux_DPEF_2023.pdf (Kepler Cheuvreux 2023) ===
+   … identite
+     company_name                   Kepler Cheuvreux                                             [verifie, p28]
+     siren                          306677678                                                    [invalide]
+     siret                          —                                                            [absent]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [non_verifie]
+     region                         Paris                                                        [non_verifie]
+     industry_sector                Banque                                                       [non_verifie]
+   ✓ identite (120.9 s)
+   … effectifs
+     number_of_employees            121 salariés                                                 [verifie, p27]
+   ✓ effectifs (116.7 s)
+   … finances
+     turnover                       280 M€                                                       [verifie, p7]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (130.5 s)
+   … emissions
+     total_emissions_tCO2e          8052 tCO2e                                                   [verifie, p15]
+     scope_1_emissions              0 tCO2e                                                      [verifie, p15]
+     scope_2_emissions              285 tCO2e                                                    [verifie, p15]
+     scope_3_emissions              7767 tCO2e                                                   [verifie, p15]
+   ✓ emissions (158.3 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p29]
+     esg_goals                      2050                                                         [verifie, p29]
+   ✓ objectifs (98.3 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p29]
+     climate_risk_management        l'ajout du développement durable à la cartographie des risqu [verifie, p29]
+   ✓ politique (135.7 s)
+   … certifications
+     certifications                 —                                                            [absent]
+   ✓ certifications (88.6 s)
+   Contrôles de cohérence : 0 anomalie(s)
+
+=== KeplerCheuvreux_DPEF_2023.pdf : 132 passages dans le périmètre RSE ===
+   pré-filtre : 82 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  47  non toxique                           
+     p.  13  social_washing (moyenne)              
+     p.  24  langage_vague (faible)                
+     p.  29  objectif_sans_jalons (moyenne)        
+   lot traité en 232 s (58 s par passage)
+   [5-8/20]
+     p.  38  langage_vague (moyenne)               
+     p.  39  non toxique                           
+     p.  39  non toxique                           
+     p.  22  greenwashing (moyenne)                
+   lot traité en 237 s (59 s par passage)
+   [9-12/20]
+     p.  24  langage_vague (moyenne)               
+     p.  39  langage_vague (moyenne)               
+     p.  53  objectif_sans_jalons (moyenne)        
+     p.   5  greenwashing (moyenne)                
+   lot traité en 241 s (60 s par passage)
+   [13-16/20]
+     p.   5  social_washing (moyenne)              
+     p.   6  langage_vague (moyenne)               
+     p.   9  langage_vague (moyenne)               
+     p.   9  objectif_sans_jalons (moyenne)        
+   lot traité en 226 s (57 s par passage)
+   [17-20/20]
+     p.  22  langage_vague (faible)                
+     p.  23  greenwashing (moyenne)                
+     p.  25  objectif_sans_jalons (moyenne)        
+     p.  25  objectif_sans_jalons (moyenne)        
+   lot traité en 198 s (50 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.37 (textuel 0.528, données 0.0)
+   - 17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 132 passages RSE).
+   - Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (5), Greenwashing (3), Social washing (2).
+   - p. 22 [Greenwashing, moyenne] « « Kepler Cheuvreux fait ensuite bénéficier ses clients de ses avancées par le biais de ses produits et services. En 2023, la société a rejoint l’initiative sust »
+   - p. 24 [Langage vague ou invérifiable, moyenne] « « Une éventuelle dégradation de l’identité de l’entreprise ou remise en question de ses valeurs ; • De possibles pratiques discriminatoires au sein de l’entrepr »
+   - p. 39 [Langage vague ou invérifiable, moyenne] « « Afin d’assurer la sécurité de ses employés, de respecter les mesures sanitaires locales et de répondre à la demande de ses employés, Kepler Cheuvreux a mis en »

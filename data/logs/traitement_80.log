@@ -1,0 +1,79 @@
++ CreditMutuel_DPEF_2023.pdf : Groupe Crédit Mutuel 2023 (fr) — 104 pages, 359 passages
+
+=== CreditMutuel_DPEF_2023.pdf (Groupe Crédit Mutuel 2023) ===
+   … identite
+     company_name                   Confédération Nationale du Crédit Mutuel                     [verifie, p101]
+     siren                          —                                                            [absent]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        France                                                       [verifie, p8]
+     region                         Paris                                                        [verifie, p8]
+     industry_sector                Banque                                                       [verifie, p71]
+   ✓ identite (182.3 s)
+   … effectifs
+     number_of_employees            475075 salariés                                              [verifie, p40]
+   ✓ effectifs (176.2 s)
+   … finances
+     turnover                       18701 M€                                                     [verifie, p6]
+     net_income                     4571 M€                                                      [verifie, p6]
+     ebitda                         —                                                            [absent]
+   ✓ finances (184.0 s)
+   … emissions
+     total_emissions_tCO2e          475075 tCO2e                                                 [verifie, p40]
+     scope_1_emissions              27097 tCO2e                                                  [approche, p41]
+     scope_2_emissions              435757 tCO2e                                                 [verifie, p41]
+     scope_3_emissions              14162 tCO2e                                                  [approche, p41]
+   ✓ emissions (229.8 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p15]
+     esg_goals                      réduire de 30 % l’empreinte carbone de ses financements dans [verifie, p30]
+   ✓ objectifs (185.1 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p13]
+     climate_risk_management        La notion d’impacts et de dépendances à la biodiversité et a [verifie, p27]
+   ✓ politique (155.0 s)
+   … certifications
+     certifications                 —                                                            [absent]
+   ✓ certifications (125.0 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 435 757 » prise sur une ligne qui concerne le scope 3 (p. 41) : rejetée.
+
+=== CreditMutuel_DPEF_2023.pdf : 101 passages dans le périmètre RSE ===
+   pré-filtre : 70 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  15  objectif_sans_jalons (moyenne)        
+     p.  40  social_washing (moyenne)              
+     p.  41  omission_minimisation (moyenne)       
+     p.  16  langage_vague (moyenne)               
+   lot traité en 334 s (83 s par passage)
+   [5-8/20]
+     p.  30  objectif_sans_jalons (moyenne)        
+     p.  36  langage_vague (faible)                
+     p.  40  objectif_sans_jalons (moyenne)        
+     p.  15  objectif_sans_jalons (moyenne)        
+   lot traité en 322 s (80 s par passage)
+   [9-12/20]
+     p.  15  langage_vague (faible)                
+     p.  29  langage_vague (moyenne)               
+     p.  32  objectif_sans_jalons (elevee)         
+     p.  13  objectif_sans_jalons (elevee)         
+   lot traité en 362 s (90 s par passage)
+   [13-16/20]
+     p.  15  non toxique                           
+     p.  30  social_washing (moyenne)              
+     p.  32  langage_vague (moyenne)               
+     p.  34  objectif_sans_jalons (elevee)         
+   lot traité en 308 s (77 s par passage)
+   [17-20/20]
+     p.  34  langage_vague (moyenne)               
+     p.  35  non toxique                           
+     p. 100  non toxique                           
+     p.  13  langage_vague (moyenne)               
+   lot traité en 774 s (193 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.336 (textuel 0.48, données 0.0)
+   - 14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 101 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (4), Social washing (2), Omission ou minimisation (1).
+   - p. 32 [Objectif lointain sans jalons, élevée] « "Alimenter l’ILAAP grâce à l’application de chocs de spread sur les titres de la réserve de liquidité. Le groupe Crédit Mutuel s’est fixé pour objectif de plein »
+   - p. 13 [Objectif lointain sans jalons, élevée] « "à la perte de biodiversité ; Veille et actualités sur les sujets climatiques, environnementaux, sociaux et de gouvernance (rapport ACPR/AMF, avancement des tra »
+   - p. 34 [Objectif lointain sans jalons, élevée] « L’objectif du groupe est de s’aligner avec une limitation du réchauffement climatique à 1,5°C par rapport aux niveaux préindustriels, de garantir une bonne gest »

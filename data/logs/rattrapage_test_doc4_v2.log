@@ -1,0 +1,25 @@
+
+=== Agent de rattrapage : AeroportStrasbourg_RSE_2023.pdf — 11 champ(s) à rattraper ===
+     siren                          invalide     -> regle_violee     : invalide (800383899 )
+     siren                          invalide     -> synonymes        : aucun passage
+     siret                          invalide     -> regle_violee     : rien trouvé
+     siret                          invalide     -> synonymes        : aucun passage
+     vat_number                     non_verifie  -> citation_exacte  : rien trouvé
+     vat_number                     non_verifie  -> synonymes        : rien trouvé
+     country                        non_verifie  -> citation_exacte  : citation introuvable
+     country                        non_verifie  -> synonymes        : citation introuvable
+     region                         non_verifie  -> citation_exacte  : citation introuvable
+     region                         non_verifie  -> synonymes        : rien trouvé
+     net_income                     invalide     -> regle_violee     : rien trouvé
+     net_income                     invalide     -> synonymes        : aucun passage
+     ebitda                         invalide     -> regle_violee     : invalide (ND )
+     ebitda                         invalide     -> synonymes        : rien trouvé
+     total_emissions_tCO2e          invalide     -> regle_violee     : verifie
+     scope_2_emissions              non_verifie  -> citation_exacte  : unité « ktonnes » absente du passage
+     scope_2_emissions              non_verifie  -> synonymes        : unité « GWh / M€ » absente du passage
+     scope_3_emissions              invalide     -> regle_violee     : verifie
+     carbon_neutrality_target_year  absent       -> synonymes        : rien trouvé
+     carbon_neutrality_target_year  absent       -> citation_exacte  : rien trouvé
+   2 champ(s) rattrapé(s) sur 11 ; contrôles de cohérence : 2 anomalie(s)
+
+Dataset reconstruit : 50 rapport(s)

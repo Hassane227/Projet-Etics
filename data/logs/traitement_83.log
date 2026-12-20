@@ -1,0 +1,53 @@
++ GroupeMEP_RSE_2023.pdf : Groupe MEP 2023 (fr) — 8 pages, 14 passages
+
+=== GroupeMEP_RSE_2023.pdf (Groupe MEP 2023) ===
+   … identite
+     company_name                   Groupe MEP                                                   [verifie, p5]
+     siren                          —                                                            [invalide]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        France                                                       [verifie, p5]
+     region                         Toulouse, LILLE, BORDEAUX, PARIS                             [verifie, p5]
+     industry_sector                PVC                                                          [verifie, p6]
+   ✓ identite (194.3 s)
+   … effectifs
+     number_of_employees            88843 salariés                                               [non_verifie]
+   ✓ effectifs (198.5 s)
+   … finances
+     turnover                       88843 M€                                                     [non_verifie]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (231.6 s)
+   … emissions
+     total_emissions_tCO2e          —                                                            [absent]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              —                                                            [absent]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (185.8 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      2050 ; Réduire de 50 % nos émissions de CO2                  [approche, p4]
+   ✓ objectifs (115.3 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p5]
+     climate_risk_management        réduire de manière significative le nombre de kilomètres par [verifie, p5]
+   ✓ politique (162.3 s)
+   … certifications
+     certifications                 —                                                            [absent]
+   ✓ certifications (82.6 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_2_emissions, scope_3_emissions, carbon_neutrality_target_year
+
+=== GroupeMEP_RSE_2023.pdf : 3 passages dans le périmètre RSE ===
+   pré-filtre : 2 passages avec indices, 2 retenus, 2 à analyser
+   [1-2/2]
+     p.   6  greenwashing (moyenne)                
+     p.   6  langage_vague (faible)                
+   lot traité en 202 s (101 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.376 (textuel 0.495, données 0.1)
+   - 2 passage(s) toxique(s) sur 2 analysé(s) (les plus suspects parmi 3 passages RSE).
+   - Catégories : Greenwashing (1), Langage vague ou invérifiable (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 6 [Greenwashing, moyenne] « Grâce au travail de notre bureau d’études et au service qualité de notre société, le Groupe MEP contrôle le cycle de vie de ses produits. La résistance des prod »
+   - p. 6 [Langage vague ou invérifiable, faible] « • Acheter de manière durable Notre engagement auprès de l’environnement ne démarre pas seulement au processus de fabrication et d’acheminement de nos produits,  »

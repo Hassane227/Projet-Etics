@@ -1,0 +1,31 @@
+20 passages témoins à analyser
+   [1-4/20]
+     p. 155  non toxique                           
+     p. 156  atteinte_personnes (elevee)           
+     p. 156  non toxique                           
+     p. 166  non toxique                           
+   lot traité en 319 s (80 s par passage)
+   [5-8/20]
+     p. 167  langage_vague (faible)                
+     p. 169  selection_donnees (moyenne)           
+     p. 171  omission_minimisation (elevee)        
+     p. 176  social_washing (moyenne)                [extrait non retrouvé]
+   lot traité en 336 s (84 s par passage)
+   [9-12/20]
+     p. 281  objectif_sans_jalons (moyenne)        
+     p. 282  selection_donnees (moyenne)           
+     p. 284  langage_vague (faible)                
+     p. 285  langage_vague (moyenne)               
+   lot traité en 287 s (72 s par passage)
+   [13-16/20]
+     p. 291  objectif_sans_jalons (moyenne)        
+     p. 330  langage_vague (faible)                
+     p. 348  langage_vague (faible)                
+     p. 354  langage_vague (moyenne)               
+   lot traité en 267 s (67 s par passage)
+   [17-20/20]
+     p. 362  social_washing (moyenne)              
+     p. 364  social_washing (moyenne)              
+     p. 372  langage_vague (moyenne)               
+     p. 379  langage_vague (faible)                
+   lot traité en 314 s (79 s par passage)

@@ -1,0 +1,81 @@
++ CreditCooperatif_DPEF_2023.pdf : Crédit Coopératif 2023 (fr) — 71 pages, 312 passages
+
+=== CreditCooperatif_DPEF_2023.pdf (Crédit Coopératif 2023) ===
+   … identite
+     company_name                   Crédit Coopératif                                            [verifie, p2]
+     siren                          9003706360019                                                [invalide]
+     siret                          31600000700016                                               [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [non_verifie]
+     region                         Paris                                                        [non_verifie]
+     industry_sector                Banque                                                       [verifie, p2]
+   ✓ identite (198.3 s)
+   … effectifs
+     number_of_employees            117141 salariés                                              [verifie, p53]
+   ✓ effectifs (151.7 s)
+   … finances
+     turnover                       606 M€                                                       [verifie, p8]
+     net_income                     13 M€                                                        [verifie, p8]
+     ebitda                         —                                                            [absent]
+   ✓ finances (157.2 s)
+   … emissions
+     total_emissions_tCO2e          9821 tCO2e                                                   [verifie, p47]
+     scope_1_emissions              0.15 tCO2e                                                   [verifie, p47]
+     scope_2_emissions              269 tCO2e                                                    [verifie, p47]
+     scope_3_emissions              9553 tCO2e                                                   [verifie, p47]
+   ✓ emissions (276.0 s)
+   … objectifs
+     carbon_neutrality_target_year  2025                                                         [approche, p15]
+     esg_goals                      réduire l’empreinte carbone de 10 % d’ici 2025               [approche, p15]
+   ✓ objectifs (221.3 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p14]
+     climate_risk_management        Le risque climatique est systématiquement qualifié selon deu [verifie, p43]
+   ✓ politique (196.3 s)
+   … certifications
+     certifications                 ISO 26000                                                    [verifie, p13]
+   ✓ certifications (213.5 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_colonne_annee : Le LLM a lu « 9 821 » (colonne 2022) ; valeur de 2023 retenue : « 9 871 ».
+     [info] extraction_colonne_annee : Le LLM a lu « 269 » (colonne 2022) ; valeur de 2023 retenue : « 274 ».
+     [info] extraction_colonne_annee : Le LLM a lu « 9 553 » (colonne 2022) ; valeur de 2023 retenue : « 9 597 ».
+
+=== CreditCooperatif_DPEF_2023.pdf : 294 passages dans le périmètre RSE ===
+   pré-filtre : 206 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  15  objectif_sans_jalons (moyenne)        
+     p.  55  objectif_sans_jalons (moyenne)        
+     p.   3  langage_vague (faible)                
+     p.   4  objectif_sans_jalons (moyenne)        
+   lot traité en 342 s (85 s par passage)
+   [5-8/20]
+     p.   7  greenwashing (moyenne)                
+     p.  13  langage_vague (faible)                
+     p.  23  social_washing (moyenne)              
+     p.  25  langage_vague (moyenne)               
+   lot traité en 314 s (79 s par passage)
+   [9-12/20]
+     p.  42  langage_vague (faible)                
+     p.  46  objectif_sans_jalons (moyenne)        
+     p.  60  social_washing (moyenne)              
+     p.  61  langage_vague (moyenne)               
+   lot traité en 415 s (104 s par passage)
+   [13-16/20]
+     p.   8  objectif_sans_jalons (moyenne)        
+     p.  15  social_washing (moyenne)              
+     p.  17  greenwashing (elevee)                 
+     p.  17  langage_vague (moyenne)               
+   lot traité en 302 s (75 s par passage)
+   [17-20/20]
+     p.  18  langage_vague (moyenne)               
+     p.  18  non toxique                           
+     p.  22  non toxique                           
+     p.  27  langage_vague (moyenne)               
+   lot traité en 291 s (73 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.301 (textuel 0.429, données 0.0)
+   - 14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 294 passages RSE) ; 4 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (8), Social washing (3), Greenwashing (2), Objectif lointain sans jalons (1).
+   - p. 17 [Greenwashing, élevée] « RAPPORT DE GESTION Déclaration de performance extra-financière Alignées avec les engagements pris par Esfin Gestion dans la Charte de Durabilité en tant qu’entr »
+   - p. 7 [Greenwashing, moyenne] « Empreinte coopérative et sociétale : mesure d’impact réalisée par la Fédération des Banques Populaires qui valorise monétairement l’engagement extra-financier d »
+   - p. 23 [Social washing, moyenne] « ●Offres Personnes protégées ●LDDS de partage pour une société plus juste ●Livret solidaire Associations PAS DE PAUVRETÉ »

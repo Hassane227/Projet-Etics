@@ -1,0 +1,81 @@
++ Welcoop_DPEF_2023.pdf : Welcoop 2023 (fr) — 48 pages, 125 passages
+
+=== Welcoop_DPEF_2023.pdf (Welcoop 2023) ===
+   … identite
+     company_name                   Société anonyme coopérative de pharmaciens d’officine à Dire [verifie, p2]
+     siren                          754801348                                                    [verifie, p2]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p40]
+     country                        France                                                       [verifie, p2]
+     region                         Nancy                                                        [verifie, p2]
+     industry_sector                pharmaceutique                                               [verifie, p40]
+   ✓ identite (163.0 s)
+   … effectifs
+     number_of_employees            1867 salariés                                                [verifie, p41]
+   ✓ effectifs (152.1 s)
+   … finances
+     turnover                       —                                                            [absent]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (143.9 s)
+   … emissions
+     total_emissions_tCO2e          106338 tCO2e                                                 [verifie, p31]
+     scope_1_emissions              3316 tCO2e                                                   [verifie, p31]
+     scope_2_emissions              191 tCO2e                                                    [approche, p31]
+     scope_3_emissions              102831 tCO2e                                                 [verifie, p31]
+   ✓ emissions (164.7 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      1 contribution de la Coopérative par enjeu sur 5 ans (2023-2 [verifie, p13]
+   ✓ objectifs (135.0 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p10]
+     climate_risk_management        Pas d'information                                            [non_verifie]
+   ✓ politique (146.9 s)
+   … certifications
+     certifications                 ISO 27001 ; HDS                                              [verifie, p21]
+   ✓ certifications (105.5 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 106 338 » prise sur une ligne qui concerne le scope 3 (p. 31) : rejetée.
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== Welcoop_DPEF_2023.pdf : 122 passages dans le périmètre RSE ===
+   pré-filtre : 85 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  29  objectif_sans_jalons (moyenne)        
+     p.  42  langage_vague (faible)                
+     p.   9  langage_vague (faible)                
+     p.  14  atteinte_personnes (faible)           
+   lot traité en 237 s (59 s par passage)
+   [5-8/20]
+     p.  33  objectif_sans_jalons (moyenne)        
+     p.  39  langage_vague (moyenne)               
+     p.  19  omission_minimisation (moyenne)       
+     p.  24  greenwashing (moyenne)                
+   lot traité en 372 s (93 s par passage)
+   [9-12/20]
+     p.  27  social_washing (moyenne)              
+     p.  34  langage_vague (faible)                
+     p.  36  objectif_sans_jalons (moyenne)        
+     p.  40  objectif_sans_jalons (moyenne)        
+   lot traité en 264 s (66 s par passage)
+   [13-16/20]
+     p.  40  langage_vague (moyenne)               
+     p.  41  non toxique                           
+     p.  41  langage_vague (moyenne)               
+     p.  45  omission_minimisation (elevee)        
+   lot traité en 329 s (82 s par passage)
+   [17-20/20]
+     p.   4  langage_vague (faible)                  [extrait non retrouvé]
+     p.   8  non toxique                           
+     p.  12  objectif_sans_jalons (moyenne)        
+     p.  15  objectif_sans_jalons (moyenne)        
+   lot traité en 249 s (62 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.371 (textuel 0.487, données 0.1)
+   - 17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 122 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (5), Omission ou minimisation (2), Greenwashing (1), Social washing (1), Atteintes aux personnes minimisées (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 45 [Omission ou minimisation, élevée] « « Ne sont pas incluses dans le périmètre du Groupe WELCOOP : Les sociétés mises en équivalence (PHARMATHEK) ou non consolidées financièrement par le Groupe WELC »
+   - p. 39 [Langage vague ou invérifiable, moyenne] « Un suivi individualisé via une plateforme dédiée aux Entretiens Annuels et Professionnels « e-EA » qui, pour intégrer les particularités de ses valeurs et de sa »
+   - p. 19 [Omission ou minimisation, moyenne] « Focus entités hors UE Nos dispositifs de lutte contre l'évasion fiscale Le Groupe veille au respect des règles applicables dans l’ensemble des pays dans lesquel »

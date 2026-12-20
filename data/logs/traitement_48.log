@@ -1,0 +1,78 @@
++ VusionGroup_ESG_2023.pdf : VusionGroup 2023 (fr) — 85 pages, 301 passages
+
+=== VusionGroup_ESG_2023.pdf (VusionGroup 2023) ===
+   … identite
+     company_name                   VusionGroup                                                  [verifie, p3]
+     siren                          999999999                                                    [invalide, p3]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        France                                                       [verifie, p3]
+     region                         Ville                                                        [verifie, p3]
+     industry_sector                commerce                                                     [verifie, p3]
+   ✓ identite (152.0 s)
+   … effectifs
+     number_of_employees            847 salariés                                                 [approche, p63]
+   ✓ effectifs (140.0 s)
+   … finances
+     turnover                       92 M€                                                        [non_verifie]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (139.9 s)
+   … emissions
+     total_emissions_tCO2e          136965 tCO2e                                                 [verifie, p29]
+     scope_1_emissions              645 tCO2e                                                    [verifie, p45]
+     scope_2_emissions              449 tCO2e                                                    [verifie, p45]
+     scope_3_emissions              135871 tCO2e                                                 [non_verifie]
+   ✓ emissions (141.8 s)
+   … objectifs
+     carbon_neutrality_target_year  2030                                                         [verifie, p2]
+     esg_goals                      réduction de notre intensité carbone                         [verifie, p5]
+   ✓ objectifs (129.8 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p67]
+     climate_risk_management        Une analyse des risques climatiques, doublée d’une analyse d [verifie, p41]
+   ✓ politique (143.7 s)
+   … certifications
+     certifications                 ISO 14001 ; ISO 9001 ; ISO 45001 ; TAPA FSR ; R2 ; e-Steward [verifie, p37]
+   ✓ certifications (106.5 s)
+   Contrôles de cohérence : 0 anomalie(s)
+
+=== VusionGroup_ESG_2023.pdf : 286 passages dans le périmètre RSE ===
+   pré-filtre : 200 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  21  non toxique                           
+     p.  19  non toxique                           
+     p.   2  non toxique                           
+     p.  16  non toxique                           
+   lot traité en 288 s (72 s par passage)
+   [5-8/20]
+     p.  16  langage_vague (moyenne)               
+     p.  18  langage_vague (moyenne)               
+     p.   9  greenwashing (moyenne)                
+     p.  21  social_washing (moyenne)              
+   lot traité en 266 s (67 s par passage)
+   [9-12/20]
+     p.  22  langage_vague (faible)                
+     p.  22  langage_vague (faible)                
+     p.  26  langage_vague (faible)                
+     p.  30  objectif_sans_jalons (moyenne)        
+   lot traité en 233 s (58 s par passage)
+   [13-16/20]
+     p.  30  objectif_sans_jalons (moyenne)        
+     p.  50  objectif_sans_jalons (moyenne)        
+     p.  58  social_washing (moyenne)              
+     p.  64  langage_vague (moyenne)               
+   lot traité en 287 s (72 s par passage)
+   [17-20/20]
+     p.  66  social_washing (moyenne)              
+     p.  70  langage_vague (faible)                
+     p.  79  omission_minimisation (moyenne)       
+     p.  81  greenwashing (elevee)                 
+   lot traité en 270 s (67 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.301 (textuel 0.429, données 0.0)
+   - 14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 286 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (5), Objectif lointain sans jalons (3), Social washing (3), Greenwashing (2), Omission ou minimisation (1).
+   - p. 81 [Greenwashing, élevée] « • les entités cédées au cours de l’année N sont exclues du périmètre de reporting de l’année Nc; • la mise à jour du périmètre pour le reporting de l’année N s’ »
+   - p. 50 [Objectif lointain sans jalons, moyenne] « « La publication du règlement européen 2020/852 du 18 juin 2020 (dit règlement « Taxonomie ») vise à définir un cadre commun d’analyse des activités économiques »
+   - p. 58 [Social washing, moyenne] « « La raison d’être de l’entreprise est d’inventer des technologies qui créent un impact positif sur la société en permettant un commerce durable et centré sur l »

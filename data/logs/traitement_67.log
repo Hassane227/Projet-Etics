@@ -1,0 +1,78 @@
++ Coverpla_RSE_2023.pdf : Coverpla 2023 (fr) — 22 pages, 34 passages
+
+=== Coverpla_RSE_2023.pdf (Coverpla 2023) ===
+   … identite
+     company_name                   Coverpla                                                     [verifie, p3]
+     siren                          930357696                                                    [invalide, p3]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        France                                                       [verifie, p3]
+     region                         Nice                                                         [verifie, p3]
+     industry_sector                packaging pour la parfumerie                                 [verifie, p3]
+   ✓ identite (144.0 s)
+   … effectifs
+     number_of_employees            595 salariés                                                 [verifie, p10]
+   ✓ effectifs (102.8 s)
+   … finances
+     turnover                       24 M€                                                        [verifie, p10]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (121.3 s)
+   … emissions
+     total_emissions_tCO2e          —                                                            [absent]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              1 tCO2e                                                      [verifie, p14]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (146.1 s)
+   … objectifs
+     carbon_neutrality_target_year  2025                                                         [verifie, p15]
+     esg_goals                      neutralité carbone                                           [verifie, p15]
+   ✓ objectifs (122.6 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p16]
+     climate_risk_management        —                                                            [absent]
+   ✓ politique (123.5 s)
+   … certifications
+     certifications                 Great Place to Work                                          [verifie, p18]
+   ✓ certifications (68.8 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions
+
+=== Coverpla_RSE_2023.pdf : 32 passages dans le périmètre RSE ===
+   pré-filtre : 18 passages avec indices, 18 retenus, 18 à analyser
+   [1-4/18]
+     p.  14  social_washing (moyenne)              
+     p.  15  objectif_sans_jalons (moyenne)        
+     p.   5  langage_vague (faible)                
+     p.   8  non toxique                           
+   lot traité en 237 s (59 s par passage)
+   [5-8/18]
+     p.   8  non toxique                           
+     p.  14  greenwashing (moyenne)                
+     p.  16  langage_vague (faible)                
+     p.   2  greenwashing (moyenne)                
+   lot traité en 285 s (71 s par passage)
+   [9-12/18]
+     p.   4  non toxique                           
+     p.   7  langage_vague (moyenne)               
+     p.   9  social_washing (moyenne)              
+     p.  12  objectif_sans_jalons (moyenne)        
+   lot traité en 237 s (59 s par passage)
+   [13-16/18]
+     p.  12  langage_vague (moyenne)               
+     p.  18  social_washing (moyenne)              
+     p.  19  non toxique                           
+     p.  19  langage_vague (moyenne)               
+   lot traité en 232 s (58 s par passage)
+   [17-18/18]
+     p.  20  langage_vague (faible)                
+     p.  21  langage_vague (faible)                
+   lot traité en 197 s (99 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.312 (textuel 0.403, données 0.1)
+   - 13 passage(s) toxique(s) sur 18 analysé(s) (les plus suspects parmi 32 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Social washing (3), Greenwashing (2), Objectif lointain sans jalons (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 14 [Social washing, moyenne] « Coverpla élu Eclaireur Coq Vert Fort de son engagement exemplaire en faveur du climat... »
+   - p. 14 [Greenwashing, moyenne] « Une dépense énergétique contrôlée Coverpla a souscrit un contrat avec EDF par lequel l’intégralité des kWh consommés est compensée par une production d’énergie  »
+   - p. 2 [Greenwashing, moyenne] « Protéger l’environnement et répondre aux injonctions réglementaires amène notre filière à une inévitable métamorphose du packaging. Depuis plusieurs années d’un »

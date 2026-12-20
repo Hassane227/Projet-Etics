@@ -1,0 +1,78 @@
++ Rouquette_RSE_2023.pdf : Rouquette 2023 (fr) — 16 pages, 22 passages
+
+=== Rouquette_RSE_2023.pdf (Rouquette 2023) ===
+   … identite
+     company_name                   Rouquette                                                    [verifie, p2]
+     siren                          301672636                                                    [invalide]
+     siret                          30167263600030                                               [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [non_verifie]
+     region                         Paris                                                        [non_verifie]
+     industry_sector                agroalimentaire                                              [non_verifie]
+   ✓ identite (144.8 s)
+   … effectifs
+     number_of_employees            88843 salariés                                               [non_verifie]
+   ✓ effectifs (121.4 s)
+   … finances
+     turnover                       —                                                            [absent]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (70.7 s)
+   … emissions
+     total_emissions_tCO2e          102 tCO2e                                                    [verifie, p14]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              22.81 tCO2e                                                  [verifie, p14]
+     scope_3_emissions              88843000 tCO2e                                               [non_verifie]
+   ✓ emissions (108.7 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      Réduire de 60% des émissions de gaz à effet de serre         [verifie, p14]
+   ✓ objectifs (118.3 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p2]
+     climate_risk_management        Parce que l’éco-conduite, c’est une pratique qui consiste à  [verifie, p14]
+   ✓ politique (144.7 s)
+   … certifications
+     certifications                 ISO 9001                                                     [verifie, p11]
+   ✓ certifications (63.7 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year
+
+=== Rouquette_RSE_2023.pdf : 20 passages dans le périmètre RSE ===
+   pré-filtre : 18 passages avec indices, 18 retenus, 18 à analyser
+   [1-4/18]
+     p.  14  langage_vague (faible)                
+     p.  11  langage_vague (faible)                
+     p.   6  omission_minimisation (moyenne)       
+     p.   8  atteinte_personnes (faible)           
+   lot traité en 240 s (60 s par passage)
+   [5-8/18]
+     p.   9  social_washing (moyenne)              
+     p.  12  langage_vague (moyenne)               
+     p.   2  greenwashing (elevee)                 
+     p.   5  langage_vague (moyenne)               
+   lot traité en 287 s (72 s par passage)
+   [9-12/18]
+     p.   7  greenwashing (moyenne)                
+     p.  12  social_washing (faible)               
+     p.   3  langage_vague (faible)                
+     p.   6  omission_minimisation (faible)        
+   lot traité en 209 s (52 s par passage)
+   [13-16/18]
+     p.  13  social_washing (moyenne)              
+     p.  15  greenwashing (moyenne)                
+     p.   2  langage_vague (faible)                
+     p.   4  non toxique                           
+   lot traité en 247 s (62 s par passage)
+   [17-18/18]
+     p.  10  langage_vague (moyenne)               
+     p.  14  greenwashing (elevee)                 
+   lot traité en 186 s (93 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.377 (textuel 0.496, données 0.1)
+   - 16 passage(s) toxique(s) sur 18 analysé(s) (les plus suspects parmi 20 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (6), Greenwashing (4), Social washing (3), Omission ou minimisation (2), Atteintes aux personnes minimisées (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 2 [Greenwashing, élevée] « ‘‘ En tant qu’acteur économique, notre rôle est de proposer aux professionnels du CHR des solutions de produits de qualité adaptés à leur besoin. Cependant, nos »
+   - p. 14 [Greenwashing, élevée] « L’Oleo 100, c’est quoi ? C’est un biodiesel composé de 100% de colza français, qui permet de réduire de 60% des émissions de gaz à effet de serre et jusqu’à 80% »
+   - p. 9 [Social washing, moyenne] « En 2023, 52 collaborateurs ont pu bénéficier de ce dispositif. PROJETS FUTURS Renforcer la culture de la sécurité au sein de notre entreprise en impliquant l’en »

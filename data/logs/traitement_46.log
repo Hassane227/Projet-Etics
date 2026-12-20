@@ -1,0 +1,71 @@
++ GMF_DPEF_2023.pdf : GMF 2023 (fr) — 72 pages, 234 passages
+
+=== GMF_DPEF_2023.pdf (GMF 2023) ===
+   … identite
+     company_name                   GMF Assurances                                               [verifie, p4]
+     siren                          —                                                            [absent]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        France                                                       [approche, p22]
+     region                         non spécifié                                                 [non_verifie]
+     industry_sector                assurance                                                    [verifie, p4]
+   ✓ identite (133.6 s)
+   … effectifs
+     number_of_employees            89 salariés                                                  [verifie, p23]
+   ✓ effectifs (96.3 s)
+   … finances
+     turnover                       3 M€                                                         [verifie, p58]
+     net_income                     97.4 M€                                                      [verifie, p60]
+     ebitda                         126 M€                                                       [verifie, p60]
+   ✓ finances (126.0 s)
+   … emissions
+     total_emissions_tCO2e          7.53 tCO2e                                                   [verifie, p51]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              7.53 tCO2e                                                   [verifie, p51]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (155.6 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      REDUIRE LES ÉMISSIONS DIRECTES DU GROUPE DE 3 % PAR AN       [verifie, p15]
+   ✓ objectifs (125.0 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p7]
+     climate_risk_management        Elle fait partie intégrante du métier d’assureur. L’ÉGALITÉ  [verifie, p7]
+   ✓ politique (139.5 s)
+   … certifications
+     certifications                 Service France Garanti                                       [verifie, p47]
+   ✓ certifications (96.0 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions, carbon_neutrality_target_year
+
+=== GMF_DPEF_2023.pdf : 15 passages dans le périmètre RSE ===
+   pré-filtre : 13 passages avec indices, 13 retenus, 13 à analyser
+   [1-4/13]
+     p.   7  social_washing (moyenne)              
+     p.  12  objectif_sans_jalons (moyenne)        
+     p.   7  langage_vague (faible)                
+     p.  10  omission_minimisation (moyenne)       
+   lot traité en 233 s (58 s par passage)
+   [5-8/13]
+     p.   7  langage_vague (moyenne)               
+     p.   9  langage_vague (moyenne)               
+     p.  12  langage_vague (moyenne)               
+     p.   8  greenwashing (moyenne)                
+   lot traité en 250 s (63 s par passage)
+   [9-12/13]
+     p.   9  non toxique                           
+     p.  10  social_washing (moyenne)              
+     p.  11  omission_minimisation (moyenne)       
+     p.   9  langage_vague (faible)                
+   lot traité en 249 s (62 s par passage)
+   [13-13/13]
+     p.  11  langage_vague (moyenne)               
+   lot traité en 101 s (101 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.421 (textuel 0.558, données 0.1)
+   - 12 passage(s) toxique(s) sur 13 analysé(s) (les plus suspects parmi 15 passages RSE).
+   - Catégories : Langage vague ou invérifiable (6), Omission ou minimisation (2), Social washing (2), Greenwashing (1), Objectif lointain sans jalons (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 10 [Omission ou minimisation, moyenne] « « L’éthique des affaires et la gouvernance responsable sont des enjeux RSE clés pour Covéa. La lutte contre le risque de corruption et celle contre les risques  »
+   - p. 7 [Langage vague ou invérifiable, moyenne] « « La démarche d’impact sociétal implique toutes les entités françaises, notamment GMF Assurances. En 2023, le déploiement des projets s’est poursuivi sur un pér »
+   - p. 9 [Langage vague ou invérifiable, moyenne] « « Le Comité Directeur Durabilité, placé sous la responsabilité du Directeur de la Communication extra-financière et Durabilité, vise à engager les directions da »

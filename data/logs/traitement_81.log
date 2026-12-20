@@ -1,0 +1,80 @@
++ CA_ReunionMayotte_DPEF_2023.pdf : Crédit Agricole La Réunion-Mayotte 2023 (fr) — 119 pages, 287 passages
+
+=== CA_ReunionMayotte_DPEF_2023.pdf (Crédit Agricole La Réunion-Mayotte 2023) ===
+   … identite
+     company_name                   Crédit Agricole La Réunion – Mayotte                         [verifie, p6]
+     siren                          817723687                                                    [verifie, p114]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        France                                                       [verifie, p114]
+     region                         Paris-La Défense                                             [verifie, p114]
+     industry_sector                banque                                                       [approche, p6]
+   ✓ identite (185.7 s)
+   … effectifs
+     number_of_employees            958 salariés                                                 [verifie, p12]
+   ✓ effectifs (116.1 s)
+   … finances
+     turnover                       —                                                            [absent]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (142.4 s)
+   … emissions
+     total_emissions_tCO2e          797 tCO2e                                                    [verifie, p30]
+     scope_1_emissions              2000 tCO2e                                                   [verifie, p27]
+     scope_2_emissions              75000 tCO2e                                                  [verifie, p30]
+     scope_3_emissions              23000 tCO2e                                                  [verifie, p30]
+   ✓ emissions (146.6 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p33]
+     esg_goals                      18%                                                          [approche, p33]
+   ✓ objectifs (137.6 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p34]
+     climate_risk_management        analyse de scénarios, cartographie des risques physiques et  [verifie, p90]
+   ✓ politique (164.7 s)
+   … certifications
+     certifications                 ISO 37001                                                    [verifie, p47]
+   ✓ certifications (96.7 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 100 000 tCO2e, total publié = 797 tCO2e (écart 12447%)
+
+=== CA_ReunionMayotte_DPEF_2023.pdf : 243 passages dans le périmètre RSE ===
+   pré-filtre : 153 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  33  langage_vague (moyenne)               
+     p.   4  selection_donnees (moyenne)           
+     p.  35  non toxique                           
+     p.  61  social_washing (elevee)               
+   lot traité en 354 s (89 s par passage)
+   [5-8/20]
+     p.  37  objectif_sans_jalons (moyenne)        
+     p.  39  objectif_sans_jalons (moyenne)        
+     p.  42  omission_minimisation (moyenne)       
+     p.  43  langage_vague (faible)                  [extrait non retrouvé]
+   lot traité en 320 s (80 s par passage)
+   [9-12/20]
+     p.  60  objectif_sans_jalons (moyenne)        
+     p.  79  langage_vague (faible)                
+     p.  80  selection_donnees (elevee)            
+     p.   4  omission_minimisation (elevee)        
+   lot traité en 279 s (70 s par passage)
+   [13-16/20]
+     p.   8  langage_vague (faible)                
+     p.  11  non toxique                           
+     p.  22  greenwashing (moyenne)                
+     p.  22  langage_vague (faible)                
+   lot traité en 447 s (112 s par passage)
+   [17-20/20]
+     p.  34  langage_vague (moyenne)               
+     p.  41  non toxique                           
+     p.  46  social_washing (moyenne)              
+     p.  46  non toxique                           
+   lot traité en 360 s (90 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.382 (textuel 0.439, données 0.25)
+   - 14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 243 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (6), Omission ou minimisation (2), Sélection favorable des données (2), Social washing (2), Objectif lointain sans jalons (1), Greenwashing (1).
+   - Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (somme_scopes).
+   - p. 80 [Sélection favorable des données, élevée] « En ce qui concerne le soutien aux associations locales (Réunion/Mayotte), nos clients ont la possibilité de contribuer aux actions sur nos territoires en épargn »
+   - p. 4 [Omission ou minimisation, élevée] « Compte tenu de la nature de nos activités, la Caisse régionale considère que les thèmes suivants ne constituent pas des risques RSE principaux et ne justifient  »
+   - p. 61 [Social washing, élevée] « DPEF 2023 – CRCA La Réunion – Mayotte Afin de favoriser le bien-être au travail et l’équilibre vie privée / vie professionnel aux collaborateurs, la Caisse Régi »

@@ -1,0 +1,9 @@
+altair==6.3.0
+openpyxl==3.1.5
+oracledb==26.1.0      # facultatif : seulement pour utiliser la base Oracle
+pandas==3.0.6
+pymupdf==1.28.2
+pytesseract==0.3.13
+python-docx==1.2.0
+requests==2.34.2
+streamlit==1.65.0

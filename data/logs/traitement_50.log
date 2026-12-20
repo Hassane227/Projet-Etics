@@ -1,0 +1,82 @@
++ Matmut_DPEF_2023.pdf : Matmut 2023 (fr) — 150 pages, 288 passages
+
+=== Matmut_DPEF_2023.pdf (Matmut 2023) ===
+   … identite
+     company_name                   Matmut                                                       [verifie, p143]
+     siren                          487597510                                                    [verifie, p143]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        France                                                       [verifie, p143]
+     region                         Rouen                                                        [verifie, p143]
+     industry_sector                assurance                                                    [verifie, p143]
+   ✓ identite (154.2 s)
+   … effectifs
+     number_of_employees            6573 salariés                                                [verifie, p69]
+   ✓ effectifs (93.6 s)
+   … finances
+     turnover                       46884 M€                                                     [verifie, p21]
+     net_income                     44057 M€                                                     [verifie, p21]
+     ebitda                         —                                                            [absent]
+   ✓ finances (130.7 s)
+   … emissions
+     total_emissions_tCO2e          750 tCO2e                                                    [verifie, p128]
+     scope_1_emissions              3349 tCO2e                                                   [verifie, p128]
+     scope_2_emissions              682 tCO2e                                                    [verifie, p128]
+     scope_3_emissions              746600 tCO2e                                                 [verifie, p128]
+   ✓ emissions (143.5 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p8]
+     esg_goals                      tendre vers zéro gaz à effet de serre                        [verifie, p8]
+   ✓ objectifs (126.7 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p114]
+     climate_risk_management        des actions de prévention des risques climatiques en lien av [verifie, p114]
+   ✓ politique (132.8 s)
+   … certifications
+     certifications                 ISO 14001 ; ISO 26 000                                       [verifie, p61]
+   ✓ certifications (86.6 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_colonne_annee : Le LLM a lu « 6 573 » (colonne 2022) ; valeur de 2023 retenue : « 6 529 ».
+     [info] extraction_colonne_annee : Le LLM a lu « 750 » (colonne 2022) ; valeur de 2023 retenue : « 631 ».
+     [grave] somme_scopes : Scopes 1+2+3 = 750 631 tCO2e, total publié = 631 tCO2e (écart 118859%)
+
+=== Matmut_DPEF_2023.pdf : 190 passages dans le périmètre RSE ===
+   pré-filtre : 130 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  68  langage_vague (faible)                
+     p. 127  objectif_sans_jalons (moyenne)        
+     p. 135  social_washing (moyenne)              
+     p.  45  social_washing (faible)               
+   lot traité en 239 s (60 s par passage)
+   [5-8/20]
+     p.  67  social_washing (moyenne)              
+     p.  71  langage_vague (faible)                
+     p. 114  objectif_sans_jalons (moyenne)        
+     p. 117  greenwashing (moyenne)                
+   lot traité en 229 s (57 s par passage)
+   [9-12/20]
+     p. 121  langage_vague (moyenne)               
+     p. 131  greenwashing (elevee)                 
+     p.  33  social_washing (moyenne)              
+     p.  37  langage_vague (moyenne)               
+   lot traité en 270 s (68 s par passage)
+   [13-16/20]
+     p.  45  social_washing (moyenne)              
+     p.  57  langage_vague (faible)                
+     p.  68  langage_vague (faible)                
+     p.  68  langage_vague (faible)                
+   lot traité en 214 s (53 s par passage)
+   [17-20/20]
+     p.  73  langage_vague (moyenne)               
+     p.  81  objectif_sans_jalons (moyenne)        
+     p. 114  non toxique                           
+     p.  38  social_washing (moyenne)              
+   lot traité en 243 s (61 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.445 (textuel 0.528, données 0.25)
+   - 18 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 190 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Social washing (6), Objectif lointain sans jalons (3), Greenwashing (2).
+   - Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (somme_scopes).
+   - p. 131 [Greenwashing, élevée] « « Un certain nombre de dispositions sont prises pour réduire son empreinte carbone : • dotation de véhicules d’entreprise respectueux de l’environnement prenant »
+   - p. 67 [Social washing, moyenne] « « Préserver le climat social Description Le climat social se définit comme le degré de satisfaction, d’engagement et de bien-être des collaborateurs à l’égard d »
+   - p. 114 [Objectif lointain sans jalons, moyenne] « « Le Groupe Matmut s’est donné l’objectif, à moyen terme, que 100 % de ses investissements soient couverts par une analyse intégrant les critères ESG. » »

@@ -1,0 +1,80 @@
++ IsatisCapital_ESG_2023.pdf : Isatis Capital 2023 (fr) — 21 pages, 57 passages
+
+=== IsatisCapital_ESG_2023.pdf (Isatis Capital 2023) ===
+   … identite
+     company_name                   Société anonyme à Directoire et Conseil de surveillance      [verifie, p21]
+     siren                          792875064                                                    [verifie, p21]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p19]
+     country                        France                                                       [verifie, p11]
+     region                         Paris                                                        [verifie, p21]
+     industry_sector                gestion                                                      [verifie, p21]
+   ✓ identite (146.9 s)
+   … effectifs
+     number_of_employees            878 salariés                                                 [verifie, p19]
+   ✓ effectifs (136.8 s)
+   … finances
+     turnover                       84962 M€                                                     [verifie, p16]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (125.2 s)
+   … emissions
+     total_emissions_tCO2e          44741 tCO2e                                                  [verifie, p11]
+     scope_1_emissions              239 tCO2e                                                    [verifie, p11]
+     scope_2_emissions              239 tCO2e                                                    [verifie, p11]
+     scope_3_emissions              44503000 tCO2e                                               [verifie, p11]
+   ✓ emissions (160.5 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      25 %                                                         [verifie, p10]
+   ✓ objectifs (145.6 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p4]
+     climate_risk_management        analyse de matérialité est menée pour chaque opportunité d’i [verifie, p11]
+   ✓ politique (178.4 s)
+   … certifications
+     certifications                 Relance                                                      [verifie, p8]
+   ✓ certifications (134.2 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 44 503 478 tCO2e, total publié = 44 741 tCO2e (écart 99369%)
+     [grave] ordre_grandeur_scopes : Le scope 3 vaut 93 103 fois les scopes 1+2 : erreur d'unité probable (×1 000)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== IsatisCapital_ESG_2023.pdf : 25 passages dans le périmètre RSE ===
+   pré-filtre : 18 passages avec indices, 18 retenus, 18 à analyser
+   [1-4/18]
+     p.  10  langage_vague (moyenne)               
+     p.  10  objectif_sans_jalons (moyenne)        
+     p.  13  selection_donnees (moyenne)           
+     p.  13  omission_minimisation (moyenne)       
+   lot traité en 296 s (74 s par passage)
+   [5-8/18]
+     p.   7  langage_vague (faible)                
+     p.   8  non toxique                           
+     p.   8  objectif_sans_jalons (moyenne)        
+     p.   8  objectif_sans_jalons (moyenne)        
+   lot traité en 288 s (72 s par passage)
+   [9-12/18]
+     p.  11  langage_vague (moyenne)               
+     p.  12  objectif_sans_jalons (moyenne)        
+     p.  13  social_washing (faible)               
+     p.   6  langage_vague (moyenne)               
+   lot traité en 275 s (69 s par passage)
+   [13-16/18]
+     p.   9  langage_vague (moyenne)               
+     p.   9  langage_vague (faible)                
+     p.  11  social_washing (moyenne)              
+     p.  11  non toxique                           
+   lot traité en 245 s (61 s par passage)
+   [17-18/18]
+     p.  12  langage_vague (moyenne)               
+     p.  13  social_washing (moyenne)              
+   lot traité en 168 s (84 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.475 (textuel 0.422, données 0.6)
+   - 13 passage(s) toxique(s) sur 18 analysé(s) (les plus suspects parmi 25 passages RSE) ; 3 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (6), Social washing (3), Objectif lointain sans jalons (2), Sélection favorable des données (1), Omission ou minimisation (1).
+   - Qualité des données : 2 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes, ordre_grandeur_scopes, somme_scopes).
+   - p. 13 [Sélection favorable des données, moyenne] « Un nombre croissant de sociétés calculent leurs émissions de carbone en 2023 (35 %), en hausse par rapport à 2022 (30 %), mais ce nombre reste encore limité. »
+   - p. 13 [Omission ou minimisation, moyenne] « Toutefois, la stratégie RSE n’est pas encore suffisamment discutée au sein des conseils. »
+   - p. 8 [Objectif lointain sans jalons, moyenne] « PRINCIPE 1. Reconnaître que le changement climatique aura des effets sur l’économie qui représentent des risques et opportunités pour les entreprises. ACTIONS E »

@@ -1,0 +1,77 @@
++ Othua_RSE_2023.pdf : Othua 2023 (fr) — 60 pages, 59 passages
+
+=== Othua_RSE_2023.pdf (Othua 2023) ===
+   … identite
+     company_name                   OTHUA                                                        [verifie, p6]
+     siren                          —                                                            [invalide]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p6]
+     country                        France                                                       [verifie, p6]
+     region                         Ville                                                        [verifie, p6]
+     industry_sector                bureau d’études                                              [verifie, p42]
+   ✓ identite (138.4 s)
+   … effectifs
+     number_of_employees            —                                                            [absent]
+   ✓ effectifs (109.6 s)
+   … finances
+     turnover                       40 M€                                                        [verifie, p5]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (130.2 s)
+   … emissions
+     total_emissions_tCO2e          1024 tCO2e                                                   [verifie, p31]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              8.54 tCO2e                                                   [non_verifie]
+     scope_3_emissions              999 tCO2e                                                    [verifie, p31]
+   ✓ emissions (129.5 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      réduire de 20% les émissions de GES d'ici 2025 ; atteindre l [non_verifie]
+   ✓ objectifs (120.1 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p10]
+     climate_risk_management        —                                                            [absent]
+   ✓ politique (132.6 s)
+   … certifications
+     certifications                 ISO 14001                                                    [verifie, p58]
+   ✓ certifications (60.5 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, carbon_neutrality_target_year
+
+=== Othua_RSE_2023.pdf : 25 passages dans le périmètre RSE ===
+   pré-filtre : 17 passages avec indices, 17 retenus, 17 à analyser
+   [1-4/17]
+     p.  20  langage_vague (moyenne)               
+     p.  10  social_washing (elevee)               
+     p.  40  greenwashing (elevee)                 
+     p.  19  langage_vague (moyenne)               
+   lot traité en 244 s (61 s par passage)
+   [5-8/17]
+     p.  23  social_washing (moyenne)              
+     p.  26  non toxique                           
+     p.  32  langage_vague (moyenne)               
+     p.  41  langage_vague (moyenne)               
+   lot traité en 278 s (69 s par passage)
+   [9-12/17]
+     p.  44  langage_vague (faible)                
+     p.  11  objectif_sans_jalons (moyenne)        
+     p.  16  langage_vague (moyenne)               
+     p.  18  langage_vague (faible)                
+   lot traité en 367 s (92 s par passage)
+   [13-16/17]
+     p.  22  objectif_sans_jalons (moyenne)        
+     p.  24  social_washing (moyenne)              
+     p.  28  langage_vague (moyenne)               
+     p.  38  greenwashing (moyenne)                
+   lot traité en 387 s (97 s par passage)
+   [17-17/17]
+     p.  42  non toxique                           
+   lot traité en 140 s (140 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.384 (textuel 0.506, données 0.1)
+   - 13 passage(s) toxique(s) sur 17 analysé(s) (les plus suspects parmi 25 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Social washing (3), Greenwashing (2), Objectif lointain sans jalons (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 10 [Social washing, élevée] « « Nous sommes convaincus, chez OTHUA, que des conditions de travail favorables à l'épanouissement des salariés contribuent à la réussite et à la compétitivité d »
+   - p. 40 [Greenwashing, élevée] « « Malgré ces actions, la consommation d’eau a augmenté. L’explication : l’arrosage d’un espace vert autour de l’entreprise, dont nous allons faire évoluer la vé »
+   - p. 41 [Langage vague ou invérifiable, moyenne] « Afin de diminuer sa consommation de papier, OTHUA s’est lancée dans une démarche de dématérialisation des bulletins de salaires, des commandes et des factures.  »

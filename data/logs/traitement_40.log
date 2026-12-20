@@ -1,0 +1,80 @@
++ NavalGroup_RSE_2023.pdf : Naval Group 2023 (fr) — 47 pages, 97 passages
+
+=== NavalGroup_RSE_2023.pdf (Naval Group 2023) ===
+   … identite
+     company_name                   Naval Group                                                  [verifie, p4]
+     siren                          900350238                                                    [invalide, p4]
+     siret                          —                                                            [absent]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p4]
+     region                         Ollioules, Saint-Tropez, Toulon, Paris                       [verifie, p4]
+     industry_sector                Marine                                                       [verifie, p4]
+   ✓ identite (117.6 s)
+   … effectifs
+     number_of_employees            40000 salariés                                               [verifie, p4]
+   ✓ effectifs (124.4 s)
+   … finances
+     turnover                       4257000 M€                                                   [verifie, p4]
+     net_income                     —                                                            [absent]
+     ebitda                         18000 M€                                                     [approche, p4]
+   ✓ finances (125.7 s)
+   … emissions
+     total_emissions_tCO2e          61000 tCO2e                                                  [verifie, p44]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              61000 tCO2e                                                  [verifie, p44]
+     scope_3_emissions              31 tCO2e                                                     [verifie, p44]
+   ✓ emissions (135.8 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p26]
+     esg_goals                      - 40 %                                                       [verifie, p26]
+   ✓ objectifs (122.5 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p6]
+     climate_risk_management        La gouvernance au service de la RSE                          [verifie, p40]
+   ✓ politique (113.2 s)
+   … certifications
+     certifications                 ISO 37001                                                    [verifie, p38]
+   ✓ certifications (82.9 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions
+
+=== NavalGroup_RSE_2023.pdf : 92 passages dans le périmètre RSE ===
+   pré-filtre : 65 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  11  social_washing (moyenne)              
+     p.   3  social_washing (moyenne)              
+     p.   7  langage_vague (faible)                
+     p.   3  greenwashing (moyenne)                
+   lot traité en 231 s (58 s par passage)
+   [5-8/20]
+     p.   5  social_washing (moyenne)              
+     p.  26  objectif_sans_jalons (elevee)         
+     p.  40  langage_vague (moyenne)               
+     p.   6  social_washing (moyenne)              
+   lot traité en 235 s (59 s par passage)
+   [9-12/20]
+     p.  16  social_washing (moyenne)              
+     p.  28  greenwashing (moyenne)                
+     p.   7  non toxique                           
+     p.  11  social_washing (faible)               
+   lot traité en 229 s (57 s par passage)
+   [13-16/20]
+     p.  11  langage_vague (moyenne)               
+     p.  12  social_washing (moyenne)              
+     p.  12  social_washing (moyenne)              
+     p.  13  selection_donnees (moyenne)           
+   lot traité en 222 s (56 s par passage)
+   [17-20/20]
+     p.  14  atteinte_personnes (moyenne)          
+     p.  17  langage_vague (faible)                
+     p.  22  langage_vague (faible)                
+     p.  32  objectif_sans_jalons (moyenne)        
+   lot traité en 231 s (58 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.376 (textuel 0.495, données 0.1)
+   - 17 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 92 passages RSE) ; 2 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Social washing (8), Langage vague ou invérifiable (4), Greenwashing (2), Sélection favorable des données (1), Atteintes aux personnes minimisées (1), Objectif lointain sans jalons (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 11 [Social washing, moyenne] « « Elles bougent a pour ambition de renforcer la mixité dans les entreprises des secteurs industriels et technologiques, en allant à la rencontre des élèves et d »
+   - p. 3 [Social washing, moyenne] « « L’humain reste au cœur de nos préoccupations comme le témoignent nos actions pour favoriser la féminisation et la diversité de nos équipes ainsi que l’inclusi »
+   - p. 12 [Social washing, moyenne] « PROMOUVOIR LA DIVERSITÉ, GARANTIR L’INCLUSION La politique de diversité et inclusion est une priorité du groupe qui souhaite que l’entreprise ressemble à la soc »

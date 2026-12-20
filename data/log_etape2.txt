@@ -1,0 +1,38 @@
+
+=== deudanone2023interactive.pdf (Danone 2023) ===
+   … identite
+     company_name                   Danone                                                       [non_verifie]
+     siren                          552032534                                                    [non_verifie]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide]
+     country                        France                                                       [non_verifie]
+     region                         Paris                                                        [non_verifie]
+     industry_sector                agroalimentaire                                              [non_verifie]
+   ✓ identite (329.1 s)
+   … effectifs
+     number_of_employees            88843 salariés                                               [approche, p100]
+   ✓ effectifs (251.4 s)
+   … finances
+     turnover                       27619 M€                                                     [non_verifie]
+     net_income                     959 M€                                                       [non_verifie]
+     ebitda                         —                                                            [absent]
+   ✓ finances (297.9 s)
+   … emissions
+     total_emissions_tCO2e          21659000000 tCO2e                                            [verifie, p262]
+     scope_1_emissions              789000 tCO2e                                                 [verifie, p185]
+     scope_2_emissions              256000 tCO2e                                                 [verifie, p185]
+     scope_3_emissions              20614000000 tCO2e                                            [verifie, p262]
+   ✓ emissions (329.0 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [non_verifie, p258]
+     esg_goals                      réduire les émissions absolues de gaz à effet de serre de sc [verifie, p258]
+   ✓ objectifs (277.6 s)
+   … politique
+     has_sustainability_policy      non                                                          [non_verifie]
+     climate_risk_management        huit programmes                                              [non_verifie]
+   ✓ politique (243.2 s)
+   … certifications
+     certifications                 ISO 14001                                                    [verifie, p178]
+   ✓ certifications (208.7 s)
+
+Dataset : 1 rapport(s) -> table dataset_rse, data/dataset_rse.csv, data/dataset_rse.json

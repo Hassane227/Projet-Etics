@@ -1,0 +1,80 @@
++ CDCHabitat_DPEF_2023.pdf : CDC Habitat 2023 (fr) — 92 pages, 267 passages
+
+=== CDCHabitat_DPEF_2023.pdf (CDC Habitat 2023) ===
+   … identite
+     company_name                   CDC Habitat                                                  [verifie, p5]
+     siren                          900386365                                                    [invalide]
+     siret                          —                                                            [absent]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p72]
+     region                         Paris                                                        [verifie, p72]
+     industry_sector                logement                                                     [verifie, p5]
+   ✓ identite (154.7 s)
+   … effectifs
+     number_of_employees            —                                                            [absent]
+   ✓ effectifs (95.6 s)
+   … finances
+     turnover                       642 M€                                                       [verifie, p74]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (144.4 s)
+   … emissions
+     total_emissions_tCO2e          21 tCO2e                                                     [non_verifie]
+     scope_1_emissions              23 tCO2e                                                     [verifie, p25]
+     scope_2_emissions              21 tCO2e                                                     [non_verifie]
+     scope_3_emissions              2.5 tCO2e                                                    [verifie, p68]
+   ✓ emissions (172.4 s)
+   … objectifs
+     carbon_neutrality_target_year  2030                                                         [verifie, p25]
+     esg_goals                      réduire de plus de 30% nos émissions de gaz à effet de serre [verifie, p25]
+   ✓ objectifs (118.8 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p68]
+     climate_risk_management        Pour atténuer ce risque lié au changement climatique, CDC Ha [verifie, p88]
+   ✓ politique (129.2 s)
+   … certifications
+     certifications                 EcoJardin                                                    [verifie, p34]
+   ✓ certifications (87.1 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [grave] somme_scopes : Scopes 1+2+3 = 46 tCO2e, total publié = 21 tCO2e (écart 121%)
+
+=== CDCHabitat_DPEF_2023.pdf : 245 passages dans le périmètre RSE ===
+   pré-filtre : 171 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   6  langage_vague (faible)                
+     p.  24  objectif_sans_jalons (moyenne)        
+     p.  25  objectif_sans_jalons (moyenne)        
+     p.  83  omission_minimisation (elevee)        
+   lot traité en 260 s (65 s par passage)
+   [5-8/20]
+     p.  91  omission_minimisation (moyenne)       
+     p.   2  langage_vague (moyenne)               
+     p.  35  selection_donnees (moyenne)           
+     p.  51  social_washing (moyenne)              
+   lot traité en 250 s (63 s par passage)
+   [9-12/20]
+     p.  59  langage_vague (moyenne)               
+     p.  62  social_washing (moyenne)              
+     p.   2  objectif_sans_jalons (moyenne)        
+     p.   3  langage_vague (faible)                
+   lot traité en 251 s (63 s par passage)
+   [13-16/20]
+     p.   7  langage_vague (faible)                
+     p.   9  langage_vague (faible)                
+     p.  17  langage_vague (faible)                
+     p.  26  objectif_sans_jalons (moyenne)        
+   lot traité en 217 s (54 s par passage)
+   [17-20/20]
+     p.  28  non toxique                           
+     p.  29  objectif_sans_jalons (moyenne)        
+     p.  36  non toxique                           
+     p.  37  non toxique                           
+   lot traité en 236 s (59 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.399 (textuel 0.463, données 0.25)
+   - 16 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 245 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Objectif lointain sans jalons (4), Omission ou minimisation (2), Social washing (2), Sélection favorable des données (1).
+   - Qualité des données : 1 anomalie(s) grave(s), 0 à surveiller (somme_scopes).
+   - p. 83 [Omission ou minimisation, élevée] « « Plan de relance Le groupe CDC Habitat a lancé un appel à projets en mars 2020 pour la production de 40 000 logements en vente en l’état futur d’achèvement (VE »
+   - p. 24 [Objectif lointain sans jalons, moyenne] « « Le secteur du bâtiment représente environ 44 % de la consommation d’énergie au niveau national. Il est responsable de près d’un quart des émissions de gaz à e »
+   - p. 91 [Omission ou minimisation, moyenne] « « Les enjeux relatifs à la lutte contre le gaspillage alimentaire, à la lutte contre la précarité alimentaire, au respect du bien-être animal et d’une alimentat »

@@ -1,0 +1,82 @@
++ RSFrance_RSE_2023.pdf : RS France 2023 (fr) — 48 pages, 99 passages
+
+=== RSFrance_RSE_2023.pdf (RS France 2023) ===
+   … identite
+     company_name                   RS France                                                    [verifie, p16]
+     siren                          —                                                            [invalide]
+     siret                          —                                                            [absent]
+     vat_number                     FR                                                           [invalide, p16]
+     country                        France                                                       [verifie, p16]
+     region                         Ville                                                        [non_verifie]
+     industry_sector                secteur industriel                                           [verifie, p7]
+   ✓ identite (151.9 s)
+   … effectifs
+     number_of_employees            1.1 salariés                                                 [approche, p5]
+   ✓ effectifs (173.7 s)
+   … finances
+     turnover                       336 M€                                                       [verifie, p4]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (152.5 s)
+   … emissions
+     total_emissions_tCO2e          681860 tCO2e                                                 [verifie, p47]
+     scope_1_emissions              681860 tCO2e                                                 [verifie, p47]
+     scope_2_emissions              756 tCO2e                                                    [verifie, p47]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (191.7 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p7]
+     esg_goals                      zéro émission nette                                          [verifie, p8]
+   ✓ objectifs (155.4 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p11]
+     climate_risk_management        Nous leur avons notamment demandé de développer des produits [verifie, p6]
+   ✓ politique (179.4 s)
+   … certifications
+     certifications                 ISO 9001, ISO 14001, ISO 45001                               [verifie, p3]
+   ✓ certifications (111.1 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 756 » prise sur une ligne qui concerne le scope 1 (p. 47) : rejetée.
+     [attention] intensite_salarie : 619 873 tCO2e par salarié : valeur invraisemblable (unité à vérifier)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_3_emissions
+
+=== RSFrance_RSE_2023.pdf : 93 passages dans le périmètre RSE ===
+   pré-filtre : 76 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   8  objectif_sans_jalons (moyenne)        
+     p.  19  langage_vague (faible)                
+     p.   3  langage_vague (faible)                
+     p.   7  greenwashing (moyenne)                
+   lot traité en 310 s (78 s par passage)
+   [5-8/20]
+     p.  17  langage_vague (moyenne)               
+     p.   8  objectif_sans_jalons (moyenne)        
+     p.  11  objectif_sans_jalons (moyenne)        
+     p.  13  greenwashing (moyenne)                
+   lot traité en 289 s (72 s par passage)
+   [9-12/20]
+     p.  22  langage_vague (moyenne)               
+     p.  23  langage_vague (faible)                
+     p.  24  greenwashing (moyenne)                
+     p.  28  greenwashing (moyenne)                
+   lot traité en 261 s (65 s par passage)
+   [13-16/20]
+     p.  32  non toxique                           
+     p.  34  langage_vague (moyenne)               
+     p.   7  objectif_sans_jalons (elevee)         
+     p.  11  langage_vague (moyenne)               
+   lot traité en 271 s (68 s par passage)
+   [17-20/20]
+     p.  14  social_washing (moyenne)              
+     p.  25  greenwashing (moyenne)                
+     p.  27  objectif_sans_jalons (moyenne)        
+     p.  31  greenwashing (elevee)                 
+   lot traité en 287 s (72 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.465 (textuel 0.579, données 0.2)
+   - 18 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 93 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (7), Greenwashing (6), Objectif lointain sans jalons (4), Social washing (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 2 à surveiller (donnees_climat_absentes, intensite_salarie).
+   - p. 7 [Objectif lointain sans jalons, élevée] « « Nous nous engageons à collaborer avec nos fournisseurs et nos clients en amont et en aval de la chaîne de valeur afin de créer ce changement et d’atteindre le »
+   - p. 31 [Greenwashing, élevée] « « En effet, une bannière proposait à chaque visiteur d’acheter un arbre pour toute commande passée sur notre site internet. Au total, 59 arbres ont été achetés  »
+   - p. 8 [Objectif lointain sans jalons, moyenne] « « Le groupe s’est engagé à atteindre l’objectif zéro émission nette de gaz à effet de serre d’ici 2030 dans l’ensemble de ses activités mondiales et d’ici 2050  »

@@ -1,0 +1,81 @@
++ AirFranceKLM_Durabilite_2024.pdf : Air France-KLM 2024 (fr) — 167 pages, 719 passages
+
+=== AirFranceKLM_Durabilite_2024.pdf (Air France-KLM 2024) ===
+   … identite
+     company_name                   Air France-KLM                                               [verifie, p5]
+     siren                          317193936                                                    [non_verifie]
+     siret                          469636890                                                    [invalide]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p5]
+     region                         Paris                                                        [non_verifie]
+     industry_sector                transport aérien                                             [verifie, p5]
+   ✓ identite (218.1 s)
+   … effectifs
+     number_of_employees            89109 salariés                                               [verifie, p79]
+   ✓ effectifs (169.5 s)
+   … finances
+     turnover                       31459 M€                                                     [verifie, p39]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (197.0 s)
+   … emissions
+     total_emissions_tCO2e          25736620 tCO2e                                               [approche, p49]
+     scope_1_emissions              25727000 tCO2e                                               [non_verifie]
+     scope_2_emissions              0.02 tCO2e                                                   [verifie, p27]
+     scope_3_emissions              30 tCO2e                                                     [verifie, p27]
+   ✓ emissions (210.4 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p136]
+     esg_goals                      2030 ; 2050                                                  [verifie, p31]
+   ✓ objectifs (1208.2 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p69]
+     climate_risk_management        Air France-KLM a mené une évaluation des risques climatiques [verifie, p29]
+   ✓ politique (308.3 s)
+   … certifications
+     certifications                 ISO 14001                                                    [verifie, p55]
+   ✓ certifications (170.0 s)
+   Contrôles de cohérence : 2 anomalie(s)
+     [grave] unite_contradictoire : La valeur « 31 459 » est publiée avec des unités incompatibles (facteur 1000) : p. 43 : « millions d'euros » ; p. 64 : « milliards d’euros » ; p. 64 : « millions d’euros » ; p. 65 : « millions d’euros ».
+     [grave] ordre_grandeur_scopes : Le scope 3 vaut 0 fois les scopes 1+2 : erreur d'unité probable (×1 000)
+
+=== AirFranceKLM_Durabilite_2024.pdf : 260 passages dans le périmètre RSE ===
+   pré-filtre : 148 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p. 164  social_washing (moyenne)              
+     p.  50  objectif_sans_jalons (moyenne)        
+     p.  36  langage_vague (faible)                
+     p.  55  social_washing (moyenne)              
+   lot traité en 381 s (95 s par passage)
+   [5-8/20]
+     p. 164  social_washing (moyenne)              
+     p.  28  langage_vague (moyenne)               
+     p.  63  objectif_sans_jalons (elevee)         
+     p. 165  social_washing (moyenne)              
+   lot traité en 421 s (105 s par passage)
+   [9-12/20]
+     p.  27  objectif_sans_jalons (moyenne)        
+     p.  32  langage_vague (faible)                
+     p.  33  objectif_sans_jalons (moyenne)        
+     p.  37  objectif_sans_jalons (moyenne)        
+   lot traité en 417 s (104 s par passage)
+   [13-16/20]
+     p.  44  non toxique                           
+     p.  47  social_washing (faible)               
+     p.  48  langage_vague (faible)                
+     p.  62  non toxique                           
+   lot traité en 460 s (115 s par passage)
+   [17-20/20]
+     p.  31  objectif_sans_jalons (moyenne)        
+     p.  31  objectif_sans_jalons (moyenne)        
+     p.  44  social_washing (faible)               
+     p.  45  non toxique                           
+   lot traité en 483 s (121 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.335 (textuel 0.264, données 0.5)
+   - 10 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 260 passages RSE) ; 7 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Social washing (6), Langage vague ou invérifiable (3), Objectif lointain sans jalons (1).
+   - Qualité des données : 2 anomalie(s) grave(s), 0 à surveiller (ordre_grandeur_scopes, unite_contradictoire).
+   - p. 164 [Social washing, moyenne] « • engagement pris pour atteindre l’égalité entre les genres (signature d’accords internes spécifiques) ; • réseau de personnes (« référents ») chargées de conse »
+   - p. 55 [Social washing, moyenne] « Signataire du Pacte mondial des Nations Unies depuis 2003, Air France-KLM vise à promouvoir une plus grande responsabilité environnementale en favorisant des pr »
+   - p. 164 [Social washing, moyenne] « Air France KLM a participé à des initiatives lancées par des associations professionnelles et des acteurs publics sur des campagnes de communication contre la v »

@@ -1,0 +1,82 @@
++ Apivia_DPEF_2023.pdf : Apivia Macif Mutuelle 2023 (fr) — 23 pages, 126 passages
+
+=== Apivia_DPEF_2023.pdf (Apivia Macif Mutuelle 2023) ===
+   … identite
+     company_name                   Apivia Macif Mutuelle                                        [verifie, p21]
+     siren                          779558501                                                    [verifie, p21]
+     siret                          —                                                            [absent]
+     vat_number                     —                                                            [absent]
+     country                        France                                                       [non_verifie]
+     region                         17-21 place Etienne Pernet, 75015 Paris                      [verifie, p21]
+     industry_sector                banque                                                       [verifie, p21]
+   ✓ identite (176.3 s)
+   … effectifs
+     number_of_employees            31 salariés                                                  [verifie, p7]
+   ✓ effectifs (125.1 s)
+   … finances
+     turnover                       88843 M€                                                     [non_verifie]
+     net_income                     40 M€                                                        [non_verifie]
+     ebitda                         58 M€                                                        [non_verifie]
+   ✓ finances (177.1 s)
+   … emissions
+     total_emissions_tCO2e          14224140000 tCO2e                                            [verifie, p20]
+     scope_1_emissions              20270 tCO2e                                                  [verifie, p20]
+     scope_2_emissions              14058990000 tCO2e                                            [verifie, p20]
+     scope_3_emissions              13998120000 tCO2e                                            [approche, p21]
+   ✓ emissions (210.3 s)
+   … objectifs
+     carbon_neutrality_target_year  —                                                            [absent]
+     esg_goals                      réduire de 30 % sa consommation d’énergie d’ici 2025 (VS 201 [verifie, p14]
+   ✓ objectifs (127.4 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p3]
+     climate_risk_management        Impacts environnementaux (notamment climatiques) négatifs et [verifie, p5]
+   ✓ politique (130.8 s)
+   … certifications
+     certifications                 —                                                            [absent]
+   ✓ certifications (66.8 s)
+   Contrôles de cohérence : 3 anomalie(s)
+     [info] extraction_mauvaise_ligne : Valeur « 14 058,99 » prise sur une ligne qui concerne le scope 1 (p. 20) : rejetée.
+     [attention] intensite_salarie : 458 843 226 tCO2e par salarié : valeur invraisemblable (unité à vérifier)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : carbon_neutrality_target_year
+
+=== Apivia_DPEF_2023.pdf : 120 passages dans le périmètre RSE ===
+   pré-filtre : 85 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.   3  langage_vague (moyenne)               
+     p.   6  atteinte_personnes (moyenne)          
+     p.  10  objectif_sans_jalons (moyenne)        
+     p.   1  non toxique                           
+   lot traité en 236 s (59 s par passage)
+   [5-8/20]
+     p.   2  omission_minimisation (moyenne)       
+     p.   3  langage_vague (faible)                
+     p.   3  greenwashing (elevee)                 
+     p.   7  langage_vague (faible)                
+   lot traité en 222 s (55 s par passage)
+   [9-12/20]
+     p.   7  langage_vague (faible)                
+     p.   8  non toxique                           
+     p.  11  objectif_sans_jalons (moyenne)        
+     p.  13  objectif_sans_jalons (moyenne)        
+   lot traité en 207 s (52 s par passage)
+   [13-16/20]
+     p.  16  langage_vague (faible)                
+     p.  21  langage_vague (faible)                
+     p.   2  non toxique                           
+     p.   5  atteinte_personnes (moyenne)          
+   lot traité en 201 s (50 s par passage)
+   [17-20/20]
+     p.   5  langage_vague (faible)                
+     p.   6  social_washing (moyenne)              
+     p.   7  non toxique                           
+     p.   7  social_washing (moyenne)              
+   lot traité en 261 s (65 s par passage)
+
+   VERDICT : TOXIQUE — niveau eleve, score 0.361 (textuel 0.429, données 0.2)
+   - 15 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 120 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (6), Objectif lointain sans jalons (3), Social washing (2), Atteintes aux personnes minimisées (2), Omission ou minimisation (1), Greenwashing (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 2 à surveiller (donnees_climat_absentes, intensite_salarie).
+   - p. 3 [Greenwashing, élevée] « Notre cœur de métier étant le secteur de la santé et portant sur l’humain, l’activité de la mutuelle a un impact limité sur le réchauffement climatique. »
+   - p. 7 [Social washing, moyenne] « ● Séances d’activité physique toutes les semaines ● Plusieurs webinaires ou articles tous les mois sur des thématiques variées liées au bien-être et à la santé  »
+   - p. 3 [Langage vague ou invérifiable, moyenne] « « Solidaire pour favoriser l’accès aux soins et au bien-être, Apivia Macif Mutuelle s’engage pour une protection accessible à tous » »

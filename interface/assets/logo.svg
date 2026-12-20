@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 48" width="168" height="48">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05050f"/><stop offset="1" stop-color="#3535d0"/></linearGradient></defs>
+  <circle cx="24" cy="24" r="23" fill="url(#g)"/>
+  <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 11.5h12l5 5V34a1.5 1.5 0 0 1-1.5 1.5h-15.5A1.5 1.5 0 0 1 11.5 34V13a1.5 1.5 0 0 1 1.5-1.5z"/>
+    <path d="M16 18h7M16 22.5h9M16 27h5"/>
+  </g>
+  <path d="M32.5 23.5l6 2.4v4.6c0 4-2.6 6.6-6 8-3.4-1.4-6-4-6-8v-4.6z" fill="#2a2fb8" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M29.8 30.6l2 2 3.8-3.9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="32" font-family="Segoe UI, system-ui, sans-serif" font-size="25" font-weight="700" fill="#3657C3" letter-spacing="0.5">ETICS</text>
+</svg>

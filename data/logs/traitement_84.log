@@ -1,0 +1,61 @@
++ SFMI_RSE_2024.pdf : SFMI 2024 (fr) — 11 pages, 18 passages
+
+=== SFMI_RSE_2024.pdf (SFMI 2024) ===
+   … identite
+     company_name                   SFMI                                                         [verifie, p11]
+     siren                          306600009                                                    [invalide]
+     siret                          —                                                            [absent]
+     vat_number                     FR12345678901                                                [non_verifie]
+     country                        France                                                       [verifie, p4]
+     region                         Charquemont                                                  [verifie, p4]
+     industry_sector                galvanoplastie, la tribofinition                             [verifie, p7]
+   ✓ identite (150.0 s)
+   … effectifs
+     number_of_employees            —                                                            [invalide, p8]
+   ✓ effectifs (144.9 s)
+   … finances
+     turnover                       88843 M€                                                     [non_verifie]
+     net_income                     —                                                            [absent]
+     ebitda                         —                                                            [absent]
+   ✓ finances (131.0 s)
+   … emissions
+     total_emissions_tCO2e          2759 tCO2e                                                   [verifie, p8]
+     scope_1_emissions              —                                                            [absent]
+     scope_2_emissions              2759 tCO2e                                                   [verifie, p8]
+     scope_3_emissions              —                                                            [absent]
+   ✓ emissions (140.6 s)
+   … objectifs
+     carbon_neutrality_target_year  2030                                                         [verifie, p8]
+     esg_goals                      10%                                                          [approche, p8]
+   ✓ objectifs (130.7 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p4]
+     climate_risk_management        —                                                            [absent]
+   ✓ politique (134.6 s)
+   … certifications
+     certifications                 RJC COP                                                      [verifie, p4]
+   ✓ certifications (91.5 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [attention] donnees_climat_absentes : Informations climatiques non trouvées dans le rapport : scope_1_emissions, scope_3_emissions
+
+=== SFMI_RSE_2024.pdf : 15 passages dans le périmètre RSE ===
+   pré-filtre : 7 passages avec indices, 7 retenus, 7 à analyser
+   [1-4/7]
+     p.   8  objectif_sans_jalons (moyenne)        
+     p.   3  langage_vague (faible)                
+     p.   4  langage_vague (faible)                
+     p.  11  social_washing (moyenne)              
+   lot traité en 260 s (65 s par passage)
+   [5-7/7]
+     p.   7  objectif_sans_jalons (moyenne)        
+     p.   7  non toxique                           
+     p.  10  langage_vague (moyenne)               
+   lot traité en 228 s (76 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.294 (textuel 0.377, données 0.1)
+   - 5 passage(s) toxique(s) sur 7 analysé(s) (les plus suspects parmi 15 passages RSE) ; 1 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (3), Social washing (1), Objectif lointain sans jalons (1).
+   - Qualité des données : 0 anomalie(s) grave(s), 1 à surveiller (donnees_climat_absentes).
+   - p. 11 [Social washing, moyenne] « « Le groupe apporte son soutien ou collabore avec des organismes locaux pour un impact positif au niveau social. » »
+   - p. 7 [Objectif lointain sans jalons, moyenne] « Sur la base de l’audit énergétique réalisé en 2023, le Groupe a mené un plan d’action énergétique dans chacune de ses usines dont les principales actions sont : »
+   - p. 10 [Langage vague ou invérifiable, moyenne] « Le site de Charquemont Pour accompagner la croissance des clients, le groupe a transféré les sites de FMI (VERCEL) et Laquor (LES ECORCES) dans un nouveau bâtim »

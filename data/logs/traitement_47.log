@@ -1,0 +1,79 @@
++ CA_AtlantiqueVendee_DPEF_2023.pdf : Crédit Agricole Atlantique Vendée 2023 (fr) — 77 pages, 326 passages
+
+=== CA_AtlantiqueVendee_DPEF_2023.pdf (Crédit Agricole Atlantique Vendée 2023) ===
+   … identite
+     company_name                   Crédit Agricole Atlantique Vendée                            [verifie, p10]
+     siren                          9205706390016                                                [invalide, p10]
+     siret                          9205706390016                                                [invalide, p10]
+     vat_number                     FR12345678901                                                [verifie, p12]
+     country                        France                                                       [verifie, p10]
+     region                         Nantes                                                       [approche, p30]
+     industry_sector                banque                                                       [non_verifie]
+   ✓ identite (132.7 s)
+   … effectifs
+     number_of_employees            435 salariés                                                 [verifie, p17]
+   ✓ effectifs (110.6 s)
+   … finances
+     turnover                       433 M€                                                       [verifie, p7]
+     net_income                     86.4 M€                                                      [verifie, p7]
+     ebitda                         —                                                            [absent]
+   ✓ finances (137.4 s)
+   … emissions
+     total_emissions_tCO2e          14434 tCO2e                                                  [verifie, p29]
+     scope_1_emissions              1628 tCO2e                                                   [verifie, p30]
+     scope_2_emissions              991 tCO2e                                                    [verifie, p30]
+     scope_3_emissions              —                                                            [invalide, p29]
+   ✓ emissions (163.1 s)
+   … objectifs
+     carbon_neutrality_target_year  2050                                                         [verifie, p12]
+     esg_goals                      triplement des financements annuels en France en énergies re [verifie, p66]
+   ✓ objectifs (129.5 s)
+   … politique
+     has_sustainability_policy      oui                                                          [verifie, p11]
+     climate_risk_management        L’identification et l’évaluation des risques physiques ont é [verifie, p54]
+   ✓ politique (135.9 s)
+   … certifications
+     certifications                 ISO 9001; Happy Trainees                                     [non_verifie]
+   ✓ certifications (96.5 s)
+   Contrôles de cohérence : 1 anomalie(s)
+     [info] extraction_colonne_annee : Le LLM a lu « 991 » (colonne 2022) ; valeur de 2023 retenue : « 789 ».
+
+=== CA_AtlantiqueVendee_DPEF_2023.pdf : 251 passages dans le périmètre RSE ===
+   pré-filtre : 178 passages avec indices, 20 retenus, 20 à analyser
+   [1-4/20]
+     p.  31  langage_vague (moyenne)               
+     p.  67  langage_vague (moyenne)               
+     p.   5  objectif_sans_jalons (elevee)         
+     p.  11  langage_vague (moyenne)               
+   lot traité en 235 s (59 s par passage)
+   [5-8/20]
+     p.  11  langage_vague (faible)                
+     p.  67  objectif_sans_jalons (moyenne)        
+     p.  65  objectif_sans_jalons (moyenne)        
+     p.  10  langage_vague (moyenne)               
+   lot traité en 273 s (68 s par passage)
+   [9-12/20]
+     p.  26  langage_vague (faible)                
+     p.  65  objectif_sans_jalons (moyenne)        
+     p.  66  langage_vague (faible)                
+     p.  67  objectif_sans_jalons (moyenne)        
+   lot traité en 266 s (67 s par passage)
+   [13-16/20]
+     p.  67  objectif_sans_jalons (moyenne)        
+     p.  11  langage_vague (faible)                
+     p.  11  langage_vague (faible)                
+     p.  12  omission_minimisation (moyenne)       
+   lot traité en 306 s (77 s par passage)
+   [17-20/20]
+     p.  15  langage_vague (faible)                
+     p.  19  social_washing (moyenne)              
+     p.  21  non toxique                           
+     p.  24  selection_donnees (moyenne)           
+   lot traité en 220 s (55 s par passage)
+
+   VERDICT : NON_TOXIQUE — niveau modere, score 0.266 (textuel 0.38, données 0.0)
+   - 14 passage(s) toxique(s) sur 20 analysé(s) (les plus suspects parmi 251 passages RSE) ; 5 détection(s) du LLM contestée(s) par les règles.
+   - Catégories : Langage vague ou invérifiable (9), Objectif lointain sans jalons (2), Omission ou minimisation (1), Social washing (1), Sélection favorable des données (1).
+   - p. 5 [Objectif lointain sans jalons, élevée] « « ENGAGEMENT 4 Accompagner tous les clients avec expertise et dans tous leurs moments de vie............................................16 ENGAGEMENT 5 Prendre  »
+   - p. 12 [Omission ou minimisation, moyenne] « Accompagner tous les clients avec expertise et dans tous leurs moments de vie. Déficit de pratiques inclusives à l’égard des clientèles fragiles ou populations  »
+   - p. 19 [Social washing, moyenne] « « Le Crédit Agricole Atlantique Vendée est devenu membre du Club des entreprises du rebond et accompagne financièrement l’association. Il s’engage, par exemple, »
